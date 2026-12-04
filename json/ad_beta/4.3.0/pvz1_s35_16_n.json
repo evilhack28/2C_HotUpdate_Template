@@ -1,0 +1,1748 @@
+{
+  "version": 1,
+  "#comment": "S35 N16",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[S35_N16_THUNDER_NAME]",
+        "Name": "[S35_N16_THUNDER_NAME]",
+        "LevelNumber": 16,
+        "StartingSun": 200,
+        "ZombieMaxLevel": 2,
+        "IsArtifactDisabled": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(Stage@CurrentLevel)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(StartingBeans@CurrentLevel)",
+          "RTID(Rails@CurrentLevel)",
+          "RTID(InitialAnthuriums@CurrentLevel)",
+          "RTID(TimeEnergy@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)",
+          "RTID(EliteNormalHealth@CurrentLevel)",
+          "RTID(RightColumnsMold@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "future",
+          "future_armor1",
+          "future_armor2",
+          "future_jetpack",
+          "future_protector",
+          "football_mech",
+          "elite_skycity_electric_pvz1_normal",
+          "future_flag"
+        ],
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": ""
+      }
+    },
+    {
+      "objclass": "StageModuleProperties",
+      "aliases": [
+        "Stage"
+      ],
+      "objdata": {
+        "ResourceGroupNames": [
+          "Egypt_Gravestone",
+          "Game_Tombstones_Dynamic",
+          "Tombstone_Dark_Effects",
+          "DelayLoad_Background_Snow_Modern",
+          "AudioTutorial"
+        ],
+        "GroupsToUnloadForAds": [
+          "DelayLoad_Background_Snow_Modern"
+        ],
+        "StagePrefix": "snow_modern",
+        "BackgroundResourceGroup": "DelayLoad_Background_Snow_Modern",
+        "BackgroundImagePrefix": "IMAGE_BACKGROUNDS_SNOW_MODERN",
+        "LevelPowerupSet": "LevelPowerupsDefault",
+        "BasicZombieTypeName": "future",
+        "FlagZombieTypeName": "future_flag",
+        "Armor1ZombieTypeName": "future_armor1",
+        "Armor2ZombieTypeName": "future_armor2",
+        "MusicSuffix": "Feastivus",
+        "AmbientAudioSuffix": "Amb_Tutorial_Garden_BG_LP",
+        "RailcartDefaultTypeName": "railcart_tutotial",
+        "GravestoneDefaultTypeName": "gravestone_tutorial",
+        "DisabledStreetCells": [
+          {
+            "mX": 0,
+            "mY": 0
+          },
+          {
+            "mX": 0,
+            "mY": 1
+          },
+          {
+            "mX": 0,
+            "mY": 2
+          },
+          {
+            "mX": 0,
+            "mY": 3
+          },
+          {
+            "mX": 0,
+            "mY": 4
+          },
+          {
+            "mX": 0,
+            "mY": 5
+          },
+          {
+            "mX": 0,
+            "mY": 6
+          },
+          {
+            "mX": 0,
+            "mY": 7
+          },
+          {
+            "mX": 0,
+            "mY": 8
+          },
+          {
+            "mX": 0,
+            "mY": 9
+          },
+          {
+            "mX": 1,
+            "mY": 0
+          },
+          {
+            "mX": 1,
+            "mY": 1
+          },
+          {
+            "mX": 1,
+            "mY": 2
+          },
+          {
+            "mX": 1,
+            "mY": 3
+          },
+          {
+            "mX": 1,
+            "mY": 4
+          },
+          {
+            "mX": 1,
+            "mY": 5
+          },
+          {
+            "mX": 1,
+            "mY": 6
+          },
+          {
+            "mX": 1,
+            "mY": 7
+          },
+          {
+            "mX": 1,
+            "mY": 8
+          },
+          {
+            "mX": 1,
+            "mY": 9
+          },
+          {
+            "mX": 2,
+            "mY": 0
+          },
+          {
+            "mX": 2,
+            "mY": 1
+          },
+          {
+            "mX": 2,
+            "mY": 2
+          },
+          {
+            "mX": 2,
+            "mY": 3
+          },
+          {
+            "mX": 2,
+            "mY": 4
+          },
+          {
+            "mX": 2,
+            "mY": 5
+          },
+          {
+            "mX": 2,
+            "mY": 6
+          },
+          {
+            "mX": 2,
+            "mY": 7
+          },
+          {
+            "mX": 2,
+            "mY": 8
+          },
+          {
+            "mX": 2,
+            "mY": 9
+          },
+          {
+            "mX": 3,
+            "mY": 9
+          },
+          {
+            "mX": 5,
+            "mY": 9
+          },
+          {
+            "mX": 7,
+            "mY": 9
+          },
+          {
+            "mX": 7,
+            "mY": 8
+          },
+          {
+            "mX": 7,
+            "mY": 7
+          },
+          {
+            "mX": 8,
+            "mY": 9
+          },
+          {
+            "mX": 8,
+            "mY": 8
+          },
+          {
+            "mX": 8,
+            "mY": 7
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "WeekTheme"
+      ],
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "plant_aoe"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Challenges"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "Goal1"
+      ],
+      "objclass": "ApplyZombieConditionsChallengeProps",
+      "objdata": {
+        "ConditionToInflict": [],
+        "IncludeBurnedToAsh": false,
+        "IncludeElectrified": true,
+        "NumZombieConditionsToApply": 30
+      }
+    },
+    {
+      "aliases": [
+        "Goal2"
+      ],
+      "objclass": "StarChallengeSimultaneousPlantsProps",
+      "objdata": {
+        "MaximumPlants": 32
+      }
+    },
+    {
+      "aliases": [
+        "Goal3"
+      ],
+      "objclass": "StarChallengeSaveMowersProps",
+      "objdata": {}
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "AlwaysUseChooser": true,
+        "OverrideSeedSlotsCount": 7,
+        "GlobalLevel": 1,
+        "PresetPlantList": [],
+        "PlantWhiteList": [],
+        "PlantBlackList": [
+          "anthurium"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "StartingBeans"
+      ],
+      "objclass": "LevelMutatorStartingPlantfoodProps",
+      "objdata": {
+        "StartingPlantfoodOverride": 1
+      }
+    },
+    {
+      "aliases": [
+        "Rails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Rails": [
+          {
+            "Column": 1,
+            "RowStart": 0,
+            "RowEnd": 4
+          },
+          {
+            "Column": 5,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ],
+        "Railcarts": [
+          {
+            "Column": 1,
+            "Row": 1
+          },
+          {
+            "Column": 5,
+            "Row": 3
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "TimeEnergy"
+      ],
+      "objclass": "TimeEnergyModuleProperties",
+      "objdata": {
+        "TimeEnergyValueMax": 480.0,
+        "TimeEnergyTriggers": []
+      }
+    },
+    {
+      "aliases": [
+        "WaveModule"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "DynamicZombies": []
+      }
+    },
+    {
+      "aliases": [
+        "Wave01"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets01@CurrentLevel)",
+        "WaveStartMessage": ""
+      }
+    },
+    {
+      "aliases": [
+        "Offsets01"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 120,
+        "ZombieSpawningRandomJitter": 100
+      }
+    },
+    {
+      "aliases": [
+        "Wave02"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets02@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets02"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 95,
+        "ZombieSpawningRandomJitter": 130
+      }
+    },
+    {
+      "aliases": [
+        "Wave03"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets03@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets03"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 105,
+        "ZombieSpawningRandomJitter": 125
+      }
+    },
+    {
+      "aliases": [
+        "Thunder03"
+      ],
+      "objclass": "ThunderWaveActionProps",
+      "objdata": {
+        "Thunders": [
+          {
+            "Type": "negative"
+          }
+        ],
+        "KillRate": 0.0
+      }
+    },
+    {
+      "aliases": [
+        "Wave04"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets04@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets04"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 130,
+        "ZombieSpawningRandomJitter": 90
+      }
+    },
+    {
+      "aliases": [
+        "Wave05"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(EliteNormalFastType@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets05@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets05"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 90,
+        "ZombieSpawningRandomJitter": 125
+      }
+    },
+    {
+      "aliases": [
+        "Wave06"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets06@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets06"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 70,
+        "ZombieSpawningRandomJitter": 120
+      }
+    },
+    {
+      "aliases": [
+        "Wave07"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets07@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets07"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 85,
+        "ZombieSpawningRandomJitter": 145
+      }
+    },
+    {
+      "aliases": [
+        "Thunder07"
+      ],
+      "objclass": "ThunderWaveActionProps",
+      "objdata": {
+        "Thunders": [
+          {
+            "Type": "positive"
+          }
+        ],
+        "KillRate": 0.0
+      }
+    },
+    {
+      "aliases": [
+        "Wave08"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets08@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets08"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 80,
+        "ZombieSpawningRandomJitter": 130
+      }
+    },
+    {
+      "aliases": [
+        "Wave09"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets09@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets09"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 60,
+        "ZombieSpawningRandomJitter": 135
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets10@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets10"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 65,
+        "ZombieSpawningRandomJitter": 140
+      }
+    },
+    {
+      "aliases": [
+        "Thunder10"
+      ],
+      "objclass": "ThunderWaveActionProps",
+      "objdata": {
+        "Thunders": [
+          {
+            "Type": "negative"
+          }
+        ],
+        "KillRate": 0.0
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets11@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets11"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 72,
+        "ZombieSpawningRandomJitter": 125
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_protector@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_jetpack@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets12@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "Offsets12"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 48,
+        "ZombieSpawningRandomJitter": 110
+      }
+    },
+    {
+      "aliases": [
+        "Waves"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 12,
+        "Waves": [
+          [
+            "RTID(Wave01@CurrentLevel)",
+            "RTID(CopyHintRail@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave02@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave03@CurrentLevel)",
+            "RTID(Thunder03@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave04@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave05@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave06@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave07@CurrentLevel)",
+            "RTID(Thunder07@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave08@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave09@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)",
+            "RTID(Thunder10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 6,
+        "SuppressFlagZombie": false,
+        "SuppressedDynamicZombieWaves": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "MinNextWaveHealthPercentage": 0.6,
+        "MaxNextWaveHealthPercentage": 0.6,
+        "ZombieCountdownFirstWaveSecs": 5,
+        "ZombieCountdownHugeWaveDelay": 5,
+        "DescriptionName": "[S35_N16_THUNDER_MODE]",
+        "Description": "[S35_N16_THUNDER_MODE_DESC]"
+      }
+    },
+    {
+      "aliases": [
+        "EliteNormalHealth"
+      ],
+      "objclass": "LevelBasedModifier_ZombieHitpointsForTypeProps",
+      "objdata": {
+        "Level": 1,
+        "Values": [
+          [
+            1.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "ZombieNames": [
+          "elite_skycity_electric_pvz1_normal"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "InitialAnthuriums"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "TypeName": "anthurium",
+            "GridX": 1,
+            "GridY": 1,
+            "Level": 1
+          },
+          {
+            "TypeName": "anthurium",
+            "GridX": 5,
+            "GridY": 3,
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "EliteNormalFastType"
+      ],
+      "objdata": {
+        "TypeName": "elite_skycity_electric_pvz1_normal",
+        "ZombieClass": "ZombieEliteSkyCityElectric",
+        "Properties": "RTID(EliteNormalFastProps@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieSkyCityElectricGroup",
+          "ZombieSkycityBasicGroup",
+          "thunder"
+        ],
+        "AudioGroups": [],
+        "AnimRigClass": "ZombieAnimRig_Electric",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_SKYCITY_ELECTRIC",
+        "BoardAlmanac": true,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "rift1a"
+      }
+    },
+    {
+      "objclass": "ZombieEliteSkyCityElectricProps",
+      "aliases": [
+        "EliteNormalFastProps"
+      ],
+      "objdata": {
+        "EliteScale": 1.2,
+        "EliteZombieType": "pvz1_normal",
+        "CanBeFlickedOff": false,
+        "CanBeLaunchedByPlants": false,
+        "CanBePlantTossedStrong": false,
+        "CanBePlantTossedweak": false,
+        "HeadDropFraction": -1,
+        "ArmDropFraction": -1,
+        "SizeType": "big",
+        "EnableNoInvincibleTakeDamage": true,
+        "NoInvincibleTakeDamagePlantsList": [
+          "escaperoot"
+        ],
+        "HurtDamageLimit": 1000,
+        "SpecialSkillDuration": 600,
+        "SkillCooldownTime": 15,
+        "Speed": 0.16,
+        "Hitpoints": 20000,
+        "EatDPS": 5000,
+        "CanSpawnPlantFood": true,
+        "ChillInsteadOfFreeze": true,
+        "FindAirShipOffset": {
+          "mX": -40,
+          "mY": 0
+        },
+        "AttactShipPrepareAnim": true,
+        "Actions": [
+          "RTID(ZombieEliteElectricProjectileAction@ZombieActions)"
+        ],
+        "HitRect": {
+          "mX": 0,
+          "mY": 10,
+          "mWidth": 42,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 150,
+        "WavePointCost": 700,
+        "Weight": 3500,
+        "ArtCenter": {
+          "x": 100,
+          "y": 95
+        },
+        "ShadowOffset": {
+          "x": 10,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness5"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed0"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "RightColumnsMold"
+      ],
+      "objclass": "MoldColonyChallengeProps",
+      "objdata": {
+        "Locations": "RTID(RightColumnsMoldMap@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "RightColumnsMoldMap"
+      ],
+      "objclass": "BoardGridMapProps",
+      "objdata": {
+        "Values": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N16_RAIL_HINT]"
+      },
+      "aliases": [
+        "CopyHintRail"
+      ]
+    }
+  ]
+}
