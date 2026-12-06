@@ -1,0 +1,788 @@
+{
+  "version": 1,
+  "#comment": "S35 N12",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[S35_N12_WHACK_DESC]",
+        "Name": "[S35_N12_WHACK_NAME]",
+        "LevelNumber": 4,
+        "StartingSun": 100,
+        "ZombieMaxLevel": 1,
+        "IsArtifactDisabled": true,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(ProtectSunflowers@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(StartingBeans@CurrentLevel)",
+          "RTID(Gravestones@CurrentLevel)",
+          "RTID(Whack@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "whackzombie_tutorial",
+          "whackzombie_tutorial_armor1",
+          "whackzombie_tutorial_armor2",
+          "dancer_king"
+        ],
+        "MusicType": "MiniGame_A",
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": ""
+      }
+    },
+    {
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "disable_boost"
+        ]
+      },
+      "aliases": [
+        "WeekTheme"
+      ]
+    },
+    {
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "GlobalLevel": 1,
+        "OverrideSeedSlotsCount": 4,
+        "PresetPlantList": [
+          "hypnoshroom",
+          "iceburg",
+          "hurrikale",
+          "cherry_bomb"
+        ]
+      },
+      "aliases": [
+        "SeedBank"
+      ]
+    },
+    {
+      "objclass": "LevelMutatorStartingPlantfoodProps",
+      "objdata": {
+        "StartingPlantfoodOverride": 0
+      },
+      "aliases": [
+        "StartingBeans"
+      ]
+    },
+    {
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "ChallengesAlwaysAvailable": true,
+        "Challenges": [
+          [
+            "RTID(ProtectSunflowers@CurrentLevel)",
+            "RTID(KillInTime@CurrentLevel)",
+            "RTID(SunBudget@CurrentLevel)"
+          ]
+        ]
+      },
+      "aliases": [
+        "Challenges"
+      ]
+    },
+    {
+      "objclass": "ProtectThePlantChallengeProperties",
+      "objdata": {
+        "MustProtectCount": 5,
+        "IsPlantDefenceMode": false,
+        "Plants": [
+          {
+            "PlantType": "sunflower",
+            "GridX": 0,
+            "GridY": 0
+          },
+          {
+            "PlantType": "sunflower",
+            "GridX": 0,
+            "GridY": 1
+          },
+          {
+            "PlantType": "sunflower",
+            "GridX": 0,
+            "GridY": 2
+          },
+          {
+            "PlantType": "sunflower",
+            "GridX": 0,
+            "GridY": 3
+          },
+          {
+            "PlantType": "sunflower",
+            "GridX": 0,
+            "GridY": 4
+          }
+        ]
+      },
+      "aliases": [
+        "ProtectSunflowers"
+      ]
+    },
+    {
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "ZombiesToKill": 10,
+        "Time": 10
+      },
+      "aliases": [
+        "KillInTime"
+      ]
+    },
+    {
+      "objclass": "StarChallengeSunUsedProps",
+      "objdata": {
+        "MaximumSun": 800
+      },
+      "aliases": [
+        "SunBudget"
+      ]
+    },
+    {
+      "objclass": "GravestoneProperties",
+      "objdata": {
+        "ForceSpawnData": [
+          {
+            "GridX": 6,
+            "GridY": 0,
+            "TypeName": "pvz1grid"
+          },
+          {
+            "GridX": 5,
+            "GridY": 1,
+            "TypeName": "pvz1grid"
+          },
+          {
+            "GridX": 7,
+            "GridY": 1,
+            "TypeName": "pvz1grid"
+          },
+          {
+            "GridX": 6,
+            "GridY": 2,
+            "TypeName": "pvz1grid"
+          },
+          {
+            "GridX": 6,
+            "GridY": 3,
+            "TypeName": "pvz1grid"
+          },
+          {
+            "GridX": 5,
+            "GridY": 4,
+            "TypeName": "pvz1grid"
+          },
+          {
+            "GridX": 8,
+            "GridY": 4,
+            "TypeName": "pvz1grid"
+          }
+        ]
+      },
+      "aliases": [
+        "Gravestones"
+      ]
+    },
+    {
+      "objclass": "PVZ1NewWhackZombieMinigameProperties",
+      "objdata": {
+        "coin_silver": 0.4,
+        "coin_gold": 0.2,
+        "Producersun": 0,
+        "Zombie_tutorial_SunCount": 0,
+        "Zombie_armor1_SunCount": 0,
+        "Zombie_armor2_SunCount": 0,
+        "firstGravestones": 0
+      },
+      "aliases": [
+        "Whack"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(pvz1grid@GridItemTypes)",
+            "Count": 2
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 1
+          },
+          {
+            "mX": 3,
+            "mY": 3
+          }
+        ],
+        "DisplacePlants": false,
+        "IgnoreGraveStone": false,
+        "SpawnEffectAnimID": "POPANIM_UI_WHACKZOMBIE_PVZ1_WHACKZOMBIE_WPAWN"
+      },
+      "aliases": [
+        "MiddleGraves"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N12_WHACK_ICEBURG_HINT]"
+      },
+      "aliases": [
+        "IceburgHint"
+      ]
+    },
+    {
+      "objclass": "WhackZombieWaveActionProps",
+      "objdata": {
+        "whackzombie": {
+          "Zombie_tutorial": 5,
+          "Zombie_tutorial_armor1": 0,
+          "Zombie_tutorial_armor2": 0,
+          "SpawnZombieCount": [
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "SpawnZombieCooldownTimeMin": 0.9,
+          "SpawnZombieCooldownTimeMax": 1.0,
+          "NextWavesubTime": -5,
+          "SpawnGravestonesCount": 0,
+          "BoardGravestonesMin": 0,
+          "increasedWave": 5
+        }
+      },
+      "aliases": [
+        "Wave1"
+      ]
+    },
+    {
+      "objclass": "WhackZombieWaveActionProps",
+      "objdata": {
+        "whackzombie": {
+          "Zombie_tutorial": 4,
+          "Zombie_tutorial_armor1": 2,
+          "Zombie_tutorial_armor2": 0,
+          "SpawnZombieCount": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "SpawnZombieCooldownTimeMin": 0.9,
+          "SpawnZombieCooldownTimeMax": 1.0,
+          "NextWavesubTime": -5,
+          "SpawnGravestonesCount": 0,
+          "BoardGravestonesMin": 0,
+          "increasedWave": 5
+        }
+      },
+      "aliases": [
+        "Wave2"
+      ]
+    },
+    {
+      "objclass": "WhackZombieWaveActionProps",
+      "objdata": {
+        "whackzombie": {
+          "Zombie_tutorial": 4,
+          "Zombie_tutorial_armor1": 2,
+          "Zombie_tutorial_armor2": 3,
+          "SpawnZombieCount": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "SpawnZombieCooldownTimeMin": 0.9,
+          "SpawnZombieCooldownTimeMax": 1.0,
+          "NextWavesubTime": -5,
+          "SpawnGravestonesCount": 0,
+          "BoardGravestonesMin": 0,
+          "increasedWave": 5
+        }
+      },
+      "aliases": [
+        "Wave3"
+      ]
+    },
+    {
+      "objclass": "WhackZombieWaveActionProps",
+      "objdata": {
+        "whackzombie": {
+          "Zombie_tutorial": 4,
+          "Zombie_tutorial_armor1": 3,
+          "Zombie_tutorial_armor2": 5,
+          "SpawnZombieCount": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "SpawnZombieCooldownTimeMin": 0.9,
+          "SpawnZombieCooldownTimeMax": 1.0,
+          "NextWavesubTime": -5,
+          "SpawnGravestonesCount": 0,
+          "BoardGravestonesMin": 0,
+          "increasedWave": 5
+        }
+      },
+      "aliases": [
+        "Wave4"
+      ]
+    },
+    {
+      "objclass": "WhackZombieWaveActionProps",
+      "objdata": {
+        "whackzombie": {
+          "Zombie_tutorial": 5,
+          "Zombie_tutorial_armor1": 4,
+          "Zombie_tutorial_armor2": 6,
+          "SpawnZombieCount": [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "SpawnZombieCooldownTimeMin": 0.9,
+          "SpawnZombieCooldownTimeMax": 1.0,
+          "NextWavesubTime": -5,
+          "SpawnGravestonesCount": 0,
+          "BoardGravestonesMin": 0,
+          "increasedWave": 5
+        }
+      },
+      "aliases": [
+        "Wave5"
+      ]
+    },
+    {
+      "objclass": "WhackZombieWaveActionProps",
+      "objdata": {
+        "whackzombie": {
+          "Zombie_tutorial": 4,
+          "Zombie_tutorial_armor1": 3,
+          "Zombie_tutorial_armor2": 3,
+          "SpawnZombieCount": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "SpawnZombieCooldownTimeMin": 0.9,
+          "SpawnZombieCooldownTimeMax": 1.0,
+          "NextWavesubTime": -5,
+          "SpawnGravestonesCount": 0,
+          "BoardGravestonesMin": 0,
+          "increasedWave": 5
+        }
+      },
+      "aliases": [
+        "Wave6"
+      ]
+    },
+    {
+      "objclass": "WhackZombieWaveActionProps",
+      "objdata": {
+        "whackzombie": {
+          "Zombie_tutorial": 4,
+          "Zombie_tutorial_armor1": 4,
+          "Zombie_tutorial_armor2": 4,
+          "SpawnZombieCount": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "SpawnZombieCooldownTimeMin": 0.9,
+          "SpawnZombieCooldownTimeMax": 1.0,
+          "NextWavesubTime": -5,
+          "SpawnGravestonesCount": 0,
+          "BoardGravestonesMin": 0,
+          "increasedWave": 5
+        }
+      },
+      "aliases": [
+        "Wave7"
+      ]
+    },
+    {
+      "objclass": "WhackZombieWaveActionProps",
+      "objdata": {
+        "whackzombie": {
+          "Zombie_tutorial": 4,
+          "Zombie_tutorial_armor1": 5,
+          "Zombie_tutorial_armor2": 5,
+          "SpawnZombieCount": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "SpawnZombieCooldownTimeMin": 0.9,
+          "SpawnZombieCooldownTimeMax": 1.0,
+          "NextWavesubTime": -5,
+          "SpawnGravestonesCount": 0,
+          "BoardGravestonesMin": 0,
+          "increasedWave": 5
+        }
+      },
+      "aliases": [
+        "Wave8"
+      ]
+    },
+    {
+      "objclass": "WhackZombieWaveActionProps",
+      "objdata": {
+        "whackzombie": {
+          "Zombie_tutorial": 5,
+          "Zombie_tutorial_armor1": 4,
+          "Zombie_tutorial_armor2": 6,
+          "SpawnZombieCount": [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "SpawnZombieCooldownTimeMin": 0.9,
+          "SpawnZombieCooldownTimeMax": 1.0,
+          "NextWavesubTime": -5,
+          "SpawnGravestonesCount": 0,
+          "BoardGravestonesMin": 0,
+          "increasedWave": 5
+        }
+      },
+      "aliases": [
+        "Wave9"
+      ]
+    },
+    {
+      "objclass": "WhackZombieWaveActionProps",
+      "objdata": {
+        "whackzombie": {
+          "Zombie_tutorial": 6,
+          "Zombie_tutorial_armor1": 6,
+          "Zombie_tutorial_armor2": 8,
+          "SpawnZombieCount": [
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "SpawnZombieCooldownTimeMin": 0.9,
+          "SpawnZombieCooldownTimeMax": 1.0,
+          "NextWavesubTime": -5,
+          "SpawnGravestonesCount": 0,
+          "BoardGravestonesMin": 0,
+          "increasedWave": 5
+        }
+      },
+      "aliases": [
+        "Wave10"
+      ]
+    },
+    {
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(Waves@CurrentLevel)",
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "DynamicZombies": []
+      },
+      "aliases": [
+        "WaveModule"
+      ]
+    },
+    {
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 10,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)",
+            "RTID(IceburgHint@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)",
+            "RTID(MiddleGraves@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)",
+            "RTID(DancerKing8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)",
+            "RTID(DancerKing10@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 5,
+        "SuppressFlagZombie": true,
+        "SuppressedDynamicZombieWaves": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "MinNextWaveHealthPercentage": 0.4,
+        "MaxNextWaveHealthPercentage": 0.4,
+        "ZombieCountdownFirstWaveSecs": 7,
+        "ZombieCountdownFirstWaveConveyorSecs": 7,
+        "DescriptionName": "[S35_N12_WHACK_MODE]",
+        "Description": "[S35_N12_WHACK_MODE_DESC]"
+      },
+      "aliases": [
+        "Waves"
+      ]
+    },
+    {
+      "aliases": [
+        "DancerOffsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "aliases": [
+        "DancerKing8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(dancer_king@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(DancerOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "DancerKing10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(dancer_king@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(DancerOffsets@CurrentLevel)"
+      }
+    }
+  ]
+}

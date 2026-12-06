@@ -1,0 +1,598 @@
+{
+  "version": 1,
+  "#comment": "PVZ1 S35 W2 Boss",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[S35_W02_BOSS_NAME]",
+        "LevelNumber": 9,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(ZombossIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(ZombossMechBattle@CurrentLevel)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(InitialPlants@CurrentLevel)",
+          "RTID(StartingFood@CurrentLevel)",
+          "RTID(Tiles@CurrentLevel)"
+        ],
+        "MusicType": "MiniGame_A",
+        "Name": "[S35_W02_BOSS_NAME]",
+        "NormalPresentTable": "future_normal_01",
+        "ShinyPresentTable": "future_shiny_01",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StartingSun": 0,
+        "ZombieMaxLevel": 1,
+        "IsArtifactDisabled": false,
+        "ShowZombies": [
+          "zombossmech_future_memo",
+          "future",
+          "future_armor1",
+          "future_armor2",
+          "football_mech",
+          "future_jetpack"
+        ],
+        "IsBossFight": true
+      }
+    },
+    {
+      "aliases": [
+        "ZombossMechBattle"
+      ],
+      "objclass": "ZombossBattleModuleProperties",
+      "objdata": {
+        "ReservedColumnCount": 2,
+        "ZombossMechType": "zombossmech_future_memo",
+        "ZombossDeathRow": 3,
+        "ZombossDeathColumn": 5,
+        "ZombossSpawnGridPosition": {
+          "mX": 6,
+          "mY": 3
+        },
+        "ZombossStageCount": 3,
+        "ZombossStartStageIndex": 0
+      }
+    },
+    {
+      "aliases": [
+        "Challenges"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "Goal1"
+      ],
+      "objclass": "StarChallengeSaveMowersProps",
+      "objdata": {}
+    },
+    {
+      "aliases": [
+        "Goal2"
+      ],
+      "objclass": "StarChallengePlantsSurviveProps",
+      "objdata": {
+        "Count": 6
+      }
+    },
+    {
+      "aliases": [
+        "Goal3"
+      ],
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "ZombiesToKill": 4,
+        "Time": 10
+      }
+    },
+    {
+      "aliases": [
+        "ConveyorBelt"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "GlobalLevel": 1,
+        "InitialPlantList": [
+          {
+            "PlantType": "laser_bean",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 42,
+            "MaxCount": 7,
+            "MaxWeightFactor": 0.1
+          },
+          {
+            "PlantType": "citron",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 30,
+            "MaxCount": 4,
+            "MaxWeightFactor": 0.1
+          },
+          {
+            "PlantType": "empea",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 12,
+            "MaxCount": 1,
+            "MaxWeightFactor": 0
+          },
+          {
+            "PlantType": "blover",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 11,
+            "MaxCount": 1,
+            "MaxWeightFactor": 0
+          }
+        ],
+        "DropDelayConditions": [
+          {
+            "MaxPackets": 0,
+            "Delay": 2.5
+          },
+          {
+            "MaxPackets": 4,
+            "Delay": 4
+          },
+          {
+            "MaxPackets": 7,
+            "Delay": 6
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 100
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "InitialPlants"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "Level": 1,
+            "TypeName": "laser_bean"
+          },
+          {
+            "GridX": 3,
+            "GridY": 3,
+            "Level": 1,
+            "TypeName": "citron"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "StartingFood"
+      ],
+      "objclass": "LevelMutatorStartingPlantfoodProps",
+      "objdata": {
+        "StartingPlantfoodOverride": 2
+      }
+    },
+    {
+      "objclass": "ZombossSpawnActionDefinition",
+      "aliases": [
+        "ZombossFutureSpawn1"
+      ],
+      "objdata": {
+        "Weight": 12,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "SpawnJumpAction": "RTID(ZombossSpawnJump@ZombieActions)",
+        "SpawnZombieWavePointRange": {
+          "Min": 450,
+          "Max": 650
+        },
+        "SpawnZombieTypes": [
+          "future",
+          "future_armor1",
+          "future_jetpack"
+        ],
+        "SpawnChargeTime": 0.5,
+        "SpawnCooldownTime": 0.5,
+        "SpawnWavesBetweenPlantFood": {
+          "Min": 1,
+          "Max": 2
+        }
+      }
+    },
+    {
+      "objclass": "ZombossSpawnActionDefinition",
+      "aliases": [
+        "ZombossFutureSpawn2"
+      ],
+      "objdata": {
+        "Weight": 18,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "SpawnJumpAction": "RTID(ZombossSpawnJump@ZombieActions)",
+        "SpawnZombieWavePointRange": {
+          "Min": 1250,
+          "Max": 1550
+        },
+        "SpawnZombieTypes": [
+          "future_armor1",
+          "future_armor2",
+          "football_mech"
+        ],
+        "SpawnChargeTime": 0.5,
+        "SpawnCooldownTime": 0.5,
+        "SpawnWavesBetweenPlantFood": {
+          "Min": 1,
+          "Max": 2
+        }
+      }
+    },
+    {
+      "objclass": "ZombossSpawnActionDefinition",
+      "aliases": [
+        "ZombossFutureSpawn3"
+      ],
+      "objdata": {
+        "Weight": 18,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "SpawnJumpAction": "RTID(ZombossSpawnJump@ZombieActions)",
+        "SpawnZombieWavePointRange": {
+          "Min": 1500,
+          "Max": 1900
+        },
+        "SpawnZombieTypes": [
+          "future_armor2",
+          "future_jetpack",
+          "football_mech"
+        ],
+        "SpawnChargeTime": 0.5,
+        "SpawnCooldownTime": 0.5,
+        "SpawnWavesBetweenPlantFood": {
+          "Min": 1,
+          "Max": 2
+        }
+      }
+    },
+    {
+      "objclass": "ZombieZombossMechFutureProps",
+      "aliases": [
+        "ZombieZombossMechFutureMemo"
+      ],
+      "objdata": {
+        "Speed": 0.1,
+        "CanSpawnPlantFood": false,
+        "EnableAutoTest": false,
+        "SizeType": "big",
+        "CanBeLaunchedByPlants": false,
+        "HeadDropFraction": -1,
+        "ArmDropFraction": -1,
+        "HitRect": {
+          "mX": 30,
+          "mY": 10,
+          "mWidth": 115,
+          "mHeight": 340
+        },
+        "GridExtents": {
+          "mX": 2,
+          "mY": 2
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 125
+        },
+        "ArtCenter": {
+          "x": 30,
+          "y": 130
+        },
+        "AlmanacOffset": {
+          "x": 40,
+          "y": 130
+        },
+        "AlmanacScale": 0.7,
+        "ShadowOffset": {
+          "x": 55,
+          "y": -50,
+          "z": 0.8
+        },
+        "ShadowScaling": {
+          "x": 4.5,
+          "y": 4.5
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness8"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed3"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ],
+        "CanTriggerZombieWin": false,
+        "IsValidPinchTarget": false,
+        "CanBeFlicked": false,
+        "# Zomboss properties": 0,
+        "SquashZombies": true,
+        "SquashGridItems": false,
+        "MinColumn": 5,
+        "MaxColumn": 7,
+        "HideDuringIntro": false,
+        "PowerUpDamageModifier": 0.25,
+        "CrosshairPopAnim": "POPANIM_EFFECTS_ZOMBOSS_MISSILE_EXPLOSION_COMMON",
+        "CrosshairAnimation": "missile_lock_reticle",
+        "RocketAnimation": "missile",
+        "RocketExplosionAnimation": "missile_explosion",
+        "Stages": [
+          {
+            "Actions": [
+              "RTID(ZombossFutureWalk1@ZombieActions)",
+              "RTID(ZombossFutureSpawn1@CurrentLevel)",
+              "RTID(SnowMissile1@CurrentLevel)"
+            ],
+            "HitPoints": 8500,
+            "Level": 1,
+            "DamageIndexFull": 0,
+            "DamageIndexHalf": 0,
+            "AnimRateModifier": 1,
+            "ChilledDurationFromFrozen": 10,
+            "IdleTime": {
+              "Min": 2,
+              "Max": 3
+            },
+            "RetreatAction": "RTID(ZombossRetreatJump@ZombieActions)",
+            "StunTime": 3,
+            "StunDamageScale": 1.25,
+            "StunDamageColorFlash": {
+              "mRed": 255,
+              "mGreen": 200,
+              "mBlue": 200,
+              "mAlpha": 255
+            },
+            "StunStaggerBackMovement": 80,
+            "StunStaggerBackTime": 0.4
+          },
+          {
+            "Actions": [
+              "RTID(ZombossFutureWalk2@ZombieActions)",
+              "RTID(ZombossFutureSpawn2@CurrentLevel)",
+              "RTID(SnowMissile2@CurrentLevel)",
+              "RTID(ZombossFutureRush2@ZombieActions)"
+            ],
+            "HitPoints": 12000,
+            "Level": 1,
+            "DamageIndexFull": 3,
+            "DamageIndexHalf": 3,
+            "AnimRateModifier": 1.1,
+            "ChilledDurationFromFrozen": 10,
+            "IdleTime": {
+              "Min": 1,
+              "Max": 2
+            },
+            "RetreatAction": "RTID(ZombossRetreatJump@ZombieActions)",
+            "StunTime": 2.5,
+            "StunDamageScale": 1.25,
+            "StunDamageColorFlash": {
+              "mRed": 255,
+              "mGreen": 200,
+              "mBlue": 200,
+              "mAlpha": 255
+            },
+            "StunStaggerBackMovement": 80,
+            "StunStaggerBackTime": 0.4
+          },
+          {
+            "Actions": [
+              "RTID(ZombossFutureWalk3@ZombieActions)",
+              "RTID(ZombossFutureSpawn3@CurrentLevel)",
+              "RTID(SnowMissile3@CurrentLevel)",
+              "RTID(ZombossFutureRush3@ZombieActions)"
+            ],
+            "HitPoints": 15500,
+            "Level": 1,
+            "DamageIndexFull": 6,
+            "DamageIndexHalf": 6,
+            "AnimRateModifier": 1.25,
+            "ChilledDurationFromFrozen": 10,
+            "IdleTime": {
+              "Min": 1,
+              "Max": 2
+            },
+            "RetreatAction": "RTID(ZombossRetreatJump@ZombieActions)",
+            "StunTime": 2,
+            "StunDamageScale": 1.25,
+            "StunDamageColorFlash": {
+              "mRed": 255,
+              "mGreen": 200,
+              "mBlue": 200,
+              "mAlpha": 255
+            },
+            "StunStaggerBackMovement": 80,
+            "StunStaggerBackTime": 0.4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Tiles"
+      ],
+      "objclass": "PowerTileProperties",
+      "objdata": {
+        "ResourceGroupNames": [
+          "PowerTileModule"
+        ],
+        "LinkedTiles": [
+          {
+            "Group": "alpha",
+            "Location": {
+              "mX": 1,
+              "mY": 1
+            }
+          },
+          {
+            "Group": "alpha",
+            "Location": {
+              "mX": 3,
+              "mY": 3
+            }
+          },
+          {
+            "Group": "beta",
+            "Location": {
+              "mX": 2,
+              "mY": 0
+            }
+          },
+          {
+            "Group": "beta",
+            "Location": {
+              "mX": 1,
+              "mY": 2
+            }
+          },
+          {
+            "Group": "beta",
+            "Location": {
+              "mX": 2,
+              "mY": 4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombossFireActionDefinition",
+      "aliases": [
+        "SnowMissile1"
+      ],
+      "objdata": {
+        "Weight": 9,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "FireMinColumn": 0,
+        "FireMaxColumn": 4,
+        "FireRowRange": 3,
+        "FireTargetPlantWeight": 6,
+        "FireTargetEmptyWeight": 0,
+        "FireTargetRailsWeight": 0,
+        "FireRocketHitTime": 0.75,
+        "FireRocketSpeed": 500,
+        "FireRocketDropSound": "Play_Zomb_Future_Zomboss_Attack_Projectile_Impact_Whistle",
+        "FireRocketCount": {
+          "Min": 1,
+          "Max": 1
+        },
+        "FireTargetTilesWeight": 2
+      }
+    },
+    {
+      "objclass": "ZombossFireActionDefinition",
+      "aliases": [
+        "SnowMissile2"
+      ],
+      "objdata": {
+        "Weight": 4,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "FireMinColumn": 0,
+        "FireMaxColumn": 4,
+        "FireRowRange": 3,
+        "FireTargetPlantWeight": 3,
+        "FireTargetEmptyWeight": 0,
+        "FireTargetRailsWeight": 0,
+        "FireRocketHitTime": 0.75,
+        "FireRocketSpeed": 500,
+        "FireRocketDropSound": "Play_Zomb_Future_Zomboss_Attack_Projectile_Impact_Whistle",
+        "FireRocketCount": {
+          "Min": 1,
+          "Max": 1
+        },
+        "FireTargetTilesWeight": 2
+      }
+    },
+    {
+      "objclass": "ZombossFireActionDefinition",
+      "aliases": [
+        "SnowMissile3"
+      ],
+      "objdata": {
+        "Weight": 6,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "FireMinColumn": 0,
+        "FireMaxColumn": 4,
+        "FireRowRange": 3,
+        "FireTargetPlantWeight": 1,
+        "FireTargetEmptyWeight": 0,
+        "FireTargetRailsWeight": 0,
+        "FireRocketHitTime": 0.75,
+        "FireRocketSpeed": 500,
+        "FireRocketDropSound": "Play_Zomb_Future_Zomboss_Attack_Projectile_Impact_Whistle",
+        "FireRocketCount": {
+          "Min": 1,
+          "Max": 2
+        },
+        "FireTargetTilesWeight": 2
+      }
+    },
+    {
+      "aliases": [
+        "WeekTheme"
+      ],
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "zombie_sun"
+        ]
+      }
+    }
+  ]
+}

@@ -8,7 +8,7 @@
         "Description": "[S35_N15_CART_DESC]",
         "Name": "[S35_N15_CART_NAME]",
         "LevelNumber": 7,
-        "StartingSun": 250,
+        "StartingSun": 450,
         "ZombieMaxLevel": 1,
         "IsArtifactDisabled": false,
         "Loot": "RTID(DefaultLoot@LevelModules)",
@@ -657,7 +657,7 @@
             "GridY": 0
           },
           {
-            "PlantType": "sunflower",
+            "PlantType": "wallnut",
             "GridX": 2,
             "GridY": 1
           },
@@ -667,7 +667,7 @@
             "GridY": 2
           },
           {
-            "PlantType": "sunflower",
+            "PlantType": "wallnut",
             "GridX": 2,
             "GridY": 3
           },
@@ -685,8 +685,8 @@
       ],
       "objclass": "HeianNinjaZombieSpawnerProps",
       "objdata": {
-        "ColumnStart": 4,
-        "ColumnEnd": 5,
+        "ColumnStart": 5,
+        "ColumnEnd": 6,
         "GroupSize": 1,
         "SpiderCount": 1,
         "SpiderZombieName": "heian_ninja",
@@ -702,8 +702,8 @@
       ],
       "objclass": "HeianNinjaZombieSpawnerProps",
       "objdata": {
-        "ColumnStart": 4,
-        "ColumnEnd": 5,
+        "ColumnStart": 5,
+        "ColumnEnd": 6,
         "GroupSize": 1,
         "SpiderCount": 1,
         "SpiderZombieName": "heian_ninja",
@@ -719,8 +719,8 @@
       ],
       "objclass": "HeianNinjaZombieSpawnerProps",
       "objdata": {
-        "ColumnStart": 4,
-        "ColumnEnd": 5,
+        "ColumnStart": 5,
+        "ColumnEnd": 6,
         "GroupSize": 1,
         "SpiderCount": 2,
         "SpiderZombieName": "heian_ninja",
@@ -736,8 +736,8 @@
       ],
       "objclass": "HeianNinjaZombieSpawnerProps",
       "objdata": {
-        "ColumnStart": 4,
-        "ColumnEnd": 5,
+        "ColumnStart": 5,
+        "ColumnEnd": 6,
         "GroupSize": 1,
         "SpiderCount": 2,
         "SpiderZombieName": "heian_ninja",
@@ -753,8 +753,8 @@
       ],
       "objclass": "HeianNinjaZombieSpawnerProps",
       "objdata": {
-        "ColumnStart": 4,
-        "ColumnEnd": 5,
+        "ColumnStart": 5,
+        "ColumnEnd": 6,
         "GroupSize": 1,
         "SpiderCount": 3,
         "SpiderZombieName": "heian_ninja",
@@ -770,8 +770,8 @@
       ],
       "objclass": "HeianNinjaZombieSpawnerProps",
       "objdata": {
-        "ColumnStart": 4,
-        "ColumnEnd": 6,
+        "ColumnStart": 5,
+        "ColumnEnd": 7,
         "GroupSize": 1,
         "SpiderCount": 4,
         "SpiderZombieName": "heian_ninja",
@@ -787,8 +787,8 @@
       ],
       "objclass": "HeianNinjaZombieSpawnerProps",
       "objdata": {
-        "ColumnStart": 4,
-        "ColumnEnd": 6,
+        "ColumnStart": 5,
+        "ColumnEnd": 7,
         "GroupSize": 1,
         "SpiderCount": 5,
         "SpiderZombieName": "heian_ninja",
@@ -804,8 +804,8 @@
       ],
       "objclass": "HeianNinjaZombieSpawnerProps",
       "objdata": {
-        "ColumnStart": 4,
-        "ColumnEnd": 6,
+        "ColumnStart": 5,
+        "ColumnEnd": 7,
         "GroupSize": 1,
         "SpiderCount": 6,
         "SpiderZombieName": "heian_ninja",
@@ -821,8 +821,8 @@
       ],
       "objclass": "HeianNinjaZombieSpawnerProps",
       "objdata": {
-        "ColumnStart": 4,
-        "ColumnEnd": 6,
+        "ColumnStart": 5,
+        "ColumnEnd": 7,
         "GroupSize": 1,
         "SpiderCount": 8,
         "SpiderZombieName": "heian_ninja",
@@ -838,8 +838,8 @@
       ],
       "objclass": "HeianNinjaZombieSpawnerProps",
       "objdata": {
-        "ColumnStart": 4,
-        "ColumnEnd": 6,
+        "ColumnStart": 5,
+        "ColumnEnd": 7,
         "GroupSize": 1,
         "SpiderCount": 8,
         "SpiderZombieName": "heian_ninja",
