@@ -1,0 +1,725 @@
+{
+    "#comment": "rift_1624",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[PLAYERS_TRIP_TO_RIFT]",
+        "LevelMutator": "RTID(LevelMutator@CurrentLevel)",
+        "LevelNumber": 3,
+        "DisablePlantBoosts": false,
+        "Loot": "",
+        "Modules": [
+          "RTID(SteamMowers@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(FrozenPlantPlacement@CurrentLevel)",
+          "RTID(FrozenZombiePlacement@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(PerkActivator@CurrentLevel)",
+          "RTID(LastStand@CurrentLevel)"
+        ],
+        "Name": "[RIFT_LEVEL_NAME]",
+        "NormalPresentTable": "egypt_normal_01",
+        "PerksDisabledInLevel": [ "moarscore", "bossbustercannon" ],
+        "PerksDisabledPerDifficulty": [
+          [],
+          [],
+          []
+        ],
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(SteamStage@LevelModules)",
+        "VictoryModule": "RTID(RiftOutro@LevelModules)"
+      }
+    },
+    {
+      "aliases": [
+        "LastStand"
+      ],
+      "objclass": "LastStandMinigameProperties",
+      "objdata": {
+        "PreSeedchooserFlow": "rift",
+        "StartingPlantfood": 0,
+        "StartingSun": 1850
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "ExcludeListSunProducers": true,
+        "PlantExcludeList": [
+          "iceburg",
+          "imppear",
+          "puffshroom",
+          "toadstool",
+          "goldleaf",
+          "stallia",
+          "blover",
+          "spearmint",
+          "peppermint",
+          "appeasemint",
+          "enforcemint",
+          "concealmint",
+          "filamint",
+          "wintermint",
+          "bombardmint",
+          "armamint",
+          "ailmint",
+          "reinforcemint",
+          "containmint",
+          "enchantmint"
+        ],
+        "SelectionMethod": "chooser"
+      }
+    },
+    {
+      "aliases": [
+        "FrozenPlantPlacement"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "Condition": "icecubed",
+            "GridX": 7,
+            "GridY": 1,
+            "TypeName": "cherry_bomb"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 7,
+            "GridY": 3,
+            "TypeName": "cherry_bomb"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "FrozenZombiePlacement"
+      ],
+      "objclass": "InitialZombieProperties",
+      "objdata": {
+        "InitialZombiePlacements": [
+          {
+            "Condition": "icecubed",
+            "GridX": 8,
+            "GridY": 0,
+            "TypeName": "dark_imp"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 8,
+            "GridY": 2,
+            "TypeName": "dark_imp"
+          },
+          {
+            "Condition": "icecubed",
+            "GridX": 8,
+            "GridY": 4,
+            "TypeName": "dark_imp"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {
+            "MaxPoints": 3500,
+            "PointIncrementPerWave": 200,
+            "StartingPoints": 1000,
+            "StartingWave": 0,
+            "ZombiePool": [
+              "RTID(roman_healer@ZombieTypes)",
+              "RTID(mummy_armor2@ZombieTypes)",
+              "RTID(iceage_hunter@ZombieTypes)"
+            ]
+          }
+        ],
+        "ManualStartup": true,
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "PerkActivator"
+      ],
+      "objclass": "PerkHandlerModuleProperties",
+      "objdata": {}
+    },
+    {
+      "aliases": [
+        "LevelMutator"
+      ],
+      "objclass": "LevelMutatorModuleProperties",
+      "objdata": {
+        "MutatorTables": [
+          "RTID(MutatorPropsRiftLastStand@LevelMutatorTables)",
+          "RTID(MutatorGridRiftMold3@LevelMutatorTables)",
+          "RTID(LocalChallengeMutator@CurrentLevel)",
+          "RTID(LocalMainChallengeMutator@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LocalMainChallengeMutator"
+      ],
+      "objclass": "LevelMutatorTableProps",
+      "objdata": {
+        "Tables": [
+          {
+            "Level": 0,
+            "ModuleType": "mainchallenge",
+            "Modules": [
+              "RTID(BeatTheLevel@CurrentLevel)"
+            ]
+          },
+          {
+            "Level": 1,
+            "ModuleType": "mainchallenge",
+            "Modules": [
+              "RTID(BeatTheLevel@CurrentLevel)"
+            ]
+          },
+          {
+            "Level": 2,
+            "ModuleType": "mainchallenge",
+            "Modules": [
+              "RTID(BeatTheLevel@CurrentLevel)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "BeatTheLevel"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[STARCHALLENGE_RIFT_NORMAL]",
+        "DescriptiveName": "[STARCHALLENGE_RIFT_NORMAL_NAME]"
+      }
+    },
+
+    {
+      "aliases": [
+        "LocalChallengeMutator"
+      ],
+      "objclass": "LevelMutatorTableProps",
+      "objdata": {
+        "Tables": [
+          {
+            "Level": 0,
+            "ModuleType": "bonuschallenge",
+            "Modules": [
+              "RTID(KillZombies1@CurrentLevel)"
+            ]
+          },
+          {
+            "Level": 1,
+            "ModuleType": "bonuschallenge",
+            "Modules": [
+              "RTID(KillZombies2@CurrentLevel)",
+              "RTID(PlantsLost2@CurrentLevel)"
+            ]
+          },
+          {
+            "Level": 2,
+            "ModuleType": "bonuschallenge",
+            "Modules": [
+              "RTID(KillZombies3@CurrentLevel)",
+              "RTID(PlantsLost3@CurrentLevel)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "KillZombies1"
+      ],
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "Time": 60,
+        "ZombiesToKill": 35
+      }
+    },
+    {
+      "aliases": [
+        "KillZombies2"
+      ],
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "Time": 50,
+        "ZombiesToKill": 35
+      }
+    },
+    {
+      "aliases": [
+        "KillZombies3"
+      ],
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "Time": 35,
+        "ZombiesToKill": 35
+      }
+    },
+    {
+      "aliases": [
+        "PlantsLost2"
+      ],
+      "objclass": "StarChallengePlantsLostProps",
+      "objdata": {
+        "MaximumPlantsLost": 5
+      }
+    },
+    {
+      "aliases": [
+        "PlantsLost3"
+      ],
+      "objclass": "StarChallengePlantsLostProps",
+      "objdata": {
+        "MaximumPlantsLost": 3
+      }
+    },
+    {
+      "aliases": [
+        "LevelDifficultyScaling"
+      ],
+      "objclass": "LevelDifficultyScalingModuleProperties",
+      "objdata": {
+        "DifficultyRulesType": "RiftDifficulty",
+        "ZombieLevelSwaps": [
+          {
+            "Level": 0,
+            "Swaps": [
+              {
+                "From": "RTID(steam_gentleman@ZombieTypes)",
+                "To": [
+                  "RTID(steam_gentleman@ZombieTypes)",
+                  "RTID(steam_stove@ZombieTypes)"
+                ]
+              },
+              {
+                "From": "RTID(cowboy_armor1@ZombieTypes)",
+                "To": [
+                  "RTID(cowboy_armor1@ZombieTypes)",
+                  "RTID(lostcity_armor1@ZombieTypes)",
+                  "RTID(steam_gentleman@ZombieTypes)",
+                  "RTID(steam_stove@ZombieTypes)"
+                ]
+              },
+              {
+                "From": "RTID(heian_armor2@ZombieTypes)",
+                "To": [
+                  "RTID(heian_armor2@ZombieTypes)",
+                  "RTID(iceage_armor2@ZombieTypes)",
+                  "RTID(cowboy_armor1@ZombieTypes)",
+                  "RTID(lostcity_armor1@ZombieTypes)"
+                ]
+              }
+            ]
+          },
+          {
+            "Level": 4,
+            "Swaps": [
+              {
+                "From": "RTID(steam_gentleman@ZombieTypes)",
+                "To": [
+                  "RTID(steam_gentleman@ZombieTypes)",
+                  "RTID(steam_stove@ZombieTypes)"
+                ]
+              },
+              {
+                "From": "RTID(cowboy_armor1@ZombieTypes)",
+                "To": [
+                  "RTID(cowboy_armor1@ZombieTypes)",
+                  "RTID(lostcity_armor1@ZombieTypes)"
+                ]
+              },
+              {
+                "From": "RTID(heian_armor2@ZombieTypes)",
+                "To": [
+                  "RTID(heian_armor2@ZombieTypes)",
+                  "RTID(iceage_armor2@ZombieTypes)"
+                ]
+              }
+            ]
+          },
+          {
+            "Level": 7,
+            "Swaps": [
+              {
+                "From": "RTID(steam_gentleman@ZombieTypes)",
+                "To": [
+                  "RTID(cowboy_armor1@ZombieTypes)",
+                  "RTID(lostcity_armor1@ZombieTypes)",
+                  "RTID(steam_gentleman@ZombieTypes)",
+                  "RTID(steam_stove@ZombieTypes)"
+                ]
+              },
+              {
+                "From": "RTID(cowboy_armor1@ZombieTypes)",
+                "To": [
+                  "RTID(heian_armor2@ZombieTypes)",
+                  "RTID(iceage_armor2@ZombieTypes)",
+                  "RTID(cowboy_armor1@ZombieTypes)",
+                  "RTID(lostcity_armor1@ZombieTypes)"
+                ]
+              },
+              {
+                "From": "RTID(heian_armor2@ZombieTypes)",
+                "To": [
+                  "RTID(heian_armor2@ZombieTypes)",
+                  "RTID(iceage_armor2@ZombieTypes)"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "FlagWaveInterval": 4,
+        "WaveCount": 12,
+        "WaveSpendingPointIncrement": 100,
+        "WaveSpendingPoints": 0,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(steam_gentleman@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(steam_gentleman@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(steam_gentleman@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+
+        "Zombies": [
+          {
+            "Type": "RTID(poncho@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(steam_gentleman@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(steam_gentleman@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(steam_gentleman@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(steam_gentleman@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cowboy_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+
+        "Zombies": [
+          {
+            "Type": "RTID(heian_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(steam_gentleman@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(heian_armor2@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(cowboy_armor1@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+
+        "Zombies": [
+          {
+            "Row": "3",
+            "Type": "RTID(heian_armor2@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(poncho@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Row": "3",
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(steam_gentleman@ZombieTypes)"
+          },
+          {
+            "Row": "5",
+            "Type": "RTID(poncho@ZombieTypes)"
+          },
+          {
+            "Row": "1",
+            "Type": "RTID(poncho@ZombieTypes)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(cowboy_armor1@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(cowboy_armor1@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(heian_armor2@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Row": "2",
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(poncho@ZombieTypes)"
+          },
+          {
+            "Type": "RTID(poncho@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+
+        "Zombies": [
+          {
+            "Row": "1",
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          },
+          {
+            "Row": "5",
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "4",
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          },
+          {
+            "Row": "5",
+            "Type": "RTID(poncho@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(poncho@ZombieTypes)"
+          },
+          {
+            "Row": "prev",
+            "Type": "RTID(steam_gentleman@ZombieTypes)"
+          },
+          {
+            "Row": "prev",
+            "Type": "RTID(heian_armor2@ZombieTypes)"
+          },
+          {
+            "Row": "prev",
+            "Type": "RTID(heian_armor2@ZombieTypes)"
+          },
+          {
+            "Row": "prev",
+            "Type": "RTID(heian_armor2@ZombieTypes)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          },
+          {
+            "Row": "5",
+            "Type": "RTID(modern_superfanimp@ZombieTypes)"
+          }
+        ]
+      }
+    }
+  ],
+    "version": 1
+}
