@@ -152,7 +152,7 @@
                     {
                         "GridX": 2,
                         "GridY": 2,
-                        "PlantType": "banana"
+                        "PlantType": "seashooter"
                     }
                 ]
             }
@@ -354,20 +354,20 @@
                 ],
                 "InitialPlantList": [
                     {
-                        "PlantType": "bowlingbulb",
-                        "Weight": 20
+                        "PlantType": "nagasalak",
+                        "Weight": 40
                     },
                     {
                         "PlantType": "lilypad",
-                        "Weight": 15
+                        "Weight": 8
                     },
                     {
                         "PlantType": "elaeocarpus",
                         "Weight": 25
                     },
                     {
-                        "PlantType": "tanglekelp",
-                        "Weight": 10
+                        "PlantType": "seaderris",
+                        "Weight": 5
                     }
                 ],
                 "SpeedConditions": [
@@ -1001,8 +1001,8 @@
             "objdata": {
                 "Add": [
                     {
-                        "Type": "RTID(tanglekelp@PlantTypes)",
-                        "Weight": 15
+                        "Type": "RTID(seaderris@PlantTypes)",
+                        "Weight": 5
                     }
                 ],
                 "Remove": []
