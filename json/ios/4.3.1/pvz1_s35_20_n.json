@@ -1,0 +1,323 @@
+{
+  "version": 1,
+  "#comment": "PVZ1 S35 N20",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[S35_N20_CAMEL_DESC]",
+        "Name": "[S35_N20_CAMEL_NAME]",
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": "",
+        "LevelNumber": 4,
+        "StartingSun": 0,
+        "ZombieMaxLevel": 1,
+        "IsArtifactDisabled": true,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "Modules": [
+          "RTID(NoTheme@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(CamelMinigame@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(Sliders@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "camel_onehump_touch",
+          "camel_twohump_touch",
+          "camel_manyhump_touch"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CamelMinigame"
+      ],
+      "objclass": "CamelMinigameProperties",
+      "objdata": {
+        "ShowTutorial": false,
+        "CardTypesUsed": 4,
+        "CardMatchingTime": 0.5,
+        "CardMatchTime": 0,
+        "CardNoMatchTime": 1.5,
+        "InitialTutorialZombieRiseDelay": 2,
+        "CamelSegmentRiseStagger": 0.33,
+        "MinSpawnXStart": 550,
+        "MinSpawnXEnd": 550,
+        "MaxSpawnX": 600,
+        "AdditionalXBufferBetweenChains": 85
+      }
+    },
+    {
+      "aliases": [
+        "Sliders"
+      ],
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 5,
+            "GridY": 0,
+            "TypeName": "slider_down"
+          },
+          {
+            "GridX": 4,
+            "GridY": 2,
+            "TypeName": "slider_up"
+          },
+          {
+            "GridX": 4,
+            "GridY": 4,
+            "TypeName": "slider_up"
+          },
+          {
+            "GridX": 6,
+            "GridY": 1,
+            "TypeName": "slider_down"
+          },
+          {
+            "GridX": 6,
+            "GridY": 3,
+            "TypeName": "slider_down"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Challenges"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "Goal1"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[S35_N20_CAMEL_WIN_DESC]",
+        "DescriptiveName": "[S35_N20_CAMEL_WIN_NAME]"
+      }
+    },
+    {
+      "aliases": [
+        "Goal2"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[S35_N20_CAMEL_WIN_DESC]",
+        "DescriptiveName": "[S35_N20_CAMEL_WIN_NAME]"
+      }
+    },
+    {
+      "aliases": [
+        "Goal3"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[S35_N20_CAMEL_WIN_DESC]",
+        "DescriptiveName": "[S35_N20_CAMEL_WIN_NAME]"
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(camel_onehump_touch@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(camel_onehump_touch@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(camel_onehump_touch@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(camel_twohump_touch@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(camel_twohump_touch@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(camel_twohump_touch@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(camel_onehump_touch@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(camel_manyhump_touch@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(camel_twohump_touch@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(camel_twohump_touch@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(camel_manyhump_touch@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(camel_twohump_touch@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "WaveModule"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "DynamicZombies": []
+      }
+    },
+    {
+      "aliases": [
+        "Waves"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 6,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 3,
+        "SuppressFlagZombie": true,
+        "MinNextWaveHealthPercentage": 0.35,
+        "MaxNextWaveHealthPercentage": 0.35,
+        "ZombieCountdownFirstWaveSecs": 8,
+        "ZombieCountdownHugeWaveDelay": 3,
+        "DescriptionName": "[S35_N20_CAMEL_MODE]",
+        "Description": "[S35_N20_CAMEL_MODE_DESC]"
+      }
+    },
+    {
+      "aliases": [
+        "NoTheme"
+      ],
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": []
+      }
+    }
+  ]
+}
