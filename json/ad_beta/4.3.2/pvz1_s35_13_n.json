@@ -1,0 +1,977 @@
+{
+  "version": 1,
+  "#comment": "S35 N13",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[S35_N13_MAYBEE_DESC]",
+        "Name": "[S35_N13_MAYBEE_NAME]",
+        "LevelNumber": 5,
+        "StartingSun": 0,
+        "ZombieMaxLevel": 2,
+        "IsArtifactDisabled": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(StartingBeans@CurrentLevel)",
+          "RTID(LeftMold@CurrentLevel)",
+          "RTID(Rails@CurrentLevel)",
+          "RTID(StartingSunAdjustment@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "christmas",
+          "christmas_armor1",
+          "christmas_imp2",
+          "pole_vaulting_feastivus",
+          "christmas_armor2",
+          "christmas_flag",
+          "chicken_farmer",
+          "zombie_supernova_gargantuar",
+          "ladder_festival",
+          "nutcracker"
+        ],
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": ""
+      }
+    },
+    {
+      "objclass": "StageModuleProperties",
+      "aliases": [
+        "ChristmasLawn"
+      ],
+      "objdata": {
+        "ResourceGroupNames": [
+          "Egypt_Gravestone",
+          "Game_Tombstones_Dynamic",
+          "Tombstone_Dark_Effects",
+          "DelayLoad_Background_Autumn_Late",
+          "AudioTutorial"
+        ],
+        "GroupsToUnloadForAds": [
+          "DelayLoad_Background_Autumn_Late"
+        ],
+        "StagePrefix": "Autumn_Late",
+        "BackgroundResourceGroup": "DelayLoad_Background_Autumn_Late",
+        "BackgroundImagePrefix": "IMAGE_BACKGROUNDS_AUTUMN_LATE",
+        "LevelPowerupSet": "LevelPowerupsDefault",
+        "BasicZombieTypeName": "christmas",
+        "FlagZombieTypeName": "christmas_flag",
+        "Armor1ZombieTypeName": "christmas_armor1",
+        "Armor2ZombieTypeName": "christmas_armor2",
+        "MusicSuffix": "Twister",
+        "AmbientAudioSuffix": "Amb_Tutorial_Garden_BG_LP",
+        "RailcartDefaultTypeName": "railcart_cowboy",
+        "GravestoneDefaultTypeName": "gravestone_tutorial",
+        "DisabledStreetCells": [
+          {
+            "mX": 0,
+            "mY": 0
+          },
+          {
+            "mX": 0,
+            "mY": 1
+          },
+          {
+            "mX": 0,
+            "mY": 2
+          },
+          {
+            "mX": 0,
+            "mY": 3
+          },
+          {
+            "mX": 0,
+            "mY": 4
+          },
+          {
+            "mX": 0,
+            "mY": 5
+          },
+          {
+            "mX": 0,
+            "mY": 6
+          },
+          {
+            "mX": 0,
+            "mY": 7
+          },
+          {
+            "mX": 0,
+            "mY": 8
+          },
+          {
+            "mX": 0,
+            "mY": 9
+          },
+          {
+            "mX": 1,
+            "mY": 0
+          },
+          {
+            "mX": 1,
+            "mY": 1
+          },
+          {
+            "mX": 1,
+            "mY": 2
+          },
+          {
+            "mX": 1,
+            "mY": 3
+          },
+          {
+            "mX": 1,
+            "mY": 4
+          },
+          {
+            "mX": 1,
+            "mY": 5
+          },
+          {
+            "mX": 1,
+            "mY": 6
+          },
+          {
+            "mX": 1,
+            "mY": 7
+          },
+          {
+            "mX": 1,
+            "mY": 8
+          },
+          {
+            "mX": 1,
+            "mY": 9
+          },
+          {
+            "mX": 2,
+            "mY": 0
+          },
+          {
+            "mX": 2,
+            "mY": 1
+          },
+          {
+            "mX": 2,
+            "mY": 2
+          },
+          {
+            "mX": 2,
+            "mY": 3
+          },
+          {
+            "mX": 2,
+            "mY": 4
+          },
+          {
+            "mX": 2,
+            "mY": 5
+          },
+          {
+            "mX": 2,
+            "mY": 6
+          },
+          {
+            "mX": 2,
+            "mY": 7
+          },
+          {
+            "mX": 2,
+            "mY": 8
+          },
+          {
+            "mX": 2,
+            "mY": 9
+          },
+          {
+            "mX": 3,
+            "mY": 9
+          },
+          {
+            "mX": 5,
+            "mY": 9
+          },
+          {
+            "mX": 7,
+            "mY": 9
+          },
+          {
+            "mX": 7,
+            "mY": 8
+          },
+          {
+            "mX": 7,
+            "mY": 7
+          },
+          {
+            "mX": 8,
+            "mY": 9
+          },
+          {
+            "mX": 8,
+            "mY": 8
+          },
+          {
+            "mX": 8,
+            "mY": 7
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "plant_fastcd"
+        ]
+      },
+      "aliases": [
+        "WeekTheme"
+      ]
+    },
+    {
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "DropDelayConditions": [
+          {
+            "MaxPackets": 0,
+            "Delay": 3
+          },
+          {
+            "MaxPackets": 1,
+            "Delay": 4
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 100
+          }
+        ],
+        "InitialPlantList": [
+          {
+            "Weight": 300,
+            "MaxCount": 5,
+            "MaxWeightFactor": 0,
+            "MinCount": 0,
+            "MinWeightFactor": 1,
+            "iLevel": 1,
+            "PlantType": "maybee"
+          },
+          {
+            "Weight": 50,
+            "MaxCount": 3,
+            "MaxWeightFactor": 0,
+            "MinCount": 0,
+            "MinWeightFactor": 1,
+            "iLevel": 1,
+            "PlantType": "stallia"
+          },
+          {
+            "Weight": 100,
+            "MaxCount": 1,
+            "MaxWeightFactor": 0,
+            "MinCount": 0,
+            "MinWeightFactor": 1,
+            "iLevel": 1,
+            "PlantType": "lightningreed"
+          },
+          {
+            "Weight": 50,
+            "MaxCount": 1,
+            "MaxWeightFactor": 0,
+            "MinCount": 3,
+            "MinWeightFactor": 1,
+            "iLevel": 1,
+            "PlantType": "chardguard"
+          }
+        ]
+      },
+      "aliases": [
+        "ConveyorBelt"
+      ]
+    },
+    {
+      "objclass": "LevelMutatorStartSunProps",
+      "objdata": {
+        "StartSunModifier": -250
+      },
+      "aliases": [
+        "StartingSunAdjustment"
+      ]
+    },
+    {
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 0,
+            "GridY": 0,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 0,
+            "GridY": 2,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 0,
+            "GridY": 4,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 1,
+            "GridY": 0,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 1,
+            "GridY": 3,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 1,
+            "GridY": 4,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 2,
+            "GridY": 0,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 2,
+            "GridY": 1,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 2,
+            "GridY": 2,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 2,
+            "GridY": 3,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 2,
+            "GridY": 4,
+            "TypeName": "fake_mold"
+          }
+        ]
+      },
+      "aliases": [
+        "LeftMold"
+      ]
+    },
+    {
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Rails": [
+          {
+            "Column": 4,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ],
+        "Railcarts": [
+          {
+            "Column": 4,
+            "Row": 2
+          }
+        ]
+      },
+      "aliases": [
+        "Rails"
+      ]
+    },
+    {
+      "objclass": "LevelMutatorStartingPlantfoodProps",
+      "objdata": {
+        "StartingPlantfoodOverride": 0
+      },
+      "aliases": [
+        "StartingBeans"
+      ]
+    },
+    {
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      },
+      "aliases": [
+        "Challenges"
+      ]
+    },
+    {
+      "objclass": "ApplyZombieConditionsChallengeProps",
+      "objdata": {
+        "ConditionToInflict": [
+          "stalled"
+        ],
+        "NumZombieConditionsToApply": 8
+      },
+      "aliases": [
+        "Goal1"
+      ]
+    },
+    {
+      "objclass": "StarChallengeSimultaneousPlantsProps",
+      "objdata": {
+        "MaximumPlants": 20
+      },
+      "aliases": [
+        "Goal2"
+      ]
+    },
+    {
+      "objclass": "PlantDefeatZombieChallengeProps",
+      "objdata": {
+        "PlantTypeName": "lightningreed",
+        "NumZombiesToKill": 6,
+        "Description": "[KILL_DESC]"
+      },
+      "aliases": [
+        "Goal3"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N13_MAYBEE_CHARGE_HINT]"
+      },
+      "aliases": [
+        "ChargeHint"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N13_MAYBEE_CART_HINT]"
+      },
+      "aliases": [
+        "CartHint"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 19,
+        "ZombieSpawningRandomJitter": 73
+      },
+      "aliases": [
+        "Offsets1"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets1@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies1"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 37,
+        "ZombieSpawningRandomJitter": 109
+      },
+      "aliases": [
+        "Offsets2"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets2@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies2"
+      ]
+    },
+    {
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 150,
+            "MaxCount": 1,
+            "MaxWeightFactor": 0,
+            "MinCount": 0,
+            "MinWeightFactor": 1,
+            "iLevel": 1,
+            "Type": "RTID(wallnut@PlantTypes)"
+          }
+        ]
+      },
+      "aliases": [
+        "Supply3"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 23,
+        "ZombieSpawningRandomJitter": 83
+      },
+      "aliases": [
+        "Offsets3"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_imp2@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets3@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies3"
+      ]
+    },
+    {
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 150,
+            "MaxCount": 1,
+            "MaxWeightFactor": 0,
+            "MinCount": 0,
+            "MinWeightFactor": 1,
+            "iLevel": 1,
+            "Type": "RTID(lightningreed@PlantTypes)"
+          }
+        ]
+      },
+      "aliases": [
+        "Supply4"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 31,
+        "ZombieSpawningRandomJitter": 127
+      },
+      "aliases": [
+        "Offsets4"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(pole_vaulting_feastivus@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_imp2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_flag@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets4@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies4"
+      ]
+    },
+    {
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Weight": 150,
+            "MaxCount": 2,
+            "MaxWeightFactor": 0,
+            "MinCount": 0,
+            "MinWeightFactor": 1,
+            "iLevel": 1,
+            "Type": "RTID(wallnut@PlantTypes)"
+          }
+        ]
+      },
+      "aliases": [
+        "Supply5"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 17,
+        "ZombieSpawningRandomJitter": 97
+      },
+      "aliases": [
+        "Offsets5"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(ladder_festival@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_imp2@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets5@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies5"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 41,
+        "ZombieSpawningRandomJitter": 113
+      },
+      "aliases": [
+        "Offsets6"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_imp2@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(nutcracker@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets6@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies6"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 29,
+        "ZombieSpawningRandomJitter": 137
+      },
+      "aliases": [
+        "Offsets7"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(pole_vaulting_feastivus@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_imp2@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_imp2@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets7@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies7"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 43,
+        "ZombieSpawningRandomJitter": 89
+      },
+      "aliases": [
+        "Offsets8"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(ladder_festival@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(christmas_armor2@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_imp2@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(pole_vaulting_feastivus@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_flag@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(zombie_supernova_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets8@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies8"
+      ]
+    },
+    {
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "DynamicZombies": []
+      },
+      "aliases": [
+        "WaveModule"
+      ]
+    },
+    {
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 8,
+        "Waves": [
+          [
+            "RTID(CartHint@CurrentLevel)",
+            "RTID(Enemies1@CurrentLevel)"
+          ],
+          [
+            "RTID(ChargeHint@CurrentLevel)",
+            "RTID(Enemies2@CurrentLevel)"
+          ],
+          [
+            "RTID(Supply3@CurrentLevel)",
+            "RTID(Enemies3@CurrentLevel)"
+          ],
+          [
+            "RTID(Supply4@CurrentLevel)",
+            "RTID(Enemies4@CurrentLevel)"
+          ],
+          [
+            "RTID(Supply5@CurrentLevel)",
+            "RTID(Enemies5@CurrentLevel)"
+          ],
+          [
+            "RTID(Enemies6@CurrentLevel)"
+          ],
+          [
+            "RTID(Enemies7@CurrentLevel)"
+          ],
+          [
+            "RTID(Enemies8@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 4,
+        "SuppressFlagZombie": true,
+        "SuppressedDynamicZombieWaves": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "MinNextWaveHealthPercentage": 0.2,
+        "MaxNextWaveHealthPercentage": 0.2,
+        "ZombieCountdownFirstWaveSecs": 12,
+        "ZombieCountdownHugeWaveDelay": 5,
+        "DescriptionName": "[S35_N13_MAYBEE_MODE]",
+        "Description": "[S35_N13_MAYBEE_MODE_DESC]"
+      },
+      "aliases": [
+        "Waves"
+      ]
+    }
+  ]
+}

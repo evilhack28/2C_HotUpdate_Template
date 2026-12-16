@@ -1,0 +1,1158 @@
+{
+  "version": 1,
+  "#comment": "S35 N17",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Name": "[S35_N17_BOX_NAME]",
+        "Description": "[S35_N17_BOX_DESC]",
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": "",
+        "LevelNumber": 1,
+        "StartingSun": 0,
+        "ZombieMaxLevel": 2,
+        "IsArtifactDisabled": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "Modules": [
+          "RTID(TimeEnergy@CurrentLevel)",
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(LastStand@CurrentLevel)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(Box@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "tutorial_gargantuar",
+          "egypt_gargantuar",
+          "pirate_gargantuar",
+          "cowboy_gargantuar",
+          "future_gargantuar",
+          "heian_gargantuar",
+          "iceage_gargantuar",
+          "lostcity_gargantuar",
+          "dark_gargantuar"
+        ]
+      }
+    },
+    {
+      "objclass": "LastStandMinigameProperties",
+      "objdata": {
+        "StartingSun": 10000,
+        "StartingPlantfood": 2,
+        "DisablePlantTags": []
+      },
+      "aliases": [
+        "LastStand"
+      ]
+    },
+    {
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      },
+      "aliases": [
+        "Challenges"
+      ]
+    },
+    {
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "ZombiesToKill": 15,
+        "Time": 10.0
+      },
+      "aliases": [
+        "Goal1"
+      ]
+    },
+    {
+      "objclass": "StarChallengePlantsLostProps",
+      "objdata": {
+        "MaximumPlantsLost": 18
+      },
+      "aliases": [
+        "Goal2"
+      ]
+    },
+    {
+      "objclass": "StarChallengeSaveMowersProps",
+      "objdata": {},
+      "aliases": [
+        "Goal3"
+      ]
+    },
+    {
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "OverrideSeedSlotsCount": 7,
+        "GlobalLevel": 1,
+        "PresetPlantList": []
+      },
+      "aliases": [
+        "SeedBank"
+      ]
+    },
+    {
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "TypeName": "heian_box_plantfood"
+          },
+          {
+            "GridX": 1,
+            "GridY": 3,
+            "TypeName": "heian_box_plantfood"
+          },
+          {
+            "GridX": 7,
+            "GridY": 0,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 7,
+            "GridY": 1,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 7,
+            "GridY": 2,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 7,
+            "GridY": 3,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 7,
+            "GridY": 4,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 8,
+            "GridY": 0,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 8,
+            "GridY": 1,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 8,
+            "GridY": 2,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 8,
+            "GridY": 3,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 8,
+            "GridY": 4,
+            "TypeName": "fake_mold"
+          }
+        ]
+      },
+      "aliases": [
+        "Box"
+      ]
+    },
+    {
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(Waves@CurrentLevel)",
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "ManualStartup": true
+      },
+      "aliases": [
+        "WaveModule"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 97
+      },
+      "aliases": [
+        "BeanOffsets"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 81,
+        "ZombieSpawningRandomJitter": 177
+      },
+      "aliases": [
+        "Offsets1"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 103,
+        "ZombieSpawningRandomJitter": 213
+      },
+      "aliases": [
+        "Offsets2"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 89,
+        "ZombieSpawningRandomJitter": 191
+      },
+      "aliases": [
+        "Offsets3"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 112,
+        "ZombieSpawningRandomJitter": 237
+      },
+      "aliases": [
+        "Offsets4"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 94,
+        "ZombieSpawningRandomJitter": 219
+      },
+      "aliases": [
+        "Offsets5"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 86,
+        "ZombieSpawningRandomJitter": 229
+      },
+      "aliases": [
+        "Offsets6"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 86,
+        "ZombieSpawningRandomJitter": 203
+      },
+      "aliases": [
+        "Offsets7"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 101,
+        "ZombieSpawningRandomJitter": 231
+      },
+      "aliases": [
+        "Offsets8"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 221
+      },
+      "aliases": [
+        "Offsets9"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 91,
+        "ZombieSpawningRandomJitter": 223
+      },
+      "aliases": [
+        "Offsets10"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 70,
+        "ZombieSpawningRandomJitter": 191
+      },
+      "aliases": [
+        "Offsets11"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 68,
+        "ZombieSpawningRandomJitter": 211
+      },
+      "aliases": [
+        "Offsets12"
+      ]
+    },
+    {
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 8,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)",
+            "RTID(Bean2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)",
+            "RTID(Ground3C8@CurrentLevel)",
+            "RTID(Ground3C9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)",
+            "RTID(Bean6@CurrentLevel)",
+            "RTID(Ground6C7@CurrentLevel)",
+            "RTID(Ground6C8@CurrentLevel)",
+            "RTID(Ground6C9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)",
+            "RTID(Ground7C8@CurrentLevel)",
+            "RTID(Ground7C9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)",
+            "RTID(Bean8@CurrentLevel)",
+            "RTID(Ground8C7@CurrentLevel)",
+            "RTID(Ground8C9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)",
+            "RTID(Ground11C7@CurrentLevel)",
+            "RTID(Ground11C8@CurrentLevel)",
+            "RTID(Ground11C9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)",
+            "RTID(Bean12@CurrentLevel)",
+            "RTID(Ground12C7@CurrentLevel)",
+            "RTID(Ground12C8@CurrentLevel)",
+            "RTID(Ground12C9@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 4,
+        "SuppressFlagZombie": false,
+        "SuppressedDynamicZombieWaves": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "MinNextWaveHealthPercentage": 0.6,
+        "MaxNextWaveHealthPercentage": 0.6,
+        "ZombieCountdownFirstWaveSecs": 2,
+        "ZombieCountdownHugeWaveDelay": 3,
+        "DescriptionName": "[S35_N17_BOX_MODE]",
+        "Description": "[S35_N17_BOX_PREVIEW]"
+      },
+      "aliases": [
+        "Waves"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave1"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets1@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave2"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets2@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Bean2"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(BeanOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave3"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets3@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground3C8"
+      ],
+      "objdata": {
+        "ColumnStart": 7,
+        "ColumnEnd": 8,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground3C9"
+      ],
+      "objdata": {
+        "ColumnStart": 8,
+        "ColumnEnd": 9,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave6"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(iceage_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(iceage_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets6@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Bean6"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(BeanOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground6C7"
+      ],
+      "objdata": {
+        "ColumnStart": 6,
+        "ColumnEnd": 7,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground6C8"
+      ],
+      "objdata": {
+        "ColumnStart": 7,
+        "ColumnEnd": 8,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground6C9"
+      ],
+      "objdata": {
+        "ColumnStart": 8,
+        "ColumnEnd": 9,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave7"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(lostcity_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(heian_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(lostcity_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(heian_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets7@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground7C8"
+      ],
+      "objdata": {
+        "ColumnStart": 7,
+        "ColumnEnd": 8,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground7C9"
+      ],
+      "objdata": {
+        "ColumnStart": 8,
+        "ColumnEnd": 9,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave8"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets8@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Bean8"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(BeanOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground8C7"
+      ],
+      "objdata": {
+        "ColumnStart": 6,
+        "ColumnEnd": 7,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground8C9"
+      ],
+      "objdata": {
+        "ColumnStart": 8,
+        "ColumnEnd": 9,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(dark_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave11"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(iceage_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(lostcity_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(iceage_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(iceage_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(lostcity_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pirate_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets11@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground11C7"
+      ],
+      "objdata": {
+        "ColumnStart": 6,
+        "ColumnEnd": 7,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(cowboy_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground11C8"
+      ],
+      "objdata": {
+        "ColumnStart": 7,
+        "ColumnEnd": 8,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground11C9"
+      ],
+      "objdata": {
+        "ColumnStart": 8,
+        "ColumnEnd": 9,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave12"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(lostcity_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(dark_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(iceage_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(iceage_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(lostcity_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(heian_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(heian_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(heian_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(heian_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets12@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Bean12"
+      ],
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(BeanOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground12C7"
+      ],
+      "objdata": {
+        "ColumnStart": 6,
+        "ColumnEnd": 7,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(egypt_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground12C8"
+      ],
+      "objdata": {
+        "ColumnStart": 7,
+        "ColumnEnd": 8,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGroundSpawnerProps",
+      "aliases": [
+        "Ground12C9"
+      ],
+      "objdata": {
+        "ColumnStart": 8,
+        "ColumnEnd": 9,
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(iceage_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(future_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "TimeEnergyModuleProperties",
+      "aliases": [
+        "TimeEnergy"
+      ],
+      "objdata": {
+        "TimeEnergyValueMax": 900.0,
+        "TimeEnergyTriggers": []
+      }
+    },
+    {
+      "objclass": "RiftThemeDemoModuleProperties",
+      "aliases": [
+        "WeekTheme"
+      ],
+      "objdata": {
+        "DemoRiftThemeName": [
+          "plant_melee"
+        ]
+      }
+    }
+  ]
+}

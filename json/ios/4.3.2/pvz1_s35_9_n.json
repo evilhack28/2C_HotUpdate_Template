@@ -1,0 +1,2454 @@
+{
+  "version": 1,
+  "#comment": "S35 N9",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[S35_N09_PUDDLE_DESC]",
+        "Name": "[S35_N09_PUDDLE_NAME]",
+        "LevelNumber": 1,
+        "StartingSun": 750,
+        "ZombieMaxLevel": 2,
+        "IsArtifactDisabled": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(StartingBeans@CurrentLevel)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(WaveModule@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "tutorial",
+          "tutorial_armor1",
+          "tutorial_armor2",
+          "modern_newspaper",
+          "modern_allstar",
+          "modern_balloon",
+          "modern_miner",
+          "explosion_proof",
+          "tutorial_armor4"
+        ],
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": ""
+      }
+    },
+    {
+      "aliases": [
+        "WeekTheme"
+      ],
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "zombie_sun"
+        ]
+      }
+    },
+    {
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "OverrideSeedSlotsCount": 7,
+        "GlobalLevel": 1,
+        "PresetPlantList": [
+          "primalsunflower",
+          "duckpear",
+          "imitater",
+          "seashroom",
+          "guacodile",
+          "lotusshower",
+          "iceburg"
+        ]
+      },
+      "aliases": [
+        "SeedBank"
+      ]
+    },
+    {
+      "objclass": "LevelMutatorStartingPlantfoodProps",
+      "objdata": {
+        "StartingPlantfoodOverride": 0
+      },
+      "aliases": [
+        "StartingBeans"
+      ]
+    },
+    {
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      },
+      "aliases": [
+        "Challenges"
+      ]
+    },
+    {
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "Time": 3,
+        "ZombiesToKill": 4
+      },
+      "aliases": [
+        "Goal1"
+      ]
+    },
+    {
+      "objclass": "StarChallengeSunUsedProps",
+      "objdata": {
+        "MaximumSun": 3600
+      },
+      "aliases": [
+        "Goal2"
+      ]
+    },
+    {
+      "objclass": "StarChallengeSaveMowersProps",
+      "objdata": {},
+      "aliases": [
+        "Goal3"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N09_PUDDLE_KEEP]"
+      },
+      "aliases": [
+        "KeepWaterHint"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N09_PUDDLE_LANES]"
+      },
+      "aliases": [
+        "WaterLanesHint"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 2
+          },
+          {
+            "mX": 5,
+            "mY": 2
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water1"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 17,
+        "ZombieSpawningRandomJitter": 83
+      },
+      "aliases": [
+        "Offsets1"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3"
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets1@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies1"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 0
+          },
+          {
+            "mX": 5,
+            "mY": 0
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water2"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 39,
+        "ZombieSpawningRandomJitter": 109
+      },
+      "aliases": [
+        "Offsets2"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "1"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3"
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets2@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies2"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 4
+          },
+          {
+            "mX": 5,
+            "mY": 4
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water3"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 23,
+        "ZombieSpawningRandomJitter": 97
+      },
+      "aliases": [
+        "Offsets3"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1"
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets3@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies3"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 1
+          },
+          {
+            "mX": 5,
+            "mY": 1
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water4"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 2,
+            "mY": 2
+          },
+          {
+            "mX": 4,
+            "mY": 2
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water4Row3"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 47,
+        "ZombieSpawningRandomJitter": 127
+      },
+      "aliases": [
+        "Offsets4"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_newspaper@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor1@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5"
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "3"
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets4@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies4"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 3
+          },
+          {
+            "mX": 5,
+            "mY": 3
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water5"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 2,
+            "mY": 2
+          },
+          {
+            "mX": 4,
+            "mY": 2
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water5Row3"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 29,
+        "ZombieSpawningRandomJitter": 113
+      },
+      "aliases": [
+        "Offsets5"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor4@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_newspaper@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_allstar@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor1@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor2@CurrentLevel)",
+            "Row": "1",
+            "Level": 2
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets5@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies5"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 2,
+            "mY": 2
+          },
+          {
+            "mX": 4,
+            "mY": 2
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water6"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 0
+          },
+          {
+            "mX": 5,
+            "mY": 0
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water6Row1"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 41,
+        "ZombieSpawningRandomJitter": 139
+      },
+      "aliases": [
+        "Offsets6"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_newspaper@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(modern_newspaper@CurrentLevel)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_balloon@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor4@CurrentLevel)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor2@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets6@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies6"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 2,
+            "mY": 0
+          },
+          {
+            "mX": 4,
+            "mY": 0
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water7"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 4
+          },
+          {
+            "mX": 5,
+            "mY": 4
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water7Row5"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 19,
+        "ZombieSpawningRandomJitter": 101
+      },
+      "aliases": [
+        "Offsets7"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor4@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor2@CurrentLevel)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_allstar@CurrentLevel)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_newspaper@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(explosion_proof@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets7@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies7"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 2,
+            "mY": 4
+          },
+          {
+            "mX": 4,
+            "mY": 4
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water8"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 1
+          },
+          {
+            "mX": 5,
+            "mY": 1
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water8Row2"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 3
+          },
+          {
+            "mX": 5,
+            "mY": 3
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water8Row4"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 43,
+        "ZombieSpawningRandomJitter": 131
+      },
+      "aliases": [
+        "Offsets8"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(explosion_proof@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor4@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor2@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_newspaper@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_miner@CurrentLevel)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor2@CurrentLevel)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets8@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies8"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 2,
+            "mY": 1
+          },
+          {
+            "mX": 4,
+            "mY": 1
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water9"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 2
+          },
+          {
+            "mX": 5,
+            "mY": 2
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water9Row3"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 4
+          },
+          {
+            "mX": 5,
+            "mY": 4
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water9Row5"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 18,
+        "ZombieSpawningRandomJitter": 28
+      },
+      "aliases": [
+        "Offsets9"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Type": "RTID(modern_miner@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(modern_newspaper@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_balloon@CurrentLevel)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(explosion_proof@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_allstar@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor2@CurrentLevel)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor4@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor4@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor4@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets9@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies9"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 2,
+            "mY": 3
+          },
+          {
+            "mX": 4,
+            "mY": 3
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water10"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 0
+          },
+          {
+            "mX": 5,
+            "mY": 0
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water10Row1"
+      ]
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Type": "RTID(puddle@GridItemTypes)",
+            "Count": 1
+          }
+        ],
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 4
+          },
+          {
+            "mX": 5,
+            "mY": 4
+          }
+        ],
+        "IgnoreGraveStone": false,
+        "DisplacePlants": false,
+        "SpawnEffectAnimID": "",
+        "SpawnSoundID": ""
+      },
+      "aliases": [
+        "Water10Row5"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 14,
+        "ZombieSpawningRandomJitter": 28
+      },
+      "aliases": [
+        "Offsets10"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor4@CurrentLevel)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor4@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_newspaper@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_miner@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(modern_allstar@CurrentLevel)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(explosion_proof@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor2@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor4@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor4@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor4@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor4@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor4@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "JitterOffsets": "RTID(Offsets10@CurrentLevel)"
+      },
+      "aliases": [
+        "Enemies10"
+      ]
+    },
+    {
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "DynamicZombies": []
+      },
+      "aliases": [
+        "WaveModule"
+      ]
+    },
+    {
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 10,
+        "Waves": [
+          [
+            "RTID(KeepWaterHint@CurrentLevel)",
+            "RTID(Water1@CurrentLevel)",
+            "RTID(Enemies1@CurrentLevel)"
+          ],
+          [
+            "RTID(Water2@CurrentLevel)",
+            "RTID(Enemies2@CurrentLevel)"
+          ],
+          [
+            "RTID(Water3@CurrentLevel)",
+            "RTID(Enemies3@CurrentLevel)"
+          ],
+          [
+            "RTID(WaterLanesHint@CurrentLevel)",
+            "RTID(Water4@CurrentLevel)",
+            "RTID(Water4Row3@CurrentLevel)",
+            "RTID(Enemies4@CurrentLevel)"
+          ],
+          [
+            "RTID(Water5@CurrentLevel)",
+            "RTID(Water5Row3@CurrentLevel)",
+            "RTID(Enemies5@CurrentLevel)"
+          ],
+          [
+            "RTID(Water6@CurrentLevel)",
+            "RTID(Water6Row1@CurrentLevel)",
+            "RTID(Enemies6@CurrentLevel)"
+          ],
+          [
+            "RTID(Water7@CurrentLevel)",
+            "RTID(Water7Row5@CurrentLevel)",
+            "RTID(Enemies7@CurrentLevel)"
+          ],
+          [
+            "RTID(Water8@CurrentLevel)",
+            "RTID(Water8Row2@CurrentLevel)",
+            "RTID(Water8Row4@CurrentLevel)",
+            "RTID(Enemies8@CurrentLevel)"
+          ],
+          [
+            "RTID(Water9@CurrentLevel)",
+            "RTID(Water9Row3@CurrentLevel)",
+            "RTID(Water9Row5@CurrentLevel)",
+            "RTID(Enemies9@CurrentLevel)"
+          ],
+          [
+            "RTID(Water10@CurrentLevel)",
+            "RTID(Water10Row1@CurrentLevel)",
+            "RTID(Water10Row5@CurrentLevel)",
+            "RTID(Enemies10@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 5,
+        "SuppressFlagZombie": true,
+        "SuppressedDynamicZombieWaves": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "MinNextWaveHealthPercentage": 0.4,
+        "MaxNextWaveHealthPercentage": 0.4,
+        "ZombieCountdownFirstWaveSecs": 8,
+        "ZombieCountdownHugeWaveDelay": 5,
+        "DescriptionName": "[S35_N09_PUDDLE_MODE]",
+        "Description": "[S35_N09_PUDDLE_MODE_DESC]"
+      },
+      "aliases": [
+        "Waves"
+      ]
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "modern_newspaper"
+      ],
+      "objdata": {
+        "TypeName": "modern_newspaper",
+        "ZombieClass": "ZombieModernNewspaper",
+        "Properties": "RTID(ZombieModernNewspaperDefault@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieModernNewspaperGroup"
+        ],
+        "AudioGroups": [
+          "ZombieModernNewspaperAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Newspaper",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_MODERN_NEWSPAPER",
+        "HomeWorld": "modern",
+        "Placeable": true,
+        "BoardAlmanac": true
+      }
+    },
+    {
+      "objclass": "ZombieModernNewspaperProps",
+      "aliases": [
+        "ZombieModernNewspaperDefault"
+      ],
+      "objdata": {
+        "EnragedSpeedScale": 4.0,
+        "EnragedDamageScale": 4.0,
+        "Speed": 0.22,
+        "Hitpoints": 650.0,
+        "EatDPS": 200.0,
+        "AffectedBySliders": true,
+        "CanSpawnPlantFood": true,
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 250,
+        "DiedSun": 100,
+        "WavePointCost": 700,
+        "Weight": 4000,
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0.0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness5"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed3"
+          }
+        ],
+        "ZombieArmorProps": [
+          "RTID(NewspaperDefault@ArmorTypes)"
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "tutorial_armor1"
+      ],
+      "objdata": {
+        "TypeName": "tutorial_armor1",
+        "ZombieClass": "ZombieBasic",
+        "Properties": "RTID(ZombieTutorialArmor1Default@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieTutorialGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Tutorial",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_TUTORIAL_BASIC",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "tutorial"
+      }
+    },
+    {
+      "objclass": "ZombiePropertySheet",
+      "aliases": [
+        "ZombieTutorialArmor1Default"
+      ],
+      "objdata": {
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "AttackRect": {
+          "mHeight": 95,
+          "mWidth": 20,
+          "mX": 15,
+          "mY": 0
+        },
+        "CanSpawnPlantFood": true,
+        "Cost": 150,
+        "DiedSun": 75,
+        "EatDPS": 100,
+        "SizeType": "small",
+        "GroundTrackName": "ground_swatch",
+        "HitRect": {
+          "mHeight": 95,
+          "mWidth": 32,
+          "mX": 10,
+          "mY": 10
+        },
+        "Hitpoints": 190,
+        "ScaledProps": [
+          {
+            "Arg1": 1.3,
+            "Arg2": 0.05,
+            "Formula": "standard",
+            "Key": "Hitpoints"
+          },
+          {
+            "Arg1": 1.3,
+            "Arg2": 0.05,
+            "Formula": "standard",
+            "Key": "EatDPS"
+          },
+          {
+            "Formula": "constant",
+            "Key": "Speed"
+          },
+          {
+            "Formula": "constant",
+            "Key": "WavePointCost"
+          }
+        ],
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "Speed": 0.185,
+        "WavePointCost": 200,
+        "Weight": 3000,
+        "ZombieArmorProps": [
+          "RTID(ConeDefault@ArmorTypes)"
+        ],
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness3"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "tutorial_armor2"
+      ],
+      "objdata": {
+        "TypeName": "tutorial_armor2",
+        "ZombieClass": "ZombieBasic",
+        "Properties": "RTID(ZombieTutorialArmor2Default@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieTutorialGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Tutorial",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_TUTORIAL_BASIC",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "tutorial"
+      }
+    },
+    {
+      "objclass": "ZombiePropertySheet",
+      "aliases": [
+        "ZombieTutorialArmor2Default"
+      ],
+      "objdata": {
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "AttackRect": {
+          "mHeight": 95,
+          "mWidth": 20,
+          "mX": 15,
+          "mY": 0
+        },
+        "CanSpawnPlantFood": true,
+        "Cost": 250,
+        "DiedSun": 100,
+        "EatDPS": 100,
+        "SizeType": "small",
+        "GroundTrackName": "ground_swatch",
+        "HitRect": {
+          "mHeight": 95,
+          "mWidth": 32,
+          "mX": 10,
+          "mY": 10
+        },
+        "Hitpoints": 190,
+        "ScaledProps": [
+          {
+            "Arg1": 1.3,
+            "Arg2": 0.05,
+            "Formula": "standard",
+            "Key": "Hitpoints"
+          },
+          {
+            "Arg1": 1.3,
+            "Arg2": 0.05,
+            "Formula": "standard",
+            "Key": "EatDPS"
+          },
+          {
+            "Formula": "constant",
+            "Key": "Speed"
+          },
+          {
+            "Formula": "constant",
+            "Key": "WavePointCost"
+          }
+        ],
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "Speed": 0.185,
+        "WavePointCost": 400,
+        "Weight": 4000,
+        "ZombieArmorProps": [
+          "RTID(BucketDefault@ArmorTypes)"
+        ],
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness5"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "modern_allstar"
+      ],
+      "objdata": {
+        "TypeName": "modern_allstar",
+        "ZombieClass": "ZombieModernAllStar",
+        "Properties": "RTID(ZombieModernAllStarDefault@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieModernAllStarGroup",
+          "PlantThymeWarp"
+        ],
+        "AudioGroups": [
+          "ZombieModernAllStarAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_ModernAllStar",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_MODERN_ALLSTAR",
+        "HomeWorld": "modern",
+        "Placeable": true,
+        "BoardAlmanac": true
+      }
+    },
+    {
+      "objclass": "ZombieModernAllStarProps",
+      "aliases": [
+        "ZombieModernAllStarDefault"
+      ],
+      "objdata": {
+        "Speed": 0.16,
+        "Hitpoints": 1570.0,
+        "EatDPS": 100.0,
+        "CanSpawnPlantFood": true,
+        "HitRect": {
+          "mX": 5,
+          "mY": 10,
+          "mWidth": 42,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 10,
+          "mY": 0,
+          "mWidth": 30,
+          "mHeight": 95
+        },
+        "Cost": 300,
+        "DiedSun": 100,
+        "WavePointCost": 1200,
+        "Weight": 3500,
+        "SmashDamage": 1500,
+        "RunningSpeedScale": 0.5,
+        "ArtCenter": {
+          "x": 100,
+          "y": 123
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0.0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness5"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed5"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "tutorial"
+      ],
+      "objdata": {
+        "TypeName": "tutorial",
+        "ZombieClass": "ZombieBasic",
+        "Properties": "RTID(ZombieTutorialDefault@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieTutorialGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Tutorial",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_TUTORIAL_BASIC",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "tutorial"
+      }
+    },
+    {
+      "objclass": "ZombiePropertySheet",
+      "aliases": [
+        "ZombieTutorialDefault"
+      ],
+      "objdata": {
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "AttackRect": {
+          "mHeight": 95,
+          "mWidth": 20,
+          "mX": 15,
+          "mY": 0
+        },
+        "CanSpawnPlantFood": true,
+        "Cost": 150,
+        "EatDPS": 100,
+        "GroundTrackName": "ground_swatch",
+        "HitRect": {
+          "mHeight": 95,
+          "mWidth": 32,
+          "mX": 10,
+          "mY": 10
+        },
+        "Hitpoints": 190,
+        "ScaledProps": [
+          {
+            "Arg1": 1.3,
+            "Arg2": 0.05,
+            "Formula": "standard",
+            "Key": "Hitpoints"
+          },
+          {
+            "Arg1": 1.3,
+            "Arg2": 0.05,
+            "Formula": "standard",
+            "Key": "EatDPS"
+          },
+          {
+            "Formula": "constant",
+            "Key": "Speed"
+          },
+          {
+            "Formula": "constant",
+            "Key": "WavePointCost"
+          }
+        ],
+        "ShadowOffset": {
+          "x": 5,
+          "y": 0,
+          "z": 1.4
+        },
+        "SizeType": "small",
+        "Speed": 0.5,
+        "WavePointCost": 100,
+        "Weight": 1000,
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness1"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "modern_balloon"
+      ],
+      "objdata": {
+        "TypeName": "modern_balloon",
+        "ZombieClass": "ZombieModernBalloon",
+        "Properties": "RTID(ZombieModernBalloonDefault@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieModernBalloonGroup",
+          "PlantThymeWarp"
+        ],
+        "AudioGroups": [
+          "ZombieModernBalloonAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_ModernBalloon",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_MODERN_BALLOON",
+        "HomeWorld": "modern",
+        "Placeable": true,
+        "BoardAlmanac": true
+      }
+    },
+    {
+      "objclass": "ZombiePropertySheet",
+      "aliases": [
+        "ZombieModernBalloonDefault"
+      ],
+      "objdata": {
+        "Speed": 0.4,
+        "Hitpoints": 250.0,
+        "EatDPS": 100.0,
+        "CanSpawnPlantFood": true,
+        "NormalDeathWhenMowed": true,
+        "HeadDropFraction": -1.0,
+        "ArmDropFraction": -1.0,
+        "DamageFraction": 0.5,
+        "#comment": "ShadowOffset is synced to the shadow of the basic that is dropped.  Please maintain sync.",
+        "HitRect": {
+          "mX": 0,
+          "mY": 10,
+          "mWidth": 42,
+          "mHeight": 125
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 125
+        },
+        "PlantsWhichAlsoKillBasic": {
+          "ListType": "whitelist",
+          "List": [
+            "cherrybomb",
+            "jalapeno",
+            "squash",
+            "hurrikale",
+            "blover"
+          ]
+        },
+        "DamageAmountWhichAlsoKillsBasic": 1000.0,
+        "Cost": 200,
+        "DiedSun": 75,
+        "WavePointCost": 400,
+        "Weight": 3000,
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "ShadowOffset": {
+          "x": -6,
+          "y": -4,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness4"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed4"
+          }
+        ],
+        "ZombieArmorProps": [
+          "RTID(BalloonDefault@ArmorTypes)"
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "tutorial_armor4"
+      ],
+      "objdata": {
+        "TypeName": "tutorial_armor4",
+        "ZombieClass": "ZombieBasic",
+        "Properties": "RTID(ZombieTutorialArmor4Default@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieTutorialGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Tutorial",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_TUTORIAL_BASIC",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "tutorial"
+      }
+    },
+    {
+      "objclass": "ZombiePropertySheet",
+      "aliases": [
+        "ZombieTutorialArmor4Default"
+      ],
+      "objdata": {
+        "Speed": 0.185,
+        "Hitpoints": 270,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "SizeType": "small",
+        "CostBrain": 200,
+        "Helm": "brick",
+        "DiedSun": 150,
+        "HelmHitpoints": 2200,
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 200,
+        "FirstWave": 3,
+        "WavePointCost": 400,
+        "Weight": 4000,
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness5"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "explosion_proof"
+      ],
+      "objdata": {
+        "TypeName": "explosion_proof",
+        "ZombieClass": "ZombieExplosionProofPolice",
+        "Properties": "RTID(ZombieExplosionProof@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombiezombieExplosionProofPoliceGroup"
+        ],
+        "AudioGroups": [
+          "ZombieBeachOctopusAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_ExplosionProofPolice",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_EXPLOSIONPROOF_POLICE",
+        "RecommendPlants": [
+          "dusklobber",
+          "hurrikale",
+          "blover"
+        ],
+        "BoardAlmanac": true,
+        "HomeWorld": "modern",
+        "Placeable": true
+      }
+    },
+    {
+      "objclass": "ZombieBeachOctopusProps",
+      "aliases": [
+        "ZombieExplosionProof"
+      ],
+      "objdata": {
+        "Speed": 0.185,
+        "Hitpoints": 270,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "SizeType": "small",
+        "Helm": "cone",
+        "HelmHitpoints": 1100,
+        "DoAttack": true,
+        "AttackDPS": 150,
+        "DoSmashAttack": false,
+        "AffectedBySliders": true,
+        "Actions": [
+          "RTID(ZombieExplosionProofProjectileAction@ZombieActions)"
+        ],
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 150,
+        "DiedSun": 150,
+        "WavePointCost": 700,
+        "Weight": 3500,
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "ShadowOffset": {
+          "x": 10,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness5"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed0"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ],
+        "ZombieArmorProps": [
+          "RTID(ExplosionProofArmor@ArmorTypes)"
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "modern_miner"
+      ],
+      "objdata": {
+        "TypeName": "modern_miner",
+        "ZombieClass": "ZombieModernMiner",
+        "Properties": "RTID(ZombieModernMiner@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieModernMinerGroup"
+        ],
+        "AudioGroups": [
+          "ZombieLostCityExcavatorAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_ModernMiner",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_MODERN_MINER",
+        "RecommendPlants": [
+          "magnetshroom",
+          "squash"
+        ],
+        "HomeWorld": "modern",
+        "BoardAlmanac": false
+      }
+    },
+    {
+      "objclass": "ZombieModernMinerProps",
+      "aliases": [
+        "ZombieModernMiner"
+      ],
+      "objdata": {
+        "Speed": 0.185,
+        "Hitpoints": 490,
+        "EatDPS": 100,
+        "AffectedBySliders": true,
+        "CanSpawnPlantFood": true,
+        "ExplodesWhenMowed": true,
+        "ExtraSpeed": 15.0,
+        "Helm": "miningtool",
+        "HelmHitpoints": 1,
+        "HelmDamageLayerIndices": 1,
+        "HitRect": {
+          "mX": 0,
+          "mY": 10,
+          "mWidth": 42,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": -10,
+          "mY": 10,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "HypnoshroomEffectOffset": {
+          "x": -15,
+          "y": 76
+        },
+        "Cost": 300,
+        "DiedSun": 75,
+        "FirstWave": 4,
+        "WavePointCost": 1000,
+        "Weight": 4000,
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "ShadowOffset": {
+          "x": 5,
+          "y": 0,
+          "z": 1.4
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness6"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed1"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ],
+        "SoundOnDeath": "Play_Zomb_Future_Cone_Mvmt_Death",
+        "SoundOnTakeDamage": "Play_Zomb_Future_Mech_Impact_Cone",
+        "SoundOnActivate": "Play_Zomb_Future_Cone_Mvmt_Activate",
+        "SoundOnDeactivate": "Play_Zomb_Future_Cone_Mvmt_Deactivate"
+      }
+    }
+  ]
+}
