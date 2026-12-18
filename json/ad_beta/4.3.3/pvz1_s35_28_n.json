@@ -1,0 +1,636 @@
+{
+  "version": 1,
+  "#comment": "PVZ1 S35 28 N",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Name": "[S35_N28_ZOMBIE_HATS_NAME]",
+        "Description": "[S35_N28_ZOMBIE_HATS_DESC]",
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": "",
+        "LevelNumber": 4,
+        "StartingSun": 10000,
+        "ZombieMaxLevel": 1,
+        "IsArtifactDisabled": true,
+        "DisablePeavine": true,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "MusicType": "MiniGame_A",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ZombieHats@CurrentLevel)",
+          "RTID(EvilDave@CurrentLevel)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)",
+          "RTID(InitialPlants@CurrentLevel)",
+          "RTID(HiddenZombie@CurrentLevel)",
+          "RTID(DeploymentBoundary@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "pirate_captain",
+          "modern_newspaper",
+          "future_jetpack",
+          "cowboy_gargantuar"
+        ]
+      }
+    },
+    {
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": []
+      },
+      "aliases": [
+        "WeekTheme"
+      ]
+    },
+    {
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "ZombieMode": false,
+        "GlobalLevel": 1,
+        "OverrideSeedSlotsCount": 5,
+        "PresetPlantList": [
+          "minigame_imitater_helper",
+          "minigame_imitater_helper",
+          "minigame_imitater_helper",
+          "minigame_imitater_helper",
+          "minigame_imitater_helper"
+        ]
+      },
+      "aliases": [
+        "SeedBank"
+      ]
+    },
+    {
+      "objclass": "PVZ1CopycatsModuleProperties",
+      "objdata": {
+        "ZombieWeight": 1.0,
+        "ZombieWhiteList": [
+          "mummy_armor4",
+          "camel_onehump",
+          "camel_twohump",
+          "camel_manyhump",
+          "pharaoh",
+          "ra",
+          "tomb_raiser",
+          "explorer",
+          "explorer_veteran",
+          "egypt_gargantuar",
+          "pirate_armor4",
+          "barrelroller",
+          "cannon",
+          "seagull",
+          "pelican",
+          "pirate_captain",
+          "swashbuckler",
+          "pirate_gargantuar",
+          "cowboy_armor4",
+          "prospector",
+          "west_bullrider",
+          "west_bull",
+          "west_bull_veteran",
+          "poncho",
+          "poncho_no_plate",
+          "poncho_plate",
+          "piano",
+          "chicken_farmer",
+          "cowboy_gargantuar",
+          "kongfu_basic_armor4",
+          "kongfu_hammer",
+          "kongfu_torch",
+          "kongfu_selfexplode",
+          "kongfu_gong",
+          "kongfu_basic_armor3",
+          "kongfu_rocket",
+          "kongfu_qigong",
+          "kongfu_drink",
+          "kongfu_monk_armor4",
+          "kongfu_strong_bronze",
+          "kongfu_magic_bronze",
+          "kongfu_agile_bronze",
+          "kongfu_monk_imp",
+          "kongfu_monk_drink",
+          "kongfu_monk_blade",
+          "kongfu_monk_torch",
+          "kongfu_monk_nunchaku",
+          "mech_cone",
+          "football_mech",
+          "disco_mech",
+          "future_armor4",
+          "future_jetpack",
+          "future_jetpack_disco",
+          "future_gargantuar",
+          "future_imp",
+          "future_protector",
+          "dark_armor4",
+          "dark_armor3",
+          "dark_wizard",
+          "dark_juggler",
+          "dark_gargantuar",
+          "dark_imp",
+          "dark_imp_dragon",
+          "dark_king",
+          "dark_archmage",
+          "dark_cavalry",
+          "dark_rogue",
+          "dark_rogue_plus",
+          "beach_armor4",
+          "beach_fem_armor4",
+          "beach_snorkel",
+          "beach_surfer",
+          "dolphin_rider_zombie",
+          "beach_imp",
+          "beach_imp_quiff",
+          "beach_gargantuar",
+          "beach_fisherman",
+          "beach_octopus",
+          "beach_shell",
+          "duckytube_armor4",
+          "iceage_armor4",
+          "iceage_armor3",
+          "iceage_imp",
+          "iceage_gargantuar",
+          "iceage_hunter",
+          "iceage_dodo",
+          "iceage_weaselhoarder",
+          "iceage_troglobite",
+          "iceage_ski",
+          "iceage_chief",
+          "skycity_protector",
+          "skycity_armor4",
+          "skycity_battleplane",
+          "skycity_ggtimp",
+          "skycity_gargantuar",
+          "skycity_twinsplane",
+          "skycity_electric",
+          "invisible_plane",
+          "lostcity_impporter",
+          "lostcity_excavator",
+          "lostcity_armor4",
+          "lostcity_jane",
+          "lostcity_lostpilot",
+          "lostcity_bug_armor4",
+          "lostcity_crystalskull",
+          "lostcity_imp",
+          "lostcity_gargantuar",
+          "lostcity_relichunter",
+          "lostcity_guide",
+          "lostcity_doctor",
+          "dino_armor4",
+          "dino_armor3",
+          "dino_bully",
+          "dino_bully_veteran",
+          "dino_imp",
+          "dino_gargantuar",
+          "dino_pushegg",
+          "dino_pushptero",
+          "dino_pushbronto",
+          "dino_pushtyranno",
+          "dino_pushzomshell",
+          "dino_stealegg",
+          "dino_stealptero",
+          "dino_stealbronto",
+          "dino_stealtyranno",
+          "dino_stealzomshell",
+          "dino_eggshell",
+          "modern_balloon",
+          "modern_allstar",
+          "modern_superfanimp",
+          "newspaper_veteran",
+          "modern_newspaper",
+          "explosion_proof",
+          "modern_solar_truck",
+          "modern_miner",
+          "dancer_king",
+          "pole_vaulting",
+          "ladder",
+          "ScreenDoor",
+          "pogo",
+          "steam_armor4",
+          "steam_gargantuar",
+          "steam_imp",
+          "steam_stove",
+          "steam_gentleman",
+          "steam_coal_miner",
+          "renai_carver",
+          "renai_gargantuar",
+          "renai_armor4",
+          "renai_perfumer",
+          "renai_ballet",
+          "renai_gliding",
+          "heian_sushi",
+          "heian_akinndo",
+          "heian_gargantuar",
+          "heian_armor4",
+          "heian_hanabi",
+          "heian_onmyoji",
+          "heian_ninja",
+          "fairy_tale_armor4",
+          "fairy_tale_witch",
+          "fairy_tale_gargantuar",
+          "fairy_tale_armed_gargantuar",
+          "fairy_tale_imp",
+          "fairy_tale_knight",
+          "fat_dive",
+          "priest",
+          "lanternfish_rider",
+          "poseidon_assistant",
+          "giant_hermit_crab",
+          "atlantis_armor4",
+          "atlantis_imp",
+          "seaurchinpitcher",
+          "atlantis_land_armor4",
+          "zombie_supernova_imp",
+          "moon_walker",
+          "moon_walker_beacon",
+          "moon_ship5000",
+          "supernova_gargantuar_gemini",
+          "zombie_supernova_gargantuar",
+          "zombie_supernova_gargantuar_beacon",
+          "moon_armor3",
+          "zombie_moon_blade",
+          "zombie_moon_illusionist",
+          "lunar_radiation_gargantuar",
+          "teleport_left",
+          "teleport_right",
+          "teleport_left_beacon",
+          "teleport_right_beacon",
+          "zombie_cosmic_imp",
+          "qin_shield_pair",
+          "qin_shield_triad",
+          "qin_jingke",
+          "qin_jingke_ghost",
+          "qin_taoist",
+          "qin_terracotta_small",
+          "qin_terracotta_mid",
+          "qin_mystic_formation_defense",
+          "qin_mystic_formation_summon",
+          "mausoleum_armor4",
+          "mausoleum_armor4_ghost",
+          "mausoleum_gargantuar",
+          "mausoleum_gargantuar_ghost",
+          "mausoleum_imp",
+          "mausoleum_vendor",
+          "mausoleum_piggy",
+          "mausoleum_cavalry",
+          "mausoleum_archer",
+          "mausoleum_archer_ghost",
+          "mausoleum_drunkard",
+          "mausoleum_drunkard_ghost",
+          "figure_skating",
+          "nutcracker_gargantuar",
+          "nutcracker_gargantuar_white",
+          "christmas_gargantuar2",
+          "christmas_gargantuar",
+          "snow_modern_gargantuar",
+          "christmas_imp",
+          "christmas_imp2",
+          "christmas_camel_onehump",
+          "christmas_camel_twohump",
+          "christmas_camel_manyhump",
+          "christmas_swashbuckler",
+          "christmas_poncho",
+          "christmas_poncho_no_plate",
+          "christmas_poncho_plate",
+          "christmas_piano",
+          "nutcracker",
+          "pole_vaulting_feastivus",
+          "snow_ballroller",
+          "ladder_festival",
+          "giftbox"
+        ],
+        "PlantBlackList": [],
+        "SpawnPlantLevel": 1,
+        "ResourceGroupNames": [
+          "ZombieTutorialGroup",
+          "ZombiePirateCaptainGroup",
+          "ZombieModernNewspaperGroup",
+          "ZombieModernNewspaperAudio",
+          "ZombieFutureJetpackGroup",
+          "ZombieFutureJetpackAudio",
+          "ZombieCowboyGargantuarGroup",
+          "ZombieWestBullRiderGroup",
+          "ZombieGargantuarEffects",
+          "ZombieGalacticImp",
+          "ZombieCavalryGroup",
+          "ZombieRomanImpGroup",
+          "ZombieTutorialImpGroup"
+        ]
+      },
+      "aliases": [
+        "ZombieHats"
+      ]
+    },
+    {
+      "objclass": "EvilDaveProperties",
+      "objdata": {
+        "PlantDistance": 4
+      },
+      "aliases": [
+        "EvilDave"
+      ]
+    },
+    {
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      },
+      "aliases": [
+        "Challenges"
+      ]
+    },
+    {
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[STARCHALLENGE_EVIL]",
+        "DescriptiveName": "[STARCHALLENGE_EVIL_NAME]"
+      },
+      "aliases": [
+        "Goal1"
+      ]
+    },
+    {
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[STARCHALLENGE_EVIL]",
+        "DescriptiveName": "[STARCHALLENGE_EVIL_NAME]"
+      },
+      "aliases": [
+        "Goal2"
+      ]
+    },
+    {
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[STARCHALLENGE_EVIL]",
+        "DescriptiveName": "[STARCHALLENGE_EVIL_NAME]"
+      },
+      "aliases": [
+        "Goal3"
+      ]
+    },
+    {
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [],
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ]
+      },
+      "aliases": [
+        "WaveModule"
+      ]
+    },
+    {
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 0,
+        "Waves": [],
+        "FlagWaveInterval": 1,
+        "SuppressFlagZombie": true,
+        "ZombieCountdownFirstWaveSecs": 1,
+        "DescriptionName": "[S35_N28_ZOMBIE_HATS_MODE_NAME]",
+        "Description": "[S35_N28_ZOMBIE_HATS_MODE_DESC]"
+      },
+      "aliases": [
+        "Waves"
+      ]
+    },
+    {
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 0,
+            "GridY": 0,
+            "TypeName": "monotropa",
+            "Level": 1
+          },
+          {
+            "GridX": 1,
+            "GridY": 0,
+            "TypeName": "splitpea",
+            "Level": 1
+          },
+          {
+            "GridX": 2,
+            "GridY": 0,
+            "TypeName": "torchwood",
+            "Level": 1
+          },
+          {
+            "GridX": 3,
+            "GridY": 0,
+            "TypeName": "scaredyshroom",
+            "Level": 1
+          },
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "TypeName": "threepeater",
+            "Level": 1
+          },
+          {
+            "GridX": 1,
+            "GridY": 1,
+            "TypeName": "lotusshower",
+            "Level": 1
+          },
+          {
+            "GridX": 2,
+            "GridY": 1,
+            "TypeName": "aloes",
+            "Level": 1
+          },
+          {
+            "GridX": 3,
+            "GridY": 1,
+            "TypeName": "waxgourd",
+            "Level": 1
+          },
+          {
+            "GridX": 0,
+            "GridY": 2,
+            "TypeName": "nukelauncher",
+            "Level": 1
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "TypeName": "jackolantern",
+            "Level": 1
+          },
+          {
+            "GridX": 2,
+            "GridY": 2,
+            "TypeName": "poisonpeashooter",
+            "Level": 1
+          },
+          {
+            "GridX": 3,
+            "GridY": 2,
+            "TypeName": "roseswordman",
+            "Level": 1
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "TypeName": "pepperpult",
+            "Level": 1
+          },
+          {
+            "GridX": 1,
+            "GridY": 3,
+            "TypeName": "lotusshooter",
+            "Level": 1
+          },
+          {
+            "GridX": 2,
+            "GridY": 3,
+            "TypeName": "tristerixaphyllus",
+            "Level": 1
+          },
+          {
+            "GridX": 3,
+            "GridY": 3,
+            "TypeName": "chestnut",
+            "Level": 1
+          },
+          {
+            "GridX": 0,
+            "GridY": 4,
+            "TypeName": "wintermelon",
+            "Level": 1
+          },
+          {
+            "GridX": 1,
+            "GridY": 4,
+            "TypeName": "peapod",
+            "Level": 1
+          },
+          {
+            "GridX": 2,
+            "GridY": 4,
+            "TypeName": "gluttonydragon",
+            "Level": 1
+          },
+          {
+            "GridX": 3,
+            "GridY": 4,
+            "TypeName": "phatbeet",
+            "Level": 1
+          }
+        ]
+      },
+      "aliases": [
+        "InitialPlants"
+      ]
+    },
+    {
+      "objclass": "InitialZombieProperties",
+      "objdata": {
+        "InitialZombiePlacements": [
+          {
+            "GridX": 30,
+            "GridY": 0,
+            "TypeName": "tutorial",
+            "Level": 1,
+            "Condition": "stun"
+          }
+        ]
+      },
+      "aliases": [
+        "HiddenZombie"
+      ]
+    },
+    {
+      "objclass": "MoldColonyChallengeProps",
+      "objdata": {
+        "Locations": "RTID(BlockedCells@CurrentLevel)"
+      },
+      "aliases": [
+        "DeploymentBoundary"
+      ]
+    },
+    {
+      "objclass": "BoardGridMapProps",
+      "objdata": {
+        "Values": [
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "aliases": [
+        "BlockedCells"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1687 @@
+{
+  "version": 1,
+  "#comment": "PVZ1 S35 N25",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Name": "[S35_N25_RAIN_NAME]",
+        "Description": "[S35_N25_RAIN_DESC]",
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": "",
+        "LevelNumber": 1,
+        "StartingSun": 1950,
+        "ZombieMaxLevel": 2,
+        "IsArtifactDisabled": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "Modules": [
+          "RTID(PeaRainTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(Rails@CurrentLevel)",
+          "RTID(Mold@CurrentLevel)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(InitialBean@CurrentLevel)",
+          "RTID(TimeEnergy@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "cowboy",
+          "cowboy_armor1",
+          "cowboy_armor2",
+          "prospector",
+          "tutorial_gargantuar",
+          "ScreenDoor",
+          "bobsled_punk"
+        ]
+      }
+    },
+    {
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "pea_rain",
+          "zombie_sun",
+          "energy_fly"
+        ],
+        "ResourceGroupNames": [
+          "DarkRainGroup"
+        ]
+      },
+      "aliases": [
+        "PeaRainTheme"
+      ]
+    },
+    {
+      "objclass": "LevelMutatorStartingPlantfoodProps",
+      "objdata": {
+        "StartingPlantfoodOverride": 1
+      },
+      "aliases": [
+        "InitialBean"
+      ]
+    },
+    {
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      },
+      "aliases": [
+        "Challenges"
+      ]
+    },
+    {
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "ZombiesToKill": 8,
+        "Time": 5.0
+      },
+      "aliases": [
+        "Goal1"
+      ]
+    },
+    {
+      "objclass": "PlantDefeatZombieChallengeProps",
+      "objdata": {
+        "PlantTypeName": "peapod",
+        "NumZombiesToKill": 10,
+        "Description": "[KILL_DESC]"
+      },
+      "aliases": [
+        "Goal2"
+      ]
+    },
+    {
+      "objclass": "StarChallengeSunUsedProps",
+      "objdata": {
+        "MaximumSun": 4500
+      },
+      "aliases": [
+        "Goal3"
+      ]
+    },
+    {
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "OverrideSeedSlotsCount": 7,
+        "GlobalLevel": 1,
+        "PresetPlantList": [
+          "peapod",
+          "threepeater",
+          "splitpea",
+          "snowpea",
+          "wallnut",
+          "cherry_bomb",
+          "peavine"
+        ]
+      },
+      "aliases": [
+        "SeedBank"
+      ]
+    },
+    {
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "Rails": [
+          {
+            "Column": 2,
+            "RowStart": 0,
+            "RowEnd": 4
+          },
+          {
+            "Column": 4,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ],
+        "Railcarts": [
+          {
+            "Column": 2,
+            "Row": 2
+          },
+          {
+            "Column": 4,
+            "Row": 2
+          }
+        ]
+      },
+      "aliases": [
+        "Rails"
+      ]
+    },
+    {
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 0,
+            "GridY": 0,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 1,
+            "GridY": 0,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 5,
+            "GridY": 0,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 6,
+            "GridY": 0,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 8,
+            "GridY": 0,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 3,
+            "GridY": 1,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 6,
+            "GridY": 1,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 7,
+            "GridY": 1,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 8,
+            "GridY": 1,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 5,
+            "GridY": 2,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 7,
+            "GridY": 2,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 8,
+            "GridY": 2,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 3,
+            "GridY": 3,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 6,
+            "GridY": 3,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 7,
+            "GridY": 3,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 8,
+            "GridY": 3,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 0,
+            "GridY": 4,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 1,
+            "GridY": 4,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 5,
+            "GridY": 4,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 6,
+            "GridY": 4,
+            "TypeName": "fake_mold"
+          },
+          {
+            "GridX": 8,
+            "GridY": 4,
+            "TypeName": "fake_mold"
+          }
+        ]
+      },
+      "aliases": [
+        "Mold"
+      ]
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "N25Cowboy"
+      ],
+      "objdata": {
+        "TypeName": "cowboy",
+        "ZombieClass": "ZombieCowboyBasic",
+        "Properties": "RTID(N25CowboyProps@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieWestBasicGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_CowboyBasic",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_WEST_BASIC",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "cowboy"
+      }
+    },
+    {
+      "objclass": "ZombiePropertySheet",
+      "aliases": [
+        "N25CowboyProps"
+      ],
+      "objdata": {
+        "Speed": 0.185,
+        "Hitpoints": 400,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "SizeType": "small",
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Helm": "cowboyhat",
+        "HelmHitpoints": 40,
+        "HelmDamageLayerIndices": 1,
+        "Cost": 50,
+        "FirstWave": 1,
+        "WavePointCost": 100,
+        "Weight": 1000,
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness2"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          },
+          {
+            "AttackLevel": 6,
+            "HitPointsLevel": 6
+          },
+          {
+            "AttackLevel": 7,
+            "HitPointsLevel": 7
+          },
+          {
+            "AttackLevel": 8,
+            "HitPointsLevel": 8
+          }
+        ],
+        "DiedSun": 5
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "N25Cone"
+      ],
+      "objdata": {
+        "TypeName": "cowboy_armor1",
+        "ZombieClass": "ZombieCowboyBasic",
+        "Properties": "RTID(N25ConeProps@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieWestBasicGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_CowboyBasic",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_WEST_BASIC",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "cowboy"
+      }
+    },
+    {
+      "objclass": "ZombiePropertySheet",
+      "aliases": [
+        "N25ConeProps"
+      ],
+      "objdata": {
+        "Speed": 0.185,
+        "Hitpoints": 500,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "SizeType": "small",
+        "Helm": "cone",
+        "HelmHitpoints": 200,
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 100,
+        "FirstWave": 2,
+        "WavePointCost": 200,
+        "Weight": 3000,
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness3"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          },
+          {
+            "AttackLevel": 6,
+            "HitPointsLevel": 6
+          },
+          {
+            "AttackLevel": 7,
+            "HitPointsLevel": 7
+          },
+          {
+            "AttackLevel": 8,
+            "HitPointsLevel": 8
+          }
+        ],
+        "DiedSun": 25
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "N25Bucket"
+      ],
+      "objdata": {
+        "TypeName": "cowboy_armor2",
+        "ZombieClass": "ZombieCowboyBasic",
+        "Properties": "RTID(N25BucketProps@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieWestBasicGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_CowboyBasic",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_WEST_BASIC",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "cowboy"
+      }
+    },
+    {
+      "objclass": "ZombiePropertySheet",
+      "aliases": [
+        "N25BucketProps"
+      ],
+      "objdata": {
+        "Speed": 0.185,
+        "Hitpoints": 870,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "SizeType": "small",
+        "Helm": "bucket",
+        "HelmHitpoints": 500,
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 200,
+        "FirstWave": 3,
+        "WavePointCost": 400,
+        "Weight": 4000,
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness5"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          },
+          {
+            "AttackLevel": 6,
+            "HitPointsLevel": 6
+          },
+          {
+            "AttackLevel": 7,
+            "HitPointsLevel": 7
+          },
+          {
+            "AttackLevel": 8,
+            "HitPointsLevel": 8
+          }
+        ],
+        "DiedSun": 50
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "N25Prospector"
+      ],
+      "objdata": {
+        "TypeName": "prospector",
+        "ZombieClass": "ZombieProspector",
+        "Properties": "RTID(N25ProspectorProps@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieWestProspectorGroup"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Prospector",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_PROSPECTOR",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "cowboy"
+      }
+    },
+    {
+      "objclass": "ZombieProspectorProps",
+      "aliases": [
+        "N25ProspectorProps"
+      ],
+      "objdata": {
+        "Speed": 0.16,
+        "Hitpoints": 400,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "CanSurrender": true,
+        "SizeType": "mid",
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 200,
+        "FirstWave": 3,
+        "WavePointCost": 250,
+        "Weight": 3000,
+        "LaunchCountdown": 3,
+        "TimeToTravel": 1.5,
+        "Apex": 250,
+        "StunTime": 2.5,
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness1"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed1"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ],
+        "DiedSun": 25
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "N25IceCar"
+      ],
+      "objdata": {
+        "TypeName": "bobsled_punk",
+        "ZombieClass": "ZombieBobsled",
+        "Properties": "RTID(N25IceCarProps@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieBobsledGroup",
+          "ZombieBobsledAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_Bobsled",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_BOBSLED_PUNK",
+        "RecommendPlants": [
+          "iceweed",
+          "spikeweed",
+          "spikerock"
+        ],
+        "BoardAlmanac": true,
+        "HomeWorld": "christmas"
+      }
+    },
+    {
+      "objclass": "BobsledProps",
+      "aliases": [
+        "N25IceCarProps"
+      ],
+      "objdata": {
+        "Speed": 0.2,
+        "Hitpoints": 1800,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "CanBeFlicked": false,
+        "CanBeFlickedOff": false,
+        "CanBeKnockedBack": false,
+        "CanBeLaunchedByPlants": false,
+        "CanBePlantTossedStrong": false,
+        "CanBePlantTossedWeak": false,
+        "IsEliteZombie": true,
+        "CanShowEliteButton": false,
+        "EnableEliteImmunities": true,
+        "SizeType": "small",
+        "EliteScale": 1,
+        "HeadDropFraction": -1,
+        "ArmDropFraction": -1,
+        "ZombieDamagePhase": [
+          0.6,
+          0.4,
+          0.2
+        ],
+        "HitRect": {
+          "mX": -3,
+          "mY": 10,
+          "mWidth": 100,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": -10,
+          "mY": 0,
+          "mWidth": 132,
+          "mHeight": 95
+        },
+        "Cost": 150,
+        "FirstWave": 2,
+        "WavePointCost": 200,
+        "Weight": 3000,
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "CanBeTatalDamageByList": {
+          "ListType": "whitelist",
+          "List": [
+            "iceweed",
+            "spikerock",
+            "spikeweed"
+          ]
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness3"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ],
+        "DiedSun": 75
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 59,
+        "ZombieSpawningRandomJitter": 58
+      },
+      "aliases": [
+        "Wave1Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave1Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave1"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 63,
+        "ZombieSpawningRandomJitter": 46
+      },
+      "aliases": [
+        "Wave2Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(ScreenDoor@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Bucket@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave2Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave2"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 41,
+        "ZombieSpawningRandomJitter": 32
+      },
+      "aliases": [
+        "Wave3Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(ScreenDoor@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Bucket@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(Wave3Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave3"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 40,
+        "ZombieSpawningRandomJitter": 39
+      },
+      "aliases": [
+        "Wave4Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cone@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(ScreenDoor@ZombieTypes)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cone@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave4Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave4"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 33,
+        "ZombieSpawningRandomJitter": 33
+      },
+      "aliases": [
+        "Wave5Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Bucket@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(ScreenDoor@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave5Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave5"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 56,
+        "ZombieSpawningRandomJitter": 54
+      },
+      "aliases": [
+        "Wave6Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N25Bucket@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(ScreenDoor@ZombieTypes)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Bucket@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave6Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave6"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 39,
+        "ZombieSpawningRandomJitter": 35
+      },
+      "aliases": [
+        "Wave7Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N25Cone@CurrentLevel)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25IceCar@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Bucket@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave7Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave7"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 38,
+        "ZombieSpawningRandomJitter": 34
+      },
+      "aliases": [
+        "Wave8Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Bucket@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cone@CurrentLevel)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cone@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25IceCar@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(Wave8Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave8"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 43,
+        "ZombieSpawningRandomJitter": 37
+      },
+      "aliases": [
+        "Wave9Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N25IceCar@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Bucket@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave9Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave9"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 32,
+        "ZombieSpawningRandomJitter": 32
+      },
+      "aliases": [
+        "Wave10Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25IceCar@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cone@CurrentLevel)",
+            "Row": "3",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Prospector@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25IceCar@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Bucket@CurrentLevel)",
+            "Row": "5",
+            "Level": 2
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N25Cowboy@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave10Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave10"
+      ]
+    },
+    {
+      "aliases": [
+        "TimeEnergy"
+      ],
+      "objclass": "TimeEnergyModuleProperties",
+      "objdata": {
+        "TimeEnergyValueMax": 480.0,
+        "TimeEnergyTriggers": []
+      }
+    },
+    {
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(Waves@CurrentLevel)",
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "ManualStartup": false,
+        "DynamicZombies": []
+      },
+      "aliases": [
+        "WaveModule"
+      ]
+    },
+    {
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 10,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 5,
+        "SuppressFlagZombie": false,
+        "SuppressedDynamicZombieWaves": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "MinNextWaveHealthPercentage": 0.6,
+        "MaxNextWaveHealthPercentage": 0.6,
+        "ZombieCountdownFirstWaveSecs": 10,
+        "ZombieCountdownHugeWaveDelay": 3,
+        "DescriptionName": "[S35_N25_RAIN_MODE]",
+        "Description": "[S35_N25_RAIN_RULE]"
+      },
+      "aliases": [
+        "Waves"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,681 @@
+{
+  "version": 1,
+  "#comment": "PVZ1 S35 W3 Boss",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[S35_W03_BOSS_NAME]",
+        "LevelNumber": 9,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(ZombossIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(ZombossMechBattle@CurrentLevel)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(InitialPlants@CurrentLevel)",
+          "RTID(StartingFood@CurrentLevel)",
+          "RTID(InitialGridItems@CurrentLevel)"
+        ],
+        "MusicType": "MiniGame_A",
+        "Name": "[S35_W03_BOSS_NAME]",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StartingSun": 0,
+        "ZombieMaxLevel": 1,
+        "IsArtifactDisabled": false,
+        "ShowZombies": [
+          "zombossmech_egypt_memo",
+          "mummy",
+          "mummy_armor1",
+          "mummy_armor2",
+          "explorer",
+          "pharaoh"
+        ],
+        "IsBossFight": true,
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": ""
+      }
+    },
+    {
+      "aliases": [
+        "WeekTheme"
+      ],
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "zombie_sun"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ZombossMechBattle"
+      ],
+      "objclass": "ZombossBattleModuleProperties",
+      "objdata": {
+        "ReservedColumnCount": 2,
+        "ZombossMechType": "zombossmech_egypt_memo",
+        "ZombossDeathRow": 3,
+        "ZombossDeathColumn": 5,
+        "ZombossSpawnGridPosition": {
+          "mX": 6,
+          "mY": 3
+        },
+        "ZombossStageCount": 3,
+        "ZombossStartStageIndex": 0
+      }
+    },
+    {
+      "aliases": [
+        "Challenges"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "Goal1"
+      ],
+      "objclass": "StarChallengeSaveMowersProps",
+      "objdata": {}
+    },
+    {
+      "aliases": [
+        "Goal2"
+      ],
+      "objclass": "StarChallengePlantsSurviveProps",
+      "objdata": {
+        "Count": 8
+      }
+    },
+    {
+      "aliases": [
+        "StartingFood"
+      ],
+      "objclass": "LevelMutatorStartingPlantfoodProps",
+      "objdata": {
+        "StartingPlantfoodOverride": 2
+      }
+    },
+    {
+      "aliases": [
+        "Goal3"
+      ],
+      "objclass": "StarChallengeZombieSpeedProps",
+      "objdata": {
+        "SpeedModifier": 0.2
+      }
+    },
+    {
+      "aliases": [
+        "ConveyorBelt"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "GlobalLevel": 1,
+        "InitialPlantList": [
+          {
+            "PlantType": "cosmicpea",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 42,
+            "MaxCount": 10,
+            "MaxWeightFactor": 0.3
+          },
+          {
+            "PlantType": "mangofier",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 28,
+            "MaxCount": 3,
+            "MaxWeightFactor": 0.5,
+            "MinCount": 1,
+            "MinWeightFactor": 2
+          },
+          {
+            "PlantType": "longmalily",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 24,
+            "MaxCount": 5,
+            "MaxWeightFactor": 0.5
+          },
+          {
+            "PlantType": "cosmicnut",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 16,
+            "MaxCount": 3,
+            "MaxWeightFactor": 0
+          },
+          {
+            "PlantType": "lavaguava",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 14,
+            "MaxCount": 1,
+            "MaxWeightFactor": 0
+          }
+        ],
+        "DropDelayConditions": [
+          {
+            "MaxPackets": 0,
+            "Delay": 2.5
+          },
+          {
+            "MaxPackets": 4,
+            "Delay": 4
+          },
+          {
+            "MaxPackets": 7,
+            "Delay": 6
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 100
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "InitialPlants"
+      ],
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "GridX": 1,
+            "GridY": 0,
+            "Level": 1,
+            "TypeName": "bloomerang",
+            "Avatar": false
+          },
+          {
+            "GridX": 0,
+            "GridY": 1,
+            "Level": 1,
+            "TypeName": "bloomerang",
+            "Avatar": false
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "Level": 1,
+            "TypeName": "bloomerang",
+            "Avatar": false
+          },
+          {
+            "GridX": 0,
+            "GridY": 3,
+            "Level": 1,
+            "TypeName": "bloomerang",
+            "Avatar": false
+          },
+          {
+            "GridX": 1,
+            "GridY": 4,
+            "Level": 1,
+            "TypeName": "bloomerang",
+            "Avatar": false
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "InitialGridItems"
+      ],
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 3,
+            "GridY": 0,
+            "TypeName": "gravestone_egypt"
+          },
+          {
+            "GridX": 2,
+            "GridY": 1,
+            "TypeName": "gravestone_egypt"
+          },
+          {
+            "GridX": 3,
+            "GridY": 3,
+            "TypeName": "gravestone_egypt"
+          },
+          {
+            "GridX": 2,
+            "GridY": 4,
+            "TypeName": "gravestone_egypt"
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieZombossMechEgyptProps",
+      "aliases": [
+        "ZombieZombossMechEgyptMemo"
+      ],
+      "objdata": {
+        "Speed": 0.1,
+        "CanSpawnPlantFood": false,
+        "EnableAutoTest": false,
+        "SizeType": "big",
+        "CanBeLaunchedByPlants": false,
+        "HeadDropFraction": -1,
+        "ArmDropFraction": -1,
+        "HitRect": {
+          "mX": 30,
+          "mY": 10,
+          "mWidth": 115,
+          "mHeight": 340
+        },
+        "GridExtents": {
+          "mX": 3,
+          "mY": 2
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 125
+        },
+        "ArtCenter": {
+          "x": 30,
+          "y": 100
+        },
+        "AlmanacOffset": {
+          "x": 50,
+          "y": 16
+        },
+        "AlmanacScale": 0.7,
+        "ShadowOffset": {
+          "x": 55,
+          "y": -50,
+          "z": 0.8
+        },
+        "ShadowScaling": {
+          "x": 4.5,
+          "y": 4.5
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness8"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed3"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ],
+        "CanTriggerZombieWin": false,
+        "IsValidPinchTarget": false,
+        "CanBeFlicked": false,
+        "SquashZombies": true,
+        "SquashGridItems": false,
+        "HideDuringIntro": true,
+        "PowerUpDamageModifier": 0.25,
+        "CrosshairPopAnim": "POPANIM_EFFECTS_ZOMBOSS_MISSILE_EXPLOSION_COMMON",
+        "CrosshairAnimation": "missile_lock_reticle",
+        "RocketAnimation": "missile",
+        "RocketExplosionAnimation": "missile_explosion",
+        "NumRocketGravestones": 2,
+        "BoneProjectileType": "RTID(ZombieBoneDefault@ProjectileTypes)",
+        "Stages": [
+          {
+            "Actions": [
+              "RTID(EgyptWalk1@CurrentLevel)",
+              "RTID(EgyptSpawn1@CurrentLevel)",
+              "RTID(EgyptFire1@CurrentLevel)"
+            ],
+            "HitPoints": 7000,
+            "DamageIndexFull": 0,
+            "DamageIndexHalf": 0,
+            "AnimRateModifier": 1,
+            "ChilledDurationFromFrozen": 10,
+            "IdleTime": {
+              "Min": 2,
+              "Max": 3
+            },
+            "RetreatAction": "RTID(ZombossRetreatJump@ZombieActions)",
+            "StunTime": 4,
+            "StunDamageScale": 1.5,
+            "StunStaggerBackMovement": 80,
+            "StunStaggerBackTime": 0.4,
+            "Level": 1,
+            "MinColumn": 6,
+            "MaxColumn": 7
+          },
+          {
+            "Actions": [
+              "RTID(EgyptWalk2@CurrentLevel)",
+              "RTID(EgyptSpawn2@CurrentLevel)",
+              "RTID(EgyptFire2@CurrentLevel)",
+              "RTID(EgyptRush2@CurrentLevel)"
+            ],
+            "HitPoints": 10000,
+            "DamageIndexFull": 3,
+            "DamageIndexHalf": 3,
+            "AnimRateModifier": 1.1,
+            "ChilledDurationFromFrozen": 10,
+            "IdleTime": {
+              "Min": 1,
+              "Max": 2
+            },
+            "RetreatAction": "RTID(ZombossRetreatJump@ZombieActions)",
+            "StunTime": 3.5,
+            "StunDamageScale": 1.5,
+            "StunStaggerBackMovement": 80,
+            "StunStaggerBackTime": 0.4,
+            "Level": 1,
+            "MinColumn": 6,
+            "MaxColumn": 7
+          },
+          {
+            "Actions": [
+              "RTID(EgyptWalk3@CurrentLevel)",
+              "RTID(EgyptSpawn3@CurrentLevel)",
+              "RTID(EgyptFire3@CurrentLevel)",
+              "RTID(EgyptRush3@CurrentLevel)"
+            ],
+            "HitPoints": 13000,
+            "DamageIndexFull": 6,
+            "DamageIndexHalf": 6,
+            "AnimRateModifier": 1.25,
+            "ChilledDurationFromFrozen": 10,
+            "IdleTime": {
+              "Min": 1,
+              "Max": 2
+            },
+            "RetreatAction": "RTID(ZombossRetreatJump@ZombieActions)",
+            "StunTime": 3,
+            "StunDamageScale": 1.5,
+            "StunStaggerBackMovement": 80,
+            "StunStaggerBackTime": 0.4,
+            "Level": 1,
+            "MinColumn": 6,
+            "MaxColumn": 7
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "EgyptWalk1"
+      ],
+      "objclass": "ZombossWalkActionDefinition",
+      "objdata": {
+        "Weight": 4,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "WalkVerticalChance": 0.5,
+        "WalkPreferSquashChance": 1
+      }
+    },
+    {
+      "aliases": [
+        "EgyptSpawn1"
+      ],
+      "objclass": "ZombossSpawnActionDefinition",
+      "objdata": {
+        "Weight": 14,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "SpawnJumpAction": "RTID(ZombossSpawnJump@ZombieActions)",
+        "SpawnZombieWavePointRange": {
+          "Min": 450,
+          "Max": 650
+        },
+        "SpawnZombieTypes": [
+          "mummy",
+          "mummy_armor1"
+        ],
+        "SpawnChargeTime": 0.5,
+        "SpawnCooldownTime": 0.5,
+        "SpawnWavesBetweenPlantFood": {
+          "Min": 1,
+          "Max": 1
+        }
+      }
+    },
+    {
+      "aliases": [
+        "EgyptFire1"
+      ],
+      "objclass": "ZombossFireActionDefinition",
+      "objdata": {
+        "Weight": 7,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "FireMinColumn": 0,
+        "FireMaxColumn": 7,
+        "FireRowRange": 3,
+        "FireTargetPlantWeight": 2,
+        "FireTargetEmptyWeight": 1,
+        "FireRocketHitTime": 0.75,
+        "FireRocketSpeed": 500,
+        "FireRocketDropSound": "Play_Zomb_Egypt_Zomboss_Attack_Projectile_Impact_Whistle",
+        "FireRocketCount": {
+          "Min": 1,
+          "Max": 1
+        },
+        "FireTargetRailsWeight": 0,
+        "FireTargetTilesWeight": 0
+      }
+    },
+    {
+      "aliases": [
+        "EgyptWalk2"
+      ],
+      "objclass": "ZombossWalkActionDefinition",
+      "objdata": {
+        "Weight": 3,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "WalkVerticalChance": 0.75,
+        "WalkPreferSquashChance": 1
+      }
+    },
+    {
+      "aliases": [
+        "EgyptSpawn2"
+      ],
+      "objclass": "ZombossSpawnActionDefinition",
+      "objdata": {
+        "Weight": 16,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "SpawnJumpAction": "RTID(ZombossSpawnJump@ZombieActions)",
+        "SpawnZombieWavePointRange": {
+          "Min": 850,
+          "Max": 1150
+        },
+        "SpawnZombieTypes": [
+          "mummy_armor1",
+          "mummy_armor2",
+          "explorer"
+        ],
+        "SpawnChargeTime": 0.5,
+        "SpawnCooldownTime": 0.5,
+        "SpawnWavesBetweenPlantFood": {
+          "Min": 1,
+          "Max": 1
+        }
+      }
+    },
+    {
+      "aliases": [
+        "EgyptFire2"
+      ],
+      "objclass": "ZombossFireActionDefinition",
+      "objdata": {
+        "Weight": 10,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "FireMinColumn": 0,
+        "FireMaxColumn": 7,
+        "FireRowRange": 3,
+        "FireTargetPlantWeight": 3,
+        "FireTargetEmptyWeight": 1,
+        "FireRocketHitTime": 0.75,
+        "FireRocketSpeed": 500,
+        "FireRocketDropSound": "Play_Zomb_Egypt_Zomboss_Attack_Projectile_Impact_Whistle",
+        "FireRocketCount": {
+          "Min": 1,
+          "Max": 1
+        },
+        "FireTargetRailsWeight": 0,
+        "FireTargetTilesWeight": 0
+      }
+    },
+    {
+      "aliases": [
+        "EgyptRush2"
+      ],
+      "objclass": "ZombossRushActionDefinition",
+      "objdata": {
+        "Weight": 4,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "RushTime": 1.6,
+        "RushDamageToInterrupt": 100,
+        "RushLeadupTime": 1.5,
+        "RushLeadupStartRate": 1,
+        "RushLeadupEndRate": 1,
+        "RushLeadupBackup": 60,
+        "RushStartRate": 1.5,
+        "RushEndRate": 6,
+        "RushOvershoot": 80,
+        "RushSound": "Play_Zomb_Egypt_Zomboss_Attack_Rush"
+      }
+    },
+    {
+      "aliases": [
+        "EgyptWalk3"
+      ],
+      "objclass": "ZombossWalkActionDefinition",
+      "objdata": {
+        "Weight": 2,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "WalkVerticalChance": 0.75,
+        "WalkPreferSquashChance": 1
+      }
+    },
+    {
+      "aliases": [
+        "EgyptSpawn3"
+      ],
+      "objclass": "ZombossSpawnActionDefinition",
+      "objdata": {
+        "Weight": 18,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "SpawnJumpAction": "RTID(ZombossSpawnJump@ZombieActions)",
+        "SpawnZombieWavePointRange": {
+          "Min": 1200,
+          "Max": 1600
+        },
+        "SpawnZombieTypes": [
+          "mummy_armor2",
+          "explorer",
+          "pharaoh"
+        ],
+        "SpawnChargeTime": 0.5,
+        "SpawnCooldownTime": 0.5,
+        "SpawnWavesBetweenPlantFood": {
+          "Min": 1,
+          "Max": 1
+        }
+      }
+    },
+    {
+      "aliases": [
+        "EgyptFire3"
+      ],
+      "objclass": "ZombossFireActionDefinition",
+      "objdata": {
+        "Weight": 12,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "FireMinColumn": 0,
+        "FireMaxColumn": 7,
+        "FireRowRange": 3,
+        "FireTargetPlantWeight": 4,
+        "FireTargetEmptyWeight": 1,
+        "FireRocketHitTime": 0.75,
+        "FireRocketSpeed": 500,
+        "FireRocketDropSound": "Play_Zomb_Egypt_Zomboss_Attack_Projectile_Impact_Whistle",
+        "FireRocketCount": {
+          "Min": 2,
+          "Max": 2
+        },
+        "FireTargetRailsWeight": 0,
+        "FireTargetTilesWeight": 0
+      }
+    },
+    {
+      "aliases": [
+        "EgyptRush3"
+      ],
+      "objclass": "ZombossRushActionDefinition",
+      "objdata": {
+        "Weight": 7,
+        "RepeatMin": 0,
+        "RepeatMax": 0,
+        "RushTime": 1.6,
+        "RushDamageToInterrupt": 100,
+        "RushLeadupTime": 1.5,
+        "RushLeadupStartRate": 1,
+        "RushLeadupEndRate": 1,
+        "RushLeadupBackup": 60,
+        "RushStartRate": 1.5,
+        "RushEndRate": 8,
+        "RushOvershoot": 80,
+        "RushSound": "Play_Zomb_Egypt_Zomboss_Attack_Rush"
+      }
+    }
+  ]
+}
