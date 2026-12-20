@@ -1,0 +1,1697 @@
+{
+  "version": 1,
+  "#comment": "PVZ1 S35 N30",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Name": "[S35_N30_BLACKHOLE_NAME]",
+        "Description": "[S35_N30_BLACKHOLE_DESC]",
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": "",
+        "LevelNumber": 6,
+        "StartingSun": 0,
+        "ZombieMaxLevel": 1,
+        "IsArtifactDisabled": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(InitialPlantfood@CurrentLevel)",
+          "RTID(RockTraps@CurrentLevel)",
+          "RTID(LinkedTiles@CurrentLevel)",
+          "RTID(StartingPlants@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(TimeEnergy@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "tutorial",
+          "tutorial_armor1",
+          "tutorial_armor2",
+          "pole_vaulting",
+          "dancer_king",
+          "modern_allstar",
+          "football_mech",
+          "tutorial_gargantuar",
+          "dancer",
+          "tutorial_imp"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "WeekTheme"
+      ],
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "energy_fly"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Challenges"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "Goal1"
+      ],
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "ZombiesToKill": 15,
+        "Time": 10.0
+      }
+    },
+    {
+      "aliases": [
+        "Goal2"
+      ],
+      "objclass": "PlantDefeatZombieChallengeProps",
+      "objdata": {
+        "PlantTypeName": "repeater",
+        "NumZombiesToKill": 10,
+        "Description": "[KILL_DESC]"
+      }
+    },
+    {
+      "aliases": [
+        "Goal3"
+      ],
+      "objclass": "StarChallengePlantsSurviveProps",
+      "objdata": {
+        "Count": 8
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "preset",
+        "GlobalLevel": 1,
+        "ManualPacketSpawning": false,
+        "InitialPlantList": [
+          {
+            "PlantType": "turnip",
+            "Weight": 115,
+            "MinCount": 0,
+            "MaxCount": 1,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "PlantType": "threepeater",
+            "Weight": 0,
+            "MinCount": 0,
+            "MaxCount": 3,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "PlantType": "snapdragon",
+            "Weight": 0,
+            "MinCount": 0,
+            "MaxCount": 6,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "PlantType": "spikeweed",
+            "Weight": 0,
+            "MinCount": 0,
+            "MaxCount": 5,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "PlantType": "explodeonut",
+            "Weight": 0,
+            "MinCount": 0,
+            "MaxCount": 5,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "PlantType": "repeater",
+            "Weight": 0,
+            "MinCount": 0,
+            "MaxCount": 7,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "PlantType": "squash",
+            "Weight": 0,
+            "MinCount": 0,
+            "MaxCount": 2,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          }
+        ],
+        "DropDelayConditions": [
+          {
+            "MaxPackets": 0,
+            "Delay": 2.6
+          },
+          {
+            "MaxPackets": 4,
+            "Delay": 3.8
+          },
+          {
+            "MaxPackets": 7,
+            "Delay": 5.4
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 110
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "InitialPlantfood"
+      ],
+      "objclass": "LevelMutatorStartingPlantfoodProps",
+      "objdata": {
+        "StartingPlantfoodOverride": 1
+      }
+    },
+    {
+      "aliases": [
+        "RockTraps"
+      ],
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "GridX": 4,
+            "GridY": 2,
+            "TypeName": "boulder_trap_falling_forward"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "LinkedTiles"
+      ],
+      "objclass": "PowerTileProperties",
+      "objdata": {
+        "LinkedTiles": [
+          {
+            "Group": "alpha",
+            "Location": {
+              "mX": 2,
+              "mY": 0
+            }
+          },
+          {
+            "Group": "alpha",
+            "Location": {
+              "mX": 2,
+              "mY": 4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "StartingPlants"
+      ],
+      "objclass": "InitialPlantEntryProperties",
+      "objdata": {
+        "Plants": [
+          {
+            "GridX": 1,
+            "GridY": 0,
+            "PlantTypes": [
+              "repeater"
+            ],
+            "Level": 1,
+            "Avatar": false
+          },
+          {
+            "GridX": 1,
+            "GridY": 2,
+            "PlantTypes": [
+              "repeater"
+            ],
+            "Level": 1,
+            "Avatar": false
+          },
+          {
+            "GridX": 1,
+            "GridY": 4,
+            "PlantTypes": [
+              "repeater"
+            ],
+            "Level": 1,
+            "Avatar": false
+          },
+          {
+            "GridX": 3,
+            "GridY": 1,
+            "PlantTypes": [
+              "snapdragon"
+            ],
+            "Level": 1,
+            "Avatar": false
+          },
+          {
+            "GridX": 3,
+            "GridY": 3,
+            "PlantTypes": [
+              "snapdragon"
+            ],
+            "Level": 1,
+            "Avatar": false
+          },
+          {
+            "GridX": 5,
+            "GridY": 1,
+            "PlantTypes": [
+              "explodeonut"
+            ],
+            "Level": 1,
+            "Avatar": false
+          },
+          {
+            "GridX": 5,
+            "GridY": 3,
+            "PlantTypes": [
+              "explodeonut"
+            ],
+            "Level": 1,
+            "Avatar": false
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "TimeEnergy"
+      ],
+      "objclass": "TimeEnergyModuleProperties",
+      "objdata": {
+        "TimeEnergyValueMax": 480.0,
+        "TimeEnergyTriggers": []
+      }
+    },
+    {
+      "aliases": [
+        "WaveModule"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(Waves@CurrentLevel)",
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "ManualStartup": false,
+        "DynamicZombies": []
+      }
+    },
+    {
+      "aliases": [
+        "Waves"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 14,
+        "Waves": [
+          [
+            "RTID(OpenBelt@CurrentLevel)",
+            "RTID(TurnipHint@CurrentLevel)",
+            "RTID(W1@CurrentLevel)"
+          ],
+          [
+            "RTID(W2@CurrentLevel)"
+          ],
+          [
+            "RTID(TurnipLimit2@CurrentLevel)",
+            "RTID(W3@CurrentLevel)",
+            "RTID(W3BlackHole@CurrentLevel)"
+          ],
+          [
+            "RTID(W4@CurrentLevel)"
+          ],
+          [
+            "RTID(TurnipLimit3@CurrentLevel)",
+            "RTID(W5@CurrentLevel)",
+            "RTID(W5BlackHole@CurrentLevel)"
+          ],
+          [
+            "RTID(W6@CurrentLevel)"
+          ],
+          [
+            "RTID(W7@CurrentLevel)",
+            "RTID(W7BlackHole@CurrentLevel)"
+          ],
+          [
+            "RTID(TurnipLimit4@CurrentLevel)",
+            "RTID(W8@CurrentLevel)"
+          ],
+          [
+            "RTID(W9@CurrentLevel)",
+            "RTID(W9BlackHole@CurrentLevel)"
+          ],
+          [
+            "RTID(W10@CurrentLevel)"
+          ],
+          [
+            "RTID(TurnipLimit5@CurrentLevel)",
+            "RTID(W11@CurrentLevel)",
+            "RTID(W11BlackHole@CurrentLevel)"
+          ],
+          [
+            "RTID(W12@CurrentLevel)"
+          ],
+          [
+            "RTID(W13@CurrentLevel)",
+            "RTID(W13BlackHole@CurrentLevel)"
+          ],
+          [
+            "RTID(W14@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 7,
+        "SuppressFlagZombie": false,
+        "SuppressedDynamicZombieWaves": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "MinNextWaveHealthPercentage": 0.4,
+        "MaxNextWaveHealthPercentage": 0.4,
+        "ZombieCountdownFirstWaveSecs": 9,
+        "ZombieCountdownFirstWaveConveyorSecs": 9,
+        "ZombieCountdownHugeWaveDelay": 5,
+        "DescriptionName": "[S35_N30_BLACKHOLE_MODE]",
+        "Description": "[S35_N30_BLACKHOLE_PREVIEW]"
+      }
+    },
+    {
+      "aliases": [
+        "OpenBelt"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Type": "RTID(threepeater@PlantTypes)",
+            "Weight": 46,
+            "MinCount": 0,
+            "MaxCount": 3,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "Type": "RTID(snapdragon@PlantTypes)",
+            "Weight": 126,
+            "MinCount": 0,
+            "MaxCount": 6,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "Type": "RTID(spikeweed@PlantTypes)",
+            "Weight": 108,
+            "MinCount": 0,
+            "MaxCount": 5,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "Type": "RTID(explodeonut@PlantTypes)",
+            "Weight": 94,
+            "MinCount": 0,
+            "MaxCount": 5,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "Type": "RTID(repeater@PlantTypes)",
+            "Weight": 132,
+            "MinCount": 0,
+            "MaxCount": 7,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          },
+          {
+            "Type": "RTID(squash@PlantTypes)",
+            "Weight": 49,
+            "MinCount": 0,
+            "MaxCount": 2,
+            "MinWeightFactor": 1.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          }
+        ],
+        "Remove": []
+      }
+    },
+    {
+      "aliases": [
+        "TurnipLimit2"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Type": "RTID(turnip@PlantTypes)",
+            "Weight": 115,
+            "MinCount": 2,
+            "MaxCount": 2,
+            "MinWeightFactor": 8.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          }
+        ],
+        "Remove": []
+      }
+    },
+    {
+      "aliases": [
+        "TurnipLimit3"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Type": "RTID(turnip@PlantTypes)",
+            "Weight": 115,
+            "MinCount": 3,
+            "MaxCount": 3,
+            "MinWeightFactor": 8.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          }
+        ],
+        "Remove": []
+      }
+    },
+    {
+      "aliases": [
+        "TurnipLimit4"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Type": "RTID(turnip@PlantTypes)",
+            "Weight": 115,
+            "MinCount": 4,
+            "MaxCount": 4,
+            "MinWeightFactor": 8.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          }
+        ],
+        "Remove": []
+      }
+    },
+    {
+      "aliases": [
+        "TurnipLimit5"
+      ],
+      "objclass": "ModifyConveyorWaveActionProps",
+      "objdata": {
+        "Add": [
+          {
+            "Type": "RTID(turnip@PlantTypes)",
+            "Weight": 115,
+            "MinCount": 5,
+            "MaxCount": 5,
+            "MinWeightFactor": 8.0,
+            "MaxWeightFactor": 0.0,
+            "iLevel": 1,
+            "iAvatar": -1
+          }
+        ],
+        "Remove": []
+      }
+    },
+    {
+      "aliases": [
+        "TurnipHint"
+      ],
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "GridTypes": [],
+        "Zombies": [],
+        "SuppressActionIfNoGridItemsFound": false,
+        "ZombieSpawnWaitTime": 0,
+        "WaveStartMessage": "[S35_N30_BLACKHOLE_SUPPLY]"
+      }
+    },
+    {
+      "aliases": [
+        "W1Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 72,
+        "ZombieSpawningRandomJitter": 137
+      }
+    },
+    {
+      "aliases": [
+        "W1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W1Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W2Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 173
+      }
+    },
+    {
+      "aliases": [
+        "W2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W2Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W3Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 112,
+        "ZombieSpawningRandomJitter": 153
+      }
+    },
+    {
+      "aliases": [
+        "W3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W3Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W3BlackHole"
+      ],
+      "objclass": "BlackHoleWaveActionProps",
+      "objdata": {
+        "ColNumPlantIsDragged": 1
+      }
+    },
+    {
+      "aliases": [
+        "W4Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 96,
+        "ZombieSpawningRandomJitter": 196
+      }
+    },
+    {
+      "aliases": [
+        "W4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(W4Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W5Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 105,
+        "ZombieSpawningRandomJitter": 134
+      }
+    },
+    {
+      "aliases": [
+        "W5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dancer_king@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W5Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W5BlackHole"
+      ],
+      "objclass": "BlackHoleWaveActionProps",
+      "objdata": {
+        "ColNumPlantIsDragged": 1
+      }
+    },
+    {
+      "aliases": [
+        "W6Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 118,
+        "ZombieSpawningRandomJitter": 165
+      }
+    },
+    {
+      "aliases": [
+        "W6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W6Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W7Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 81,
+        "ZombieSpawningRandomJitter": 129
+      }
+    },
+    {
+      "aliases": [
+        "W7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dancer_king@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dancer_king@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W7Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W7BlackHole"
+      ],
+      "objclass": "BlackHoleWaveActionProps",
+      "objdata": {
+        "ColNumPlantIsDragged": 2
+      }
+    },
+    {
+      "aliases": [
+        "W8Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 111,
+        "ZombieSpawningRandomJitter": 176
+      }
+    },
+    {
+      "aliases": [
+        "W8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W8Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W9Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 91,
+        "ZombieSpawningRandomJitter": 151
+      }
+    },
+    {
+      "aliases": [
+        "W9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dancer_king@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(W9Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W9BlackHole"
+      ],
+      "objclass": "BlackHoleWaveActionProps",
+      "objdata": {
+        "ColNumPlantIsDragged": 1
+      }
+    },
+    {
+      "aliases": [
+        "W10Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 114,
+        "ZombieSpawningRandomJitter": 169
+      }
+    },
+    {
+      "aliases": [
+        "W10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(modern_allstar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W10Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W11Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 99,
+        "ZombieSpawningRandomJitter": 186
+      }
+    },
+    {
+      "aliases": [
+        "W11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W11Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W11BlackHole"
+      ],
+      "objclass": "BlackHoleWaveActionProps",
+      "objdata": {
+        "ColNumPlantIsDragged": 2
+      }
+    },
+    {
+      "aliases": [
+        "W12Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 103,
+        "ZombieSpawningRandomJitter": 146
+      }
+    },
+    {
+      "aliases": [
+        "W12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(football_mech@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dancer_king@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W12Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W13Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 108,
+        "ZombieSpawningRandomJitter": 158
+      }
+    },
+    {
+      "aliases": [
+        "W13"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W13Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "W13BlackHole"
+      ],
+      "objclass": "BlackHoleWaveActionProps",
+      "objdata": {
+        "ColNumPlantIsDragged": 3
+      }
+    },
+    {
+      "aliases": [
+        "W14Offsets"
+      ],
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 85,
+        "ZombieSpawningRandomJitter": 142
+      }
+    },
+    {
+      "aliases": [
+        "W14"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dancer_king@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor2@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dancer_king@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(pole_vaulting@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(tutorial@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W14Offsets@CurrentLevel)"
+      }
+    }
+  ]
+}
