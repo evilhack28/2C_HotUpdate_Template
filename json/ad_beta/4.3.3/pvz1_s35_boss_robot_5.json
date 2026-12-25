@@ -1,0 +1,587 @@
+{
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "Description": "[PLAYERS_TRIP_TO_MEMORY]",
+                "LevelNumber": 1,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(ConveyorBelt@CurrentLevel)",
+                    "RTID(ModernMowers@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(ZombossBattleIntro@CurrentLevel)",
+                    "RTID(ZombossBattle@CurrentLevel)",
+                    "RTID(ChallengeModule@CurrentLevel)",
+                    "RTID(GridItemPlacement@CurrentLevel)"
+                ],
+                "MusicType": "",
+                "Name": "[S35_MEMORY_LEVEL_NAME_BOSS_5]",
+                "StageModule": "RTID(SnowModernStage@LevelModules)",
+                "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+                "DisablePeavine": true
+            }
+        },
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 4,
+                        "MaxPackets": 0
+                    },
+                    {
+                        "Delay": 6,
+                        "MaxPackets": 4
+                    },
+                    {
+                        "Delay": 8,
+                        "MaxPackets": 6
+                    },
+                    {
+                        "Delay": 10,
+                        "MaxPackets": 9
+                    }
+                ],
+                "InitialPlantList": [
+                    {
+                        "iLevel": 1,
+                        "MaxCount": 6,
+                        "MaxWeightFactor": 0.0,
+                        "PlantType": "matchflower",
+                        "Weight": 100
+                    },
+                    {
+                        "iLevel": 1,
+                        "MaxCount": 10,
+                        "MaxWeightFactor": 0.0,
+                        "PlantType": "primalpeashooter",
+                        "Weight": 100
+                    },
+                    {
+                        "iLevel": 1,
+                        "MaxCount": 10,
+                        "MaxWeightFactor": 0.0,
+                        "PlantType": "snowpea",
+                        "Weight": 50
+                    },
+                    {
+                        "iLevel": 1,
+                        "MaxCount": 2,
+                        "MaxWeightFactor": 0.0,
+                        "PlantType": "hurrikale",
+                        "Weight": 30
+                    },
+                    {
+                        "iLevel": 1,
+                        "MaxCount": 2,
+                        "MaxWeightFactor": 0.0,
+                        "PlantType": "stunion",
+                        "Weight": 30
+                    }
+                ],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 100
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "GridItemPlacement"
+            ],
+            "objclass": "InitialGridItemProperties",
+            "objdata": {
+                "InitialGridItemPlacements": [
+                    {
+                        "GridX": 5,
+                        "GridY": 0,
+                        "TypeName": "gravestone_egypt_memo"
+                    },
+                    {
+                        "GridX": 5,
+                        "GridY": 1,
+                        "TypeName": "gravestone_egypt_memo"
+                    },
+                    {
+                        "GridX": 5,
+                        "GridY": 2,
+                        "TypeName": "gravestone_egypt_memo"
+                    },
+                    {
+                        "GridX": 5,
+                        "GridY": 3,
+                        "TypeName": "gravestone_egypt_memo"
+                    },
+                    {
+                        "GridX": 5,
+                        "GridY": 4,
+                        "TypeName": "gravestone_egypt_memo"
+                    },
+                    {
+                        "GridX": 4,
+                        "GridY": 0,
+                        "TypeName": "gravestone_egypt_memo"
+                    },
+                    {
+                        "GridX": 4,
+                        "GridY": 1,
+                        "TypeName": "gravestone_egypt_memo"
+                    },
+                    {
+                        "GridX": 4,
+                        "GridY": 2,
+                        "TypeName": "gravestone_egypt_memo"
+                    },
+                    {
+                        "GridX": 4,
+                        "GridY": 3,
+                        "TypeName": "gravestone_egypt_memo"
+                    },
+                    {
+                        "GridX": 4,
+                        "GridY": 4,
+                        "TypeName": "gravestone_egypt_memo"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ZombossBattleIntro"
+            ],
+            "objclass": "ZombossBattleIntroProperties",
+            "objdata": {
+                "ResourceGroupNames": [
+                    "ZombieFutureZombossGroup",
+                    "ZombossCommonGroup",
+                    "Modern_Gravestone",
+                    "ZombieEgyptTombRaiserGroup"
+                ],
+                "PanEndOffset": 486,
+                "PanLeftDuration": 1.5,
+                "PanRightDuration": 1.5,
+                "PanStartOffset": 78,
+                "SkipShowingStreetBossBattle": false,
+                "ZombossPhaseCount": 3
+            }
+        },
+        {
+            "aliases": [
+                "ZombossBattle"
+            ],
+            "objclass": "ZombossBattleModuleProperties",
+            "objdata": {
+                "ReservedColumnCount": 3,
+                "ZombossDeathColumn": 5,
+                "ZombossDeathRow": 3,
+                "ZombossMechType": "zombossmech_future_memo",
+                "ZombossSpawnGridPosition": {
+                    "mX": 7,
+                    "mY": 3
+                },
+                "ZombossStageCount": 3
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [],
+                "WaveManagerPropsVector": [
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerPropsWeek1"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "LevelJam": "jam_punk",
+                "Waves": []
+            }
+        },
+        {
+            "aliases": [
+                "ChallengeModule"
+            ],
+            "objclass": "StarChallengeModuleProperties",
+            "objdata": {
+                "Challenges": [
+                    [
+                        "RTID(Goal1@CurrentLevel)",
+                        "RTID(Goal2@CurrentLevel)",
+                        "RTID(Goal3@CurrentLevel)"
+                    ]
+                ],
+                "ChallengesAlwaysAvailable": true
+            }
+        },
+        {
+            "aliases": [
+                "Goal1"
+            ],
+            "objclass": "StarChallengeSimultaneousPlantsProps",
+            "objdata": {
+                "MaximumPlants": 30
+            }
+        },
+        {
+            "aliases": [
+                "Goal2"
+            ],
+            "objclass": "StarChallengeSaveMowersProps",
+            "objdata": {}
+        },
+        {
+            "objclass": "StarChallengeKillZombiesInTimeProps",
+            "aliases": [
+                "Goal3"
+            ],
+            "objdata": {
+                "ZombiesToKill": 5,
+                "Time": 10
+            }
+        },
+        {
+            "aliases": [
+                "ZombieZombossMechFutureMemo"
+            ],
+            "objclass": "ZombieZombossMechFutureProps",
+            "objdata": {
+                "Speed": 0.1,
+                "CanSpawnPlantFood": false,
+                "EnableAutoTest": false,
+                "SizeType": "big",
+                "CanInvokeInvisible": false,
+                "CanBeLaunchedByPlants": false,
+                "HeadDropFraction": -1,
+                "ArmDropFraction": -1,
+                "HitRect": {
+                    "mX": 30,
+                    "mY": 10,
+                    "mWidth": 115,
+                    "mHeight": 340
+                },
+                "GridExtents": {
+                    "mX": 2,
+                    "mY": 2
+                },
+                "AttackRect": {
+                    "mX": 15,
+                    "mY": 0,
+                    "mWidth": 20,
+                    "mHeight": 125
+                },
+                "ArtCenter": {
+                    "x": 30,
+                    "y": 130
+                },
+                "AlmanacOffset": {
+                    "x": 40,
+                    "y": 130
+                },
+                "AlmanacScale": 0.7,
+                "ShadowOffset": {
+                    "x": 55,
+                    "y": -50,
+                    "z": 0.8
+                },
+                "ShadowScaling": {
+                    "x": 4.5,
+                    "y": 4.5
+                },
+                "GroundTrackName": "ground_swatch",
+                "ZombieStats": [
+                    {
+                        "Type": "toughness",
+                        "Value": "toughness8"
+                    },
+                    {
+                        "Type": "speed",
+                        "Value": "speed3"
+                    }
+                ],
+                "ZombieLevelStats": [
+                    {
+                        "AttackLevel": 1,
+                        "HitPointsLevel": 1
+                    },
+                    {
+                        "AttackLevel": 2,
+                        "HitPointsLevel": 2
+                    },
+                    {
+                        "AttackLevel": 3,
+                        "HitPointsLevel": 3
+                    },
+                    {
+                        "AttackLevel": 4.5,
+                        "HitPointsLevel": 4.5
+                    },
+                    {
+                        "AttackLevel": 5,
+                        "HitPointsLevel": 5
+                    }
+                ],
+                "CanTriggerZombieWin": false,
+                "IsValidPinchTarget": false,
+                "CanBeFlicked": false,
+                "# Zomboss properties": 0,
+                "SquashZombies": true,
+                "SquashGridItems": false,
+                "MinColumn": 5,
+                "MaxColumn": 7,
+                "HideDuringIntro": false,
+                "PowerUpDamageModifier": 0.25,
+                "CrosshairAnimation": "missile_lock_reticle",
+                "CrosshairPopAnim": "POPANIM_EFFECTS_ZOMBOSS_MISSILE_EXPLOSION_COMMON",
+                "RocketAnimation": "missile",
+                "RocketExplosionAnimation": "missile_explosion",
+                "Stages": [
+                    {
+                        "Actions": [
+                            "RTID(ZombossFutureWalk1@ZombieActions)",
+                            "RTID(ZombossModernSpawn1@CurrentLevel)"
+                        ],
+                        "HitPoints": 6000,
+                        "Level": 1,
+                        "DamageIndexFull": 0,
+                        "DamageIndexHalf": 0,
+                        "AnimRateModifier": 1,
+                        "ChilledDurationFromFrozen": 10,
+                        "IdleTime": {
+                            "Min": 0.5,
+                            "Max": 1
+                        },
+                        "RetreatAction": "RTID(ZombossRetreatJump@ZombieActions)",
+                        "StunTime": 3,
+                        "StunDamageScale": 1.25,
+                        "StunDamageColorFlash": {
+                            "mRed": 255,
+                            "mGreen": 200,
+                            "mBlue": 200,
+                            "mAlpha": 255
+                        },
+                        "StunStaggerBackMovement": 80,
+                        "StunStaggerBackTime": 0.4
+                    },
+                    {
+                        "Actions": [
+                            "RTID(ZombossFutureWalk2@ZombieActions)",
+                            "RTID(ZombossModernSpawnHelpdesk@CurrentLevel)",
+                            "RTID(ZombossModernSpawn2@CurrentLevel)"
+                        ],
+                        "HitPoints": 9000,
+                        "Level": 1,
+                        "DamageIndexFull": 3,
+                        "DamageIndexHalf": 3,
+                        "AnimRateModifier": 1.1,
+                        "ChilledDurationFromFrozen": 10,
+                        "IdleTime": {
+                            "Min": 0.2,
+                            "Max": 0.3
+                        },
+                        "RetreatAction": "RTID(ZombossRetreatJump@ZombieActions)",
+                        "StunTime": 2.5,
+                        "StunDamageScale": 1.25,
+                        "StunDamageColorFlash": {
+                            "mRed": 255,
+                            "mGreen": 200,
+                            "mBlue": 200,
+                            "mAlpha": 255
+                        },
+                        "StunStaggerBackMovement": 80,
+                        "StunStaggerBackTime": 0.4
+                    },
+                    {
+                        "Actions": [
+                            "RTID(ZombossFutureWalk3@ZombieActions)",
+                            "RTID(ZombossModernSpawnHelpdesk@CurrentLevel)",
+                            "RTID(ZombossModernSpawn3@CurrentLevel)"
+                        ],
+                        "HitPoints": 12000,
+                        "Level": 1,
+                        "DamageIndexFull": 6,
+                        "DamageIndexHalf": 6,
+                        "AnimRateModifier": 1.25,
+                        "ChilledDurationFromFrozen": 10,
+                        "IdleTime": {
+                            "Min": 0.1,
+                            "Max": 0.2
+                        },
+                        "RetreatAction": "RTID(ZombossRetreatJump@ZombieActions)",
+                        "StunTime": 2,
+                        "StunDamageScale": 1.25,
+                        "StunDamageColorFlash": {
+                            "mRed": 255,
+                            "mGreen": 200,
+                            "mBlue": 200,
+                            "mAlpha": 255
+                        },
+                        "StunStaggerBackMovement": 80,
+                        "StunStaggerBackTime": 0.4
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ZombossModernSpawn1"
+            ],
+            "objclass": "ZombossSpawnActionDefinition",
+            "objdata": {
+                "Weight": 10,
+                "RepeatMin": 0,
+                "RepeatMax": 0,
+                "SpawnJumpAction": "RTID(ZombossSpawnJump@ZombieActions)",
+                "SpawnZombieWavePointRange": {
+                    "Min": 1200,
+                    "Max": 1200
+                },
+                "SpawnZombieTypes": [
+                    "dark_wizard",
+                    "iceage_hunter",
+                    "kongfu_qigong"
+                ],
+                "SpawnChargeTime": 0.5,
+                "SpawnCooldownTime": 0.5,
+                "SpawnWavesBetweenPlantFood": {
+                    "Min": 2,
+                    "Max": 3
+                }
+            }
+        },
+        {
+            "aliases": [
+                "ZombossModernSpawn2"
+            ],
+            "objclass": "ZombossSpawnActionDefinition",
+            "objdata": {
+                "Weight": 12,
+                "RepeatMin": 0,
+                "RepeatMax": 0,
+                "SpawnJumpAction": "RTID(ZombossSpawnJump@ZombieActions)",
+                "SpawnZombieWavePointRange": {
+                    "Min": 2000,
+                    "Max": 2000
+                },
+                "SpawnZombieTypes": [
+                    "iceage_hunter",
+                    "beach_octopus",
+                    "kongfu_qigong"
+                ],
+                "SpawnChargeTime": 0.5,
+                "SpawnCooldownTime": 0.1,
+                "SpawnWavesBetweenPlantFood": {
+                    "Min": 2,
+                    "Max": 3
+                }
+            }
+        },
+        {
+            "aliases": [
+                "ZombossModernSpawn3"
+            ],
+            "objclass": "ZombossSpawnActionDefinition",
+            "objdata": {
+                "Weight": 15,
+                "RepeatMin": 0,
+                "RepeatMax": 0,
+                "SpawnJumpAction": "RTID(ZombossSpawnJump@ZombieActions)",
+                "SpawnZombieWavePointRange": {
+                    "Min": 2400,
+                    "Max": 2400
+                },
+                "SpawnZombieTypes": [
+                    "beach_octopus",
+                    "kongfu_qigong",
+                    "football_mech"
+                ],
+                "SpawnChargeTime": 0.1,
+                "SpawnCooldownTime": 0.2,
+                "SpawnWavesBetweenPlantFood": {
+                    "Min": 3,
+                    "Max": 3
+                }
+            }
+        },
+        {
+            "aliases": [
+                "ZombossModernSpawnHelpdesk"
+            ],
+            "objclass": "ZombieDropZombiesOnBoardActionDefinition",
+            "objdata": {
+                "Weight": 20,
+                "RepeatMin": 0,
+                "RepeatMax": 0,
+                "ColumnEnd": "6",
+                "ColumnStart": "4",
+                "MinSpawn": "3",
+                "MaxSpawn": "3",
+                "ZombieNames": [
+                    "zcorp_helpdesk"
+                ],
+                "ZombieWeights": [
+                    100
+                ],
+                "TimeBeforeSpawn": 1.0,
+                "ZombieFallTime": 0.5,
+                "RampUpAnimation": "",
+                "LoopingAnimation": "stomp",
+                "RampDownAnimation": "",
+                "EffectTypeToShow": ""
+            }
+        },
+        {
+            "aliases": [
+                "GridItemGravestoneDefaultMemo"
+            ],
+            "objclass": "GridItemGravestonePropertySheet",
+            "objdata": {
+                "Hitpoints": 700,
+                "HitRectOffsetX": 15,
+                "HitRectOffsetWidth": -30,
+                "GridItemLevelStats": [
+                    {
+                        "HitPointsLevel": 1
+                    },
+                    {
+                        "HitPointsLevel": 2
+                    },
+                    {
+                        "HitPointsLevel": 3
+                    },
+                    {
+                        "HitPointsLevel": 4
+                    },
+                    {
+                        "HitPointsLevel": 5
+                    }
+                ],
+                "ArtCenter": {
+                    "x": 98,
+                    "y": 127
+                },
+                "PopAnim": "POPANIM_GRAVESTONES_TUTORIAL_GRAVESTONE",
+                "DamageStateCount": 5,
+                "BreakEffect": "POPANIM_EFFECTS_TOMBSTONE_TUTORIAL_DAMAGE",
+                "BreakEffectSound": "Play_Zomb_Egypt_Grave_Crumble"
+            }
+        }
+    ],
+    "version": 1
+}

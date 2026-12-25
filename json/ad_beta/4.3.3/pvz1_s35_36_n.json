@@ -1,0 +1,855 @@
+{
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "Description": "[PLAYERS_TRIP_TO_MEMORY]",
+                "LevelNumber": 1,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(ChallengeModule@CurrentLevel)",
+                    "RTID(ConveyorBelt@CurrentLevel)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(Railcarts@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(WeekTheme@CurrentLevel)",
+                    "RTID(TimeEnergy@CurrentLevel)"
+                ],
+                "Name": "[S35_MEMORY_LEVEL_NAME_036]",
+                "DisablePeavine": true,
+                "StageModule": "RTID(SnowNightStage@LevelModules)",
+                "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)"
+            }
+        },
+        {
+            "aliases": [
+                "WeekTheme"
+            ],
+            "objclass": "RiftThemeDemoModuleProperties",
+            "objdata": {
+                "DemoRiftThemeName": [
+                    "balloon"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Railcarts"
+            ],
+            "objclass": "RailcartProperties",
+            "objdata": {
+                "RailcartType": "railcart_cowboy",
+                "Railcarts": [
+                    {
+                        "Column": 1,
+                        "Row": 1
+                    },
+                    {
+                        "Column": 2,
+                        "Row": 2
+                    },
+                    {
+                        "Column": 3,
+                        "Row": 3
+                    },
+                    {
+                        "Column": 4,
+                        "Row": 1
+                    },
+                    {
+                        "Column": 0,
+                        "Row": 3
+                    }
+                ],
+                "Rails": [
+                    {
+                        "Column": 0,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    },
+                    {
+                        "Column": 1,
+                        "RowEnd": 2,
+                        "RowStart": 0
+                    },
+                    {
+                        "Column": 2,
+                        "RowEnd": 3,
+                        "RowStart": 1
+                    },
+                    {
+                        "Column": 3,
+                        "RowEnd": 4,
+                        "RowStart": 2
+                    },
+                    {
+                        "Column": 4,
+                        "RowEnd": 4,
+                        "RowStart": 0
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ConveyorBelt"
+            ],
+            "objclass": "ConveyorSeedBankProperties",
+            "objdata": {
+                "DropDelayConditions": [
+                    {
+                        "Delay": 4,
+                        "MaxPackets": 0
+                    },
+                    {
+                        "Delay": 6,
+                        "MaxPackets": 3
+                    },
+                    {
+                        "Delay": 8,
+                        "MaxPackets": 6
+                    },
+                    {
+                        "Delay": 10,
+                        "MaxPackets": 9
+                    }
+                ],
+                "InitialPlantList": [
+                    {
+                        "PlantType": "coconutcannon",
+                        "iLevel": 1,
+                        "iAvatar": -1,
+                        "Weight": 50,
+                        "MaxCount": 5,
+                        "MaxWeightFactor": 0
+                    },
+                    {
+                        "PlantType": "iceburg",
+                        "iLevel": 1,
+                        "iAvatar": -1,
+                        "Weight": 20,
+                        "MaxCount": 2,
+                        "MaxWeightFactor": 0
+                    },
+                    {
+                        "PlantType": "doombell",
+                        "iLevel": 1,
+                        "iAvatar": -1,
+                        "Weight": 30,
+                        "MaxCount": 5,
+                        "MaxWeightFactor": 0
+                    }
+                ],
+                "SpeedConditions": [
+                    {
+                        "MaxPackets": 0,
+                        "Speed": 100
+                    },
+                    {
+                        "MaxPackets": 2,
+                        "Speed": 70
+                    },
+                    {
+                        "MaxPackets": 5,
+                        "Speed": 50
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ChallengeModule"
+            ],
+            "objclass": "StarChallengeModuleProperties",
+            "objdata": {
+                "Challenges": [
+                    [
+                        "RTID(Goal1@CurrentLevel)",
+                        "RTID(Goal2@CurrentLevel)",
+                        "RTID(Goal3@CurrentLevel)"
+                    ]
+                ],
+                "ChallengesAlwaysAvailable": true
+            }
+        },
+        {
+            "aliases": [
+                "Goal1"
+            ],
+            "objclass": "StarChallengePlantFoodNonuseProps",
+            "objdata": {}
+        },
+        {
+            "aliases": [
+                "Goal2"
+            ],
+            "objclass": "PlantDefeatZombieChallengeProps",
+            "objdata": {
+                "PlantTypeName": "coconutcannon",
+                "NumZombiesToKill": 15,
+                "Description": "[KILL_DESC]"
+            }
+        },
+        {
+            "aliases": [
+                "Goal3"
+            ],
+            "objclass": "ApplyZombieConditionsChallengeProps",
+            "objdata": {
+                "ConditionToInflict": [
+                    "freeze"
+                ],
+                "NumZombieConditionsToApply": 10
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [],
+                "WaveManagerPropsVector": [
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerPropsWeek1"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "FlagWaveInterval": 5,
+                "WaveCount": 10,
+                "DescriptionName": "[PVZ1MODE_PEACE]",
+                "Description": "[PVZ1MODE_PEACE_NORMAL_DESC]",
+                "Waves": [
+                    [
+                        "RTID(Wave1@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave4@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave5@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave6@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave7@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave8@CurrentLevel)",
+                        "RTID(SpawnGridItem1@CurrentLevel)",
+                        "RTID(SpawnGridItem4@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave10@CurrentLevel)"
+                    ]
+                ],
+                "SuppressFlagZombie": false,
+                "MinNextWaveHealthPercentage": 0.6,
+                "MaxNextWaveHealthPercentage": 0.6,
+                "ZombieCountdownFirstWaveSecs": 8.0
+            }
+        },
+        {
+            "aliases": [
+                "TimeEnergy"
+            ],
+            "objclass": "TimeEnergyModuleProperties",
+            "objdata": {
+                "TimeEnergyValueMax": 400.0,
+                "TimeEnergyTriggers": []
+            }
+        },
+        {
+            "aliases": [
+                "Wave1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "3",
+                        "Type": "RTID(cannon@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "4",
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(cannon@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "4",
+                        "Type": "RTID(cannon@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(cannon@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(cannon@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(cannon@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(dark_king@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(swashbuckler@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(swashbuckler@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(dark@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cannon@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cannon@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(dark_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(swashbuckler@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(swashbuckler@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(cannon@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(cannon@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_juggler@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Type": "RTID(dark_king@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(dark_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(swashbuckler@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(swashbuckler@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(swashbuckler@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "SpawnGridItem1"
+            ],
+            "objclass": "SpawnGravestonesWaveActionProps",
+            "objdata": {
+                "GravestonePool": [
+                    {
+                        "Count": 1,
+                        "Type": "RTID(GridTile1@CurrentLevel)"
+                    }
+                ],
+                "SpawnEffectAnimID": "",
+                "SpawnPositionsPool": [
+                    {
+                        "mX": 2,
+                        "mY": 0
+                    }
+                ],
+                "SpawnSoundID": "",
+                "maxX": 8,
+                "minX": 0
+            }
+        },
+        {
+            "aliases": [
+                "SpawnGridItem4"
+            ],
+            "objclass": "SpawnGravestonesWaveActionProps",
+            "objdata": {
+                "GravestonePool": [
+                    {
+                        "Count": 1,
+                        "Type": "RTID(GridTile4@CurrentLevel)"
+                    }
+                ],
+                "SpawnEffectAnimID": "",
+                "SpawnPositionsPool": [
+                    {
+                        "mX": 2,
+                        "mY": 0
+                    }
+                ],
+                "SpawnSoundID": "",
+                "maxX": 8,
+                "minX": 0
+            }
+        },
+        {
+            "objclass": "GridItemType",
+            "aliases": [
+                "GridTile1"
+            ],
+            "objdata": {
+                "TypeName": "boulder_trap_falling_forward",
+                "GridItemClass": "GridItemProjectileTrap",
+                "Properties": "RTID(GridTile1Props@CurrentLevel)",
+                "ResourceGroups": [
+                    "ZombieLostCityZombossGroup",
+                    "TimeTunnel",
+                    "BoulderTrapTileGroup"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "GridTile4"
+            ],
+            "objclass": "GridItemType",
+            "objdata": {
+                "TypeName": "boulder_trap_falling_forward",
+                "GridItemClass": "GridItemProjectileTrap",
+                "Properties": "RTID(GridTile4Props@CurrentLevel)",
+                "ResourceGroups": [
+                    "ZombieLostCityZombossGroup",
+                    "PlantDarkMatterDragonfruit",
+                    "BoulderTrapTileGroup"
+                ]
+            }
+        },
+        {
+            "#comment": "Falling trap that falls on the top grid square forward!",
+            "objclass": "GridItemProjectileTrapProps",
+            "aliases": [
+                "GridTile1Props"
+            ],
+            "objdata": {
+                "Height": "ground",
+                "PopAnim": "POPANIM_BACKGROUNDS_BOULDERTILE",
+                "PopAnimRenderOffset": {
+                    "x": 10000,
+                    "y": 10000
+                },
+                "PopAnimRigClass": "EffectAnimRig_SwitchTile",
+                "TriggeringEntityTypes": [
+                    "griditem"
+                ],
+                "TriggerRect": {
+                    "mX": -15,
+                    "mY": -60,
+                    "mWidth": 30,
+                    "mHeight": 60
+                },
+                "ProjectileTypeToSpawn": "RTID(TunnelProject@CurrentLevel)",
+                "TileBaseAnimation": "bouldertile",
+                "ProjectileFireOriginOffset": {
+                    "x": -210,
+                    "y": 480,
+                    "z": 400
+                },
+                "PositioningFlags": [
+                    "lockx"
+                ],
+                "TimeBetweenTriggersInSeconds": 99999
+            }
+        },
+        {
+            "aliases": [
+                "GridTile4Props"
+            ],
+            "objclass": "GridItemProjectileTrapProps",
+            "objdata": {
+                "Height": "ground",
+                "PopAnim": "POPANIM_BACKGROUNDS_BOULDERTILE",
+                "PopAnimRenderOffset": {
+                    "x": 10000,
+                    "y": 10000
+                },
+                "PopAnimRigClass": "EffectAnimRig_SwitchTile",
+                "TriggeringEntityTypes": [
+                    "griditem"
+                ],
+                "TriggerRect": {
+                    "mX": -15,
+                    "mY": -60,
+                    "mWidth": 30,
+                    "mHeight": 60
+                },
+                "ProjectileTypeToSpawn": "RTID(StunProject@CurrentLevel)",
+                "TileBaseAnimation": "bouldertile",
+                "ProjectileFireOriginOffset": {
+                    "x": 4,
+                    "y": 4,
+                    "z": 100
+                },
+                "PositioningFlags": [
+                    "lockx",
+                    "locky"
+                ],
+                "TimeBetweenTriggersInSeconds": 99999
+            }
+        },
+        {
+            "objclass": "HeathSeekerProjectileProps",
+            "aliases": [
+                "TunnelProject"
+            ],
+            "objdata": {
+                "ClassName": "HeathSeekerProjectile",
+                "BaseDamage": 0,
+                "SplashDamage": 0,
+                "FinalHitDamageMultiplier": 0,
+                "MaxTargetHits": 0,
+                "MaxRotationsPerSecond": 0,
+                "Lifetime": 3.4,
+                "HasShadow": true,
+                "CollisionFlags": [],
+                "DamageFlags": [
+                    "lobbed",
+                    "shooter"
+                ],
+                "InitialVelocity": [
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    },
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    },
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    }
+                ],
+                "InitialAcceleration": [
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    },
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    },
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    }
+                ],
+                "InitialScale": {
+                    "Min": 1.1,
+                    "Max": 1.1
+                },
+                "DiesOnImpact": false,
+                "AttachedPAM": "POPANIM_EFFECTS_TIME_TUNNEL",
+                "AttachedPAMAnimationToPlay": "animation",
+                "AttachedPAMOffset": {
+                    "x": -100,
+                    "y": -97
+                },
+                "ImpactSoundEvent": "",
+                "ImpactPAM": "",
+                "ImpactPAMAnimationToPlay": "",
+                "CollisionRect": {
+                    "mX": -15,
+                    "mY": -5,
+                    "mWidth": 20,
+                    "mHeight": 10
+                }
+            }
+        },
+        {
+            "objclass": "ProjectilePropertySheet",
+            "aliases": [
+                "StunProject"
+            ],
+            "objdata": {
+                "BaseDamage": 1,
+                "SplashDamage": 1,
+                "SplashRadius": 8000,
+                "HasShadow": false,
+                "CollisionFlags": [
+                    "ground"
+                ],
+                "DamageFlags": [
+                    "lobbed",
+                    "fire",
+                    "no_flash"
+                ],
+                "InitialVelocity": [
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    },
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    },
+                    {
+                        "Min": -100,
+                        "Max": -100
+                    }
+                ],
+                "InitialAcceleration": [
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    },
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    },
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    }
+                ],
+                "InitialScale": {
+                    "Min": 0,
+                    "Max": 0
+                },
+                "AttachedPAM": "",
+                "AttachedPAMOffset": {
+                    "x": -98,
+                    "y": -93
+                },
+                "AttachedPAMAnimationToPlay": "animation",
+                "ImpactPAM": "",
+                "ImpactPAMAnimationToPlay": "animation",
+                "ImpactSoundEvent": "",
+                "ImpactOffset": [
+                    {
+                        "Min": 0,
+                        "Max": 0
+                    },
+                    {
+                        "Min": -20,
+                        "Max": -20
+                    }
+                ],
+                "Conditions": [
+                    {
+                        "Condition": "stun",
+                        "Duration": {
+                            "Min": 10,
+                            "Max": 10
+                        }
+                    }
+                ],
+                "CollisionRect": {
+                    "mX": -15,
+                    "mY": -15,
+                    "mWidth": 30,
+                    "mHeight": 30
+                }
+            }
+        }
+    ],
+    "version": 1
+}
