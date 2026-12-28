@@ -1,0 +1,1658 @@
+{
+  "version": 1,
+  "#comment": "PVZ1 S35 W4 8 - Elite King",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Name": "[S35_N32_KING_NAME]",
+        "Description": "[S35_N32_KING_NAME]",
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": "",
+        "LevelNumber": 8,
+        "StartingSun": 450,
+        "ZombieMaxLevel": 1,
+        "IsArtifactDisabled": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(SkySun@CurrentLevel)",
+          "RTID(InitialBean@CurrentLevel)",
+          "RTID(TimeEnergy@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "dark_king_elite",
+          "dark",
+          "dark_armor1",
+          "dark_armor2",
+          "dark_armor3",
+          "dark_wizard",
+          "dark_cavalry",
+          "dark_gargantuar"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "WeekTheme"
+      ],
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "energy_fly"
+        ]
+      }
+    },
+    {
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      },
+      "aliases": [
+        "Challenges"
+      ]
+    },
+    {
+      "objclass": "StarChallengeZombieDistanceProps",
+      "aliases": [
+        "Goal1"
+      ],
+      "objdata": {
+        "TargetDistance": 2.5
+      }
+    },
+    {
+      "objclass": "StarChallengePlantsSurviveProps",
+      "aliases": [
+        "Goal2"
+      ],
+      "objdata": {
+        "Count": 14
+      }
+    },
+    {
+      "objclass": "MoldColonyChallengeProps",
+      "aliases": [
+        "Goal3"
+      ],
+      "objdata": {
+        "Locations": "RTID(RoyalGround@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "BoardGridMapProps",
+      "aliases": [
+        "RoyalGround"
+      ],
+      "objdata": {
+        "Values": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "AlwaysUseChooser": true,
+        "OverrideSeedSlotsCount": 8,
+        "GlobalLevel": 1
+      },
+      "aliases": [
+        "SeedBank"
+      ]
+    },
+    {
+      "objclass": "SunDropperProperties",
+      "objdata": {
+        "InitialSunDropDelay": 10,
+        "SunCountdownBase": 10,
+        "SunCountdownRange": 2,
+        "SunCountdownMax": 12,
+        "SunCountdownIncreasePerSun": 0
+      },
+      "aliases": [
+        "SkySun"
+      ]
+    },
+    {
+      "objclass": "LevelMutatorStartingPlantfoodProps",
+      "objdata": {
+        "StartingPlantfoodOverride": 1
+      },
+      "aliases": [
+        "InitialBean"
+      ]
+    },
+    {
+      "aliases": [
+        "TimeEnergy"
+      ],
+      "objclass": "TimeEnergyModuleProperties",
+      "objdata": {
+        "TimeEnergyValueMax": 480.0,
+        "TimeEnergyTriggers": []
+      }
+    },
+    {
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(Waves@CurrentLevel)",
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "ManualStartup": false,
+        "DynamicZombies": []
+      },
+      "aliases": [
+        "WaveModule"
+      ]
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "N32King"
+      ],
+      "objdata": {
+        "TypeName": "dark_king_elite",
+        "ZombieClass": "ZombieDarkKingElite",
+        "Properties": "RTID(N32KingProps@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieDarkKingGroup",
+          "PlantWitchHazel",
+          "ZombieDarkBasicGroup",
+          "ZombieDarkWizardGroup",
+          "ZombieArchmageGroup",
+          "ZombieCavalryGroup",
+          "ZombieDarkGargantuarGroup",
+          "ZombieDarkImpGroup",
+          "ZombieGargantuarEffects"
+        ],
+        "AudioGroups": [
+          "ZombieDarkAgesKingAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_DarkKing",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_DARK_KING_ELITE",
+        "BoardAlmanac": true,
+        "RecommendPlants": [
+          "wasabiwhip"
+        ],
+        "HomeWorld": "dark",
+        "Placeable": true,
+        "Resistences": [
+          1,
+          0.2,
+          0.4,
+          0.4,
+          0.7,
+          0.4,
+          0.4
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieDarkKingElitePropertySheet",
+      "aliases": [
+        "N32KingProps"
+      ],
+      "objdata": {
+        "IsEliteZombie": true,
+        "SizeType": "big",
+        "EnableShowHealthBarByDamage": true,
+        "EnableEliteImmunities": true,
+        "EnableNoInvincibleTakeDamage": true,
+        "NoInvincibleTakeDamagePlantsList": [
+          "escaperoot"
+        ],
+        "CanBeLaunchedByPlants": false,
+        "CanBePlantTossedStrong": false,
+        "CanBePlantTossedweak": false,
+        "HeadDropFraction": -1,
+        "ArmDropFraction": -1,
+        "EliteScale": 1.2,
+        "EnableEliteScale": true,
+        "Speed": 0.185,
+        "Hitpoints": 20000,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": false,
+        "CanBeFlicked": false,
+        "CanBeFlickedOff": false,
+        "CanSurrender": false,
+        "HitRect": {
+          "mX": 10,
+          "mY": 10,
+          "mWidth": 32,
+          "mHeight": 95
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 95
+        },
+        "Cost": 150,
+        "FirstWave": 1,
+        "WavePointCost": 800,
+        "Weight": 2000,
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "ShadowOffset": {
+          "x": 10,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness4"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ],
+        "DelayBetweenKnightings": 7,
+        "KnightingAreaX": 6,
+        "KnightingAreaY": 5,
+        "KnightHelm": "crown",
+        "KnightHelmHitpoints": 1600,
+        "ValidKnightTargets": [
+          "dark",
+          "dark_armor1",
+          "dark_armor2",
+          "dark_armor3",
+          "dark_wizard"
+        ],
+        "SummonList": [
+          "dark",
+          "dark_armor3",
+          "dark_wizard",
+          "dark_armor1",
+          "dark_armor2",
+          "dark",
+          "dark_armor3",
+          "dark_wizard"
+        ],
+        "PlantablePlants": [
+          "cherry_bomb",
+          "jalapeno",
+          "powerlily",
+          "iceburg",
+          "empea",
+          "powerplant",
+          "goldleaf",
+          "grapeshot"
+        ],
+        "DrawHealthBarTime": 9999
+      }
+    },
+    {
+      "objclass": "ZombieType",
+      "aliases": [
+        "N32Cone"
+      ],
+      "objdata": {
+        "TypeName": "dark_armor1",
+        "ZombieClass": "ZombieBasic",
+        "Properties": "RTID(N32ConeProps@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieDarkBasicGroup"
+        ],
+        "AudioGroups": [
+          "ZombieDarkAgesBasicAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_DarkBasic",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_DARK_BASIC",
+        "BoardAlmanac": false,
+        "RecommendPlants": [
+          "cherry_bomb"
+        ],
+        "HomeWorld": "dark",
+        "IsBasicZombie": true
+      }
+    },
+    {
+      "objclass": "ZombiePropertySheet",
+      "aliases": [
+        "N32ConeProps"
+      ],
+      "objdata": {
+        "Speed": 0.185,
+        "Hitpoints": 270,
+        "EatDPS": 100,
+        "CanSpawnPlantFood": true,
+        "SizeType": "small",
+        "Helm": "cone",
+        "HelmHitpoints": 370,
+        "HitRect": {
+          "mX": 0,
+          "mY": 10,
+          "mWidth": 42,
+          "mHeight": 125
+        },
+        "AttackRect": {
+          "mX": 15,
+          "mY": 0,
+          "mWidth": 20,
+          "mHeight": 125
+        },
+        "Cost": 150,
+        "FirstWave": 1,
+        "WavePointCost": 200,
+        "Weight": 3000,
+        "ArtCenter": {
+          "x": 100,
+          "y": 130
+        },
+        "ShadowOffset": {
+          "x": 0,
+          "y": 0,
+          "z": 1.2
+        },
+        "GroundTrackName": "ground_swatch",
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness3"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ],
+        "ZombieLevelStats": [
+          {
+            "AttackLevel": 1,
+            "HitPointsLevel": 1
+          },
+          {
+            "AttackLevel": 2,
+            "HitPointsLevel": 2
+          },
+          {
+            "AttackLevel": 3,
+            "HitPointsLevel": 3
+          },
+          {
+            "AttackLevel": 4.5,
+            "HitPointsLevel": 4.5
+          },
+          {
+            "AttackLevel": 5,
+            "HitPointsLevel": 5
+          }
+        ],
+        "DiedSun": 25
+      }
+    },
+    {
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 14,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)",
+            "RTID(CopyEnergyHint@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)",
+            "RTID(Graves3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)",
+            "RTID(Raise4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)",
+            "RTID(Coronation@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)",
+            "RTID(Graves6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)",
+            "RTID(Raise8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)",
+            "RTID(Graves9@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)",
+            "RTID(Raise10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)",
+            "RTID(Graves12@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave13@CurrentLevel)",
+            "RTID(Raise13@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave14@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 7,
+        "SuppressFlagZombie": false,
+        "SuppressedDynamicZombieWaves": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "MinNextWaveHealthPercentage": 0.6,
+        "MaxNextWaveHealthPercentage": 0.6,
+        "ZombieCountdownFirstWaveSecs": 8,
+        "ZombieCountdownHugeWaveDelay": 3,
+        "DescriptionName": "[S35_N32_KING_MODE]",
+        "Description": "[S35_N32_KING_PREVIEW]"
+      },
+      "aliases": [
+        "Waves"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave1Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 61,
+        "ZombieSpawningRandomJitter": 69
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave1"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave1Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave2Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 54,
+        "ZombieSpawningRandomJitter": 97
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave2"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(Wave2Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave3Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 68,
+        "ZombieSpawningRandomJitter": 129
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave3"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave3Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "aliases": [
+        "Graves3"
+      ],
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Count": 3,
+            "Type": "RTID(gravestone_dark@GridItemTypes)"
+          }
+        ],
+        "SpawnEffectAnimID": "POPANIM_EFFECTS_TOMBSTONE_DARK_SPAWN_EFFECT",
+        "SpawnSoundID": "Play_Zomb_Egypt_TombRaiser_Grave_Rise",
+        "DisplacePlants": false,
+        "IgnoreGraveStone": false,
+        "SpawnPositionsPool": [
+          {
+            "mX": 6,
+            "mY": 1
+          },
+          {
+            "mX": 6,
+            "mY": 2
+          },
+          {
+            "mX": 6,
+            "mY": 3
+          },
+          {
+            "mX": 7,
+            "mY": 1
+          },
+          {
+            "mX": 7,
+            "mY": 2
+          },
+          {
+            "mX": 7,
+            "mY": 3
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave4Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 57,
+        "ZombieSpawningRandomJitter": 106
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave4"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(Wave4Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "aliases": [
+        "Raise4"
+      ],
+      "objdata": {
+        "GridTypes": [
+          "RTID(gravestone_dark@GridItemTypes)"
+        ],
+        "SuppressActionIfNoGridItemsFound": true,
+        "ZombieSpawnWaitTime": 3.0,
+        "WaveStartMessage": "[S35_N32_KING_GRAVES]",
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave5Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 66,
+        "ZombieSpawningRandomJitter": 87
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave5"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave5Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Coronation"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N32King@CurrentLevel)",
+            "Row": "3",
+            "Column": "8",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "FixedOffset": 1.0
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave6Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 71,
+        "ZombieSpawningRandomJitter": 143
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave6"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor3@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(Wave6Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "aliases": [
+        "Graves6"
+      ],
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Count": 4,
+            "Type": "RTID(gravestone_dark@GridItemTypes)"
+          }
+        ],
+        "SpawnEffectAnimID": "POPANIM_EFFECTS_TOMBSTONE_DARK_SPAWN_EFFECT",
+        "SpawnSoundID": "Play_Zomb_Egypt_TombRaiser_Grave_Rise",
+        "DisplacePlants": false,
+        "IgnoreGraveStone": false,
+        "SpawnPositionsPool": [
+          {
+            "mX": 5,
+            "mY": 0
+          },
+          {
+            "mX": 5,
+            "mY": 1
+          },
+          {
+            "mX": 5,
+            "mY": 3
+          },
+          {
+            "mX": 5,
+            "mY": 4
+          },
+          {
+            "mX": 6,
+            "mY": 0
+          },
+          {
+            "mX": 6,
+            "mY": 1
+          },
+          {
+            "mX": 6,
+            "mY": 3
+          },
+          {
+            "mX": 6,
+            "mY": 4
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave7Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 62,
+        "ZombieSpawningRandomJitter": 123
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave7"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark_armor2@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave7Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave8Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 77,
+        "ZombieSpawningRandomJitter": 152
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave8"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor3@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(Wave8Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "aliases": [
+        "Raise8"
+      ],
+      "objdata": {
+        "GridTypes": [
+          "RTID(gravestone_dark@GridItemTypes)"
+        ],
+        "SuppressActionIfNoGridItemsFound": true,
+        "ZombieSpawnWaitTime": 2.0,
+        "WaveStartMessage": "[WARNING_GRAVESTONE_SPAWN]",
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor3@ZombieTypes)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave9Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 53,
+        "ZombieSpawningRandomJitter": 119
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave9"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_wizard@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave9Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "aliases": [
+        "Graves9"
+      ],
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Count": 4,
+            "Type": "RTID(gravestone_dark@GridItemTypes)"
+          }
+        ],
+        "SpawnEffectAnimID": "POPANIM_EFFECTS_TOMBSTONE_DARK_SPAWN_EFFECT",
+        "SpawnSoundID": "Play_Zomb_Egypt_TombRaiser_Grave_Rise",
+        "DisplacePlants": false,
+        "IgnoreGraveStone": false,
+        "SpawnPositionsPool": [
+          {
+            "mX": 4,
+            "mY": 0
+          },
+          {
+            "mX": 4,
+            "mY": 1
+          },
+          {
+            "mX": 4,
+            "mY": 2
+          },
+          {
+            "mX": 4,
+            "mY": 3
+          },
+          {
+            "mX": 4,
+            "mY": 4
+          },
+          {
+            "mX": 5,
+            "mY": 0
+          },
+          {
+            "mX": 5,
+            "mY": 1
+          },
+          {
+            "mX": 5,
+            "mY": 2
+          },
+          {
+            "mX": 5,
+            "mY": 3
+          },
+          {
+            "mX": 5,
+            "mY": 4
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave10Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 64,
+        "ZombieSpawningRandomJitter": 137
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave10"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark_cavalry@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(Wave10Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "aliases": [
+        "Raise10"
+      ],
+      "objdata": {
+        "GridTypes": [
+          "RTID(gravestone_dark@GridItemTypes)"
+        ],
+        "SuppressActionIfNoGridItemsFound": true,
+        "ZombieSpawnWaitTime": 2.0,
+        "WaveStartMessage": "[WARNING_GRAVESTONE_SPAWN]",
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor3@ZombieTypes)",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave11Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 73,
+        "ZombieSpawningRandomJitter": 155
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave11"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor3@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave11Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave12Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 57,
+        "ZombieSpawningRandomJitter": 112
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave12"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_wizard@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor2@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(Wave12Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnGravestonesWaveActionProps",
+      "aliases": [
+        "Graves12"
+      ],
+      "objdata": {
+        "GravestonePool": [
+          {
+            "Count": 5,
+            "Type": "RTID(gravestone_dark@GridItemTypes)"
+          }
+        ],
+        "SpawnEffectAnimID": "POPANIM_EFFECTS_TOMBSTONE_DARK_SPAWN_EFFECT",
+        "SpawnSoundID": "Play_Zomb_Egypt_TombRaiser_Grave_Rise",
+        "DisplacePlants": false,
+        "IgnoreGraveStone": false,
+        "SpawnPositionsPool": [
+          {
+            "mX": 3,
+            "mY": 0
+          },
+          {
+            "mX": 3,
+            "mY": 1
+          },
+          {
+            "mX": 3,
+            "mY": 2
+          },
+          {
+            "mX": 3,
+            "mY": 3
+          },
+          {
+            "mX": 3,
+            "mY": 4
+          },
+          {
+            "mX": 4,
+            "mY": 0
+          },
+          {
+            "mX": 4,
+            "mY": 1
+          },
+          {
+            "mX": 4,
+            "mY": 2
+          },
+          {
+            "mX": 4,
+            "mY": 3
+          },
+          {
+            "mX": 4,
+            "mY": 4
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave13Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 65,
+        "ZombieSpawningRandomJitter": 126
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave13"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor3@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave13Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "aliases": [
+        "Raise13"
+      ],
+      "objdata": {
+        "GridTypes": [
+          "RTID(gravestone_dark@GridItemTypes)"
+        ],
+        "SuppressActionIfNoGridItemsFound": true,
+        "ZombieSpawnWaitTime": 2.0,
+        "WaveStartMessage": "[WARNING_GRAVESTONE_SPAWN]",
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor2@ZombieTypes)",
+            "Level": 1
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "Wave14Offsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 52,
+        "ZombieSpawningRandomJitter": 101
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "Wave14"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dark_armor2@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_cavalry@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(N32Cone@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark_armor3@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dark@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave14Offsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N32_ENERGY_HINT]"
+      },
+      "aliases": [
+        "CopyEnergyHint"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,844 @@
+{
+  "version": 1,
+  "#comment": "PVZ1 S35 N27",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[S35_N27_REINFORCE_DESC]",
+        "Name": "[S35_N27_REINFORCE_NAME]",
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": "",
+        "LevelNumber": 3,
+        "StartingSun": 0,
+        "ZombieMaxLevel": 1,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowModernStage@LevelModules)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(Rails@CurrentLevel)",
+          "RTID(GladiatorSpeed@CurrentLevel)",
+          "RTID(Spawners@CurrentLevel)",
+          "RTID(TimeEnergy@CurrentLevel)",
+          "RTID(NewWaves@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "modern_newspaper",
+          "kongfu_drink",
+          "heian_ninja",
+          "dark_armor3",
+          "mech_cone",
+          "dark_cavalry",
+          "dark_gargantuar"
+        ],
+        "LossModule": "RTID(PVZ1ModeOutro@LevelModules)"
+      }
+    },
+    {
+      "aliases": [
+        "WeekTheme"
+      ],
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "energy_fly"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Challenges"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "Goal1"
+      ],
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "ZombiesToKill": 3,
+        "Time": 5
+      }
+    },
+    {
+      "aliases": [
+        "Goal2"
+      ],
+      "objclass": "ApplyZombieConditionsChallengeProps",
+      "objdata": {
+        "ConditionToInflict": [
+          "stucked"
+        ],
+        "NumZombieConditionsToApply": 5,
+        "IncludeBurnedToAsh": false,
+        "IncludeElectrified": false
+      }
+    },
+    {
+      "aliases": [
+        "Goal3"
+      ],
+      "objclass": "StarChallengePlantFoodNonuseProps",
+      "objdata": {}
+    },
+    {
+      "aliases": [
+        "ConveyorBelt"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "InitialPlantList": [
+          {
+            "PlantType": "stunion",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 140,
+            "MaxCount": 2,
+            "MaxWeightFactor": 0
+          },
+          {
+            "PlantType": "sweetpotato",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 100,
+            "MaxCount": 1,
+            "MaxWeightFactor": 0
+          },
+          {
+            "PlantType": "spikerock",
+            "iLevel": 1,
+            "iAvatar": -1,
+            "Weight": 120,
+            "MaxCount": 3,
+            "MaxWeightFactor": 0
+          }
+        ],
+        "DropDelayConditions": [
+          {
+            "MaxPackets": 0,
+            "Delay": 4
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 100
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Rails"
+      ],
+      "objclass": "RailcartProperties",
+      "objdata": {
+        "RailcartType": "railcart_cowboy",
+        "IgnoreType": [],
+        "Rails": [
+          {
+            "Column": 0,
+            "RowStart": 0,
+            "RowEnd": 4
+          }
+        ],
+        "Railcarts": [
+          {
+            "Column": 0,
+            "Row": 2
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "LevelBasedModifier_ZombieTypesProps",
+      "aliases": [
+        "GladiatorSpeed"
+      ],
+      "objdata": {
+        "SubType": 21,
+        "Level": 1,
+        "Values": [
+          [
+            1.0,
+            1.0,
+            1.2,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.2,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.2,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Spawners"
+      ],
+      "objclass": "InitialGridItemProperties",
+      "objdata": {
+        "InitialGridItemPlacements": [
+          {
+            "TypeName": "cardgame_gravestoneZombieTimeSpawner_memo",
+            "GridX": 0,
+            "GridY": 2
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "GridItemCardGameGravestoneZombieTimeSpawnerMemo"
+      ],
+      "objclass": "GridItemCardGameGravestonePropertySheet",
+      "objdata": {
+        "Hitpoints": 9000,
+        "HitRectOffsetX": 15,
+        "HitRectOffsetWidth": -30,
+        "PopAnim": "POPANIM_EFFECTS_CARD_GAME_GRAVESTONE_NORMAL",
+        "LinkedPopAnim": "POPANIM_EFFECTS_CARD_GAME_GRAVESTONE_NORMAL",
+        "LinkedOffset": {
+          "x": -2.5,
+          "y": -17.5,
+          "z": 0
+        },
+        "LinkedLayerOffset": 151000,
+        "NormalZombie": "RTID(gladiator_zombie@ZombieTypes)",
+        "AdvanceZombie": "RTID(gladiator_zombie@ZombieTypes)",
+        "AdvanceTimes": 3,
+        "Cooldown": 6
+      }
+    },
+    {
+      "aliases": [
+        "TimeEnergy"
+      ],
+      "objclass": "TimeEnergyModuleProperties",
+      "objdata": {
+        "TimeEnergyValueMax": 480.0,
+        "TimeEnergyTriggers": []
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "DynamicZombies": [
+          {
+            "PointIncrementPerWave": 50,
+            "StartingPoints": 200,
+            "StartingWave": 0,
+            "ZombiePool": [
+              "RTID(modern_newspaper@ZombieTypes)",
+              "RTID(kongfu_drink@ZombieTypes)",
+              "RTID(heian_ninja@ZombieTypes)",
+              "RTID(dark_armor3@ZombieTypes)"
+            ]
+          }
+        ],
+        "WaveManagerPropsVector": [
+          "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+          "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+          "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+          "RTID(WaveManagerPropsWeek1@CurrentLevel)"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerPropsWeek1"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "FlagWaveInterval": 5,
+        "WaveCount": 12,
+        "WaveSpendingPointIncrement": 100,
+        "WaveSpendingPoints": 100,
+        "SuppressFlagZombie": true,
+        "DescriptionName": "[S35_N27_REINFORCE_MODE]",
+        "Description": "[S35_N27_REINFORCE_RULE]",
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)",
+            "RTID(Wave1BarrelEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)",
+            "RTID(Wave3BarrelEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)",
+            "RTID(Wave5BarrelEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)",
+            "RTID(Wave7BarrelEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)",
+            "RTID(Wave9BarrelEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)",
+            "RTID(Wave11BarrelEvent0@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "?",
+            "Type": "RTID(kongfu_drink@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave1BarrelEvent0"
+      ],
+      "objclass": "BarrelWaveActionProps",
+      "objdata": {
+        "Barrels": [
+          {
+            "Row": 1,
+            "Type": "barrelpowder",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 0.11,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 2,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 3,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 4,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 5,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "?",
+            "Type": "RTID(mech_cone@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": []
+      }
+    },
+    {
+      "aliases": [
+        "Wave3BarrelEvent0"
+      ],
+      "objclass": "BarrelWaveActionProps",
+      "objdata": {
+        "Barrels": [
+          {
+            "Row": 1,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 2,
+            "Type": "barrelpowder",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 0.11,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 3,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 4,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 5,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "?",
+            "Type": "RTID(mech_cone@ZombieTypes)"
+          },
+          {
+            "Row": "?",
+            "Type": "RTID(mech_cone@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": []
+      }
+    },
+    {
+      "aliases": [
+        "Wave5BarrelEvent0"
+      ],
+      "objclass": "BarrelWaveActionProps",
+      "objdata": {
+        "Barrels": [
+          {
+            "Row": 1,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 2,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 3,
+            "Type": "barrelpowder",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 0.11,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 4,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 5,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "?",
+            "Type": "RTID(dark_cavalry@ZombieTypes)"
+          },
+          {
+            "Row": "?",
+            "Type": "RTID(dark_cavalry@ZombieTypes)"
+          },
+          {
+            "Row": "?",
+            "Type": "RTID(dark_cavalry@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": []
+      }
+    },
+    {
+      "aliases": [
+        "Wave7BarrelEvent0"
+      ],
+      "objclass": "BarrelWaveActionProps",
+      "objdata": {
+        "Barrels": [
+          {
+            "Row": 1,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 2,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 3,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 4,
+            "Type": "barrelpowder",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 0.11,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 5,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "?",
+            "Type": "RTID(mech_cone@ZombieTypes)"
+          },
+          {
+            "Row": "?",
+            "Type": "RTID(mech_cone@ZombieTypes)"
+          },
+          {
+            "Row": "?",
+            "Type": "RTID(mech_cone@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave9"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": []
+      }
+    },
+    {
+      "aliases": [
+        "Wave9BarrelEvent0"
+      ],
+      "objclass": "BarrelWaveActionProps",
+      "objdata": {
+        "Barrels": [
+          {
+            "Row": 1,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 2,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 3,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 4,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 5,
+            "Type": "barrelpowder",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 0.11,
+              "BarrelBlowDamageAmount": 4000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave10"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "?",
+            "Type": "RTID(mech_cone@ZombieTypes)"
+          },
+          {
+            "Row": "?",
+            "Type": "RTID(dark_gargantuar@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave11"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": []
+      }
+    },
+    {
+      "aliases": [
+        "Wave11BarrelEvent0"
+      ],
+      "objclass": "BarrelWaveActionProps",
+      "objdata": {
+        "Barrels": [
+          {
+            "Row": 1,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 2,
+            "Type": "barrelpowder",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 0.11,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 3,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 4,
+            "Type": "barrelpowder",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 0.11,
+              "BarrelBlowDamageAmount": 4000
+            }
+          },
+          {
+            "Row": 5,
+            "Type": "barrelempty",
+            "Params": {
+              "BarrelHitPoints": 10000,
+              "BarrelSpeed": 3,
+              "BarrelBlowDamageAmount": 4000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Wave12"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Row": "?",
+            "Type": "RTID(mech_cone@ZombieTypes)"
+          },
+          {
+            "Row": "?",
+            "Type": "RTID(mech_cone@ZombieTypes)"
+          },
+          {
+            "Row": "?",
+            "Type": "RTID(roman_gargantuar@ZombieTypes)"
+          }
+        ]
+      }
+    }
+  ]
+}
