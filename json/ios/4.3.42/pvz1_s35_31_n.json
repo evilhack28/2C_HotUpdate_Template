@@ -1,0 +1,2164 @@
+{
+  "version": 1,
+  "#comment": "PVZ1 S35 N31",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Name": "[S35_N31_TAOIST_NAME]",
+        "Description": "[S35_N31_TAOIST_NAME]",
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": "",
+        "LevelNumber": 7,
+        "StartingSun": 750,
+        "ZombieMaxLevel": 1,
+        "IsArtifactDisabled": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowNightStage@LevelModules)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(InitialBean@CurrentLevel)",
+          "RTID(OpeningPlants@CurrentLevel)",
+          "RTID(TimeEnergy@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)",
+          "RTID(RightMold@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "christmas_gargantuar",
+          "qin_taoist",
+          "christmas",
+          "christmas_armor1",
+          "chicken_farmer",
+          "chicken",
+          "universe_uncharted_chicken",
+          "bobsled",
+          "sled",
+          "christmas_swashbuckler"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "WeekTheme"
+      ],
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "energy_fly"
+        ]
+      }
+    },
+    {
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      },
+      "aliases": [
+        "Challenges"
+      ]
+    },
+    {
+      "objclass": "StarChallengeKillZombiesInTimeProps",
+      "objdata": {
+        "ZombiesToKill": 10,
+        "Time": 8.0
+      },
+      "aliases": [
+        "Goal1"
+      ]
+    },
+    {
+      "objclass": "StarChallengePlantsLostProps",
+      "objdata": {
+        "MaximumPlantsLost": 10
+      },
+      "aliases": [
+        "Goal2"
+      ]
+    },
+    {
+      "objclass": "DefeatZombiesOfTypeChallengeProps",
+      "objdata": {
+        "Description": "[S35_N31_GIANT_CHICKEN_KILL]",
+        "NumZombiesToKill": 2,
+        "TypesToKill": {
+          "List": [
+            "universe_uncharted_chicken"
+          ],
+          "ListType": "whitelist"
+        }
+      },
+      "aliases": [
+        "Goal3"
+      ]
+    },
+    {
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "AlwaysUseChooser": true,
+        "OverrideSeedSlotsCount": 7,
+        "GlobalLevel": 1,
+        "PresetPlantList": [
+          "sunshroom",
+          "missiletoe",
+          "spikeweed",
+          "heathseeker"
+        ]
+      },
+      "aliases": [
+        "SeedBank"
+      ]
+    },
+    {
+      "objclass": "LevelMutatorStartingPlantfoodProps",
+      "objdata": {
+        "StartingPlantfoodOverride": 1
+      },
+      "aliases": [
+        "InitialBean"
+      ]
+    },
+    {
+      "objclass": "InitialPlantProperties",
+      "objdata": {
+        "InitialPlantPlacements": [
+          {
+            "TypeName": "missiletoe",
+            "GridX": 0,
+            "GridY": 1,
+            "Level": 1
+          }
+        ]
+      },
+      "aliases": [
+        "OpeningPlants"
+      ]
+    },
+    {
+      "aliases": [
+        "TimeEnergy"
+      ],
+      "objclass": "TimeEnergyModuleProperties",
+      "objdata": {
+        "TimeEnergyValueMax": 480.0,
+        "TimeEnergyTriggers": []
+      }
+    },
+    {
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(Waves@CurrentLevel)",
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "ManualStartup": false,
+        "DynamicZombies": []
+      },
+      "aliases": [
+        "WaveModule"
+      ]
+    },
+    {
+      "objclass": "ZombieType",
+      "objdata": {
+        "TypeName": "qin_taoist",
+        "ZombieClass": "ZombieQinTaoist",
+        "Properties": "RTID(TaoistProps@CurrentLevel)",
+        "ResourceGroups": [
+          "ZombieQinTaoistGroup",
+          "ZombieQinTerracottaGroup",
+          "ZombieWestChickenFarmerGroup"
+        ],
+        "AudioGroups": [
+          "ZombieQinTaoistAudio"
+        ],
+        "AnimRigClass": "ZombieAnimRig_QinTaoist",
+        "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_QIN_TAOIST",
+        "BoardAlmanac": true,
+        "HomeWorld": "mausoleum",
+        "AlmanacBackdropName": "warp"
+      },
+      "aliases": [
+        "TaoistType"
+      ]
+    },
+    {
+      "objclass": "ZombieQinTaoistProps",
+      "objdata": {
+        "CanSpawnPlantFood": true,
+        "StartAttackCloumn": 12,
+        "ActionCoolDown": 3,
+        "TransFromZombies": [
+          "christmas"
+        ],
+        "TransToZombie": "universe_uncharted_chicken",
+        "ArtCenter": {
+          "x": 90,
+          "y": 125
+        },
+        "AttackRect": {
+          "mHeight": 125,
+          "mWidth": 20,
+          "mX": 15,
+          "mY": 0
+        },
+        "Cost": 150,
+        "DropArmOnSignDrop": true,
+        "EatDPS": 100,
+        "GroundTrackName": "ground_swatch",
+        "HitRect": {
+          "mHeight": 130,
+          "mWidth": 52,
+          "mX": -10,
+          "mY": 10
+        },
+        "Hitpoints": 890,
+        "ScaledProps": [
+          {
+            "Arg1": 1.3,
+            "Arg2": 0.05,
+            "Formula": "standard",
+            "Key": "Hitpoints"
+          },
+          {
+            "Arg1": 1.3,
+            "Arg2": 0.05,
+            "Formula": "standard",
+            "Key": "EatDPS"
+          },
+          {
+            "Formula": "constant",
+            "Key": "Speed"
+          },
+          {
+            "Formula": "constant",
+            "Key": "WavePointCost"
+          }
+        ],
+        "ShadowOffset": {
+          "x": 5,
+          "y": 0,
+          "z": 1.4
+        },
+        "Speed": 0.175,
+        "SpeedVariance": 0,
+        "StreetCriticalSize": {
+          "x": 5,
+          "y": 1
+        },
+        "StreetSize": {
+          "x": 5,
+          "y": 2
+        },
+        "WavePointCost": 600,
+        "Weight": 4000,
+        "ZombieStats": [
+          {
+            "Type": "toughness",
+            "Value": "toughness1"
+          },
+          {
+            "Type": "speed",
+            "Value": "speed2"
+          }
+        ]
+      },
+      "aliases": [
+        "TaoistProps"
+      ]
+    },
+    {
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 12,
+        "Waves": [
+          [
+            "RTID(W1Armor@CurrentLevel)"
+          ],
+          [
+            "RTID(W2Taoist@CurrentLevel)",
+            "RTID(W2Ordinary@CurrentLevel)"
+          ],
+          [
+            "RTID(W3IceCar@CurrentLevel)",
+            "RTID(W3Chickens@CurrentLevel)"
+          ],
+          [
+            "RTID(W4Farmers@CurrentLevel)",
+            "RTID(W4Chickens@CurrentLevel)",
+            "RTID(W4FairyFog@CurrentLevel)"
+          ],
+          [
+            "RTID(W5Giants@CurrentLevel)",
+            "RTID(W5Armor@CurrentLevel)",
+            "RTID(W5Ordinary@CurrentLevel)",
+            "RTID(W5Chickens@CurrentLevel)",
+            "RTID(W5SledTeam@CurrentLevel)"
+          ],
+          [
+            "RTID(W6Taoist@CurrentLevel)",
+            "RTID(W6Ordinary@CurrentLevel)",
+            "RTID(W6Armor@CurrentLevel)",
+            "RTID(W6IceCar@CurrentLevel)",
+            "RTID(W6Ropes@CurrentLevel)",
+            "RTID(W6FairyWind@CurrentLevel)"
+          ],
+          [
+            "RTID(W7Ordinary@CurrentLevel)",
+            "RTID(W7Farmers@CurrentLevel)",
+            "RTID(W7Chickens@CurrentLevel)",
+            "RTID(W7IceCar@CurrentLevel)",
+            "RTID(W7Ropes@CurrentLevel)"
+          ],
+          [
+            "RTID(W8Taoist@CurrentLevel)",
+            "RTID(W8Giants@CurrentLevel)",
+            "RTID(W8Ordinary@CurrentLevel)",
+            "RTID(W8Chickens@CurrentLevel)",
+            "RTID(W8IceCar@CurrentLevel)",
+            "RTID(W8SledTeam@CurrentLevel)",
+            "RTID(W8Ropes@CurrentLevel)",
+            "RTID(W8FairyWind@CurrentLevel)"
+          ],
+          [
+            "RTID(W9Farmers@CurrentLevel)",
+            "RTID(W9Chickens@CurrentLevel)",
+            "RTID(W9Armor@CurrentLevel)",
+            "RTID(W9Ordinary@CurrentLevel)"
+          ],
+          [
+            "RTID(W10Taoist@CurrentLevel)",
+            "RTID(W10Ordinary@CurrentLevel)",
+            "RTID(W10IceCar@CurrentLevel)",
+            "RTID(W10Ropes@CurrentLevel)",
+            "RTID(W10Armor@CurrentLevel)",
+            "RTID(W10Chickens@CurrentLevel)"
+          ],
+          [
+            "RTID(W11Ordinary@CurrentLevel)",
+            "RTID(W11Farmers@CurrentLevel)",
+            "RTID(W11Armor@CurrentLevel)",
+            "RTID(W11Chickens@CurrentLevel)",
+            "RTID(W11Ropes@CurrentLevel)",
+            "RTID(W11FairyFog@CurrentLevel)"
+          ],
+          [
+            "RTID(W12Taoist@CurrentLevel)",
+            "RTID(W12Giants@CurrentLevel)",
+            "RTID(W12Ordinary@CurrentLevel)",
+            "RTID(W12Farmers@CurrentLevel)",
+            "RTID(W12Chickens@CurrentLevel)",
+            "RTID(W12SledTeam@CurrentLevel)",
+            "RTID(W12Ropes@CurrentLevel)",
+            "RTID(W12Armor@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 6,
+        "SuppressFlagZombie": false,
+        "SuppressedDynamicZombieWaves": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "MinNextWaveHealthPercentage": 0.6,
+        "MaxNextWaveHealthPercentage": 0.6,
+        "ZombieCountdownFirstWaveSecs": 8,
+        "ZombieCountdownHugeWaveDelay": 3,
+        "DescriptionName": "[S35_N31_TAOIST_MODE]",
+        "Description": "[S35_N31_TAOIST_PREVIEW]"
+      },
+      "aliases": [
+        "Waves"
+      ]
+    },
+    {
+      "objclass": "BoardGridMapProps",
+      "aliases": [
+        "RightMoldCells"
+      ],
+      "objdata": {
+        "Values": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "objclass": "MoldColonyChallengeProps",
+      "aliases": [
+        "RightMold"
+      ],
+      "objdata": {
+        "Locations": "RTID(RightMoldCells@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W1ArmorOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 73,
+        "ZombieSpawningRandomJitter": 113
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W1Armor"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W1ArmorOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W2TaoistOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 23
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W2Taoist"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(TaoistType@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W2TaoistOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W2OrdinaryOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 197
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W2Ordinary"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W2OrdinaryOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W3IceCarOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W3IceCar"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(bobsled@ZombieTypes)",
+            "Row": "2",
+            "Level": 1,
+            "Column": "9"
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W3IceCarOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W3ChickensOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 137,
+        "ZombieSpawningRandomJitter": 229
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W3Chickens"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W3ChickensOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W4FarmersOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 83,
+        "ZombieSpawningRandomJitter": 233
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W4Farmers"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W4FarmersOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W4ChickensOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 137,
+        "ZombieSpawningRandomJitter": 229
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W4Chickens"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W4ChickensOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "FairyTaleFogWaveActionProps",
+      "aliases": [
+        "W4FairyFog"
+      ],
+      "objdata": {
+        "FogType": "fairy_tale_fog_lvl1",
+        "Range": {
+          "mX": 6,
+          "mY": 0,
+          "mWidth": 3,
+          "mHeight": 5
+        },
+        "Distance": 1,
+        "MovingTime": 3.0
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W5GiantsOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 131,
+        "ZombieSpawningRandomJitter": 171
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W5Giants"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W5GiantsOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W5ArmorOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 73,
+        "ZombieSpawningRandomJitter": 113
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W5Armor"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(W5ArmorOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W5OrdinaryOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 197
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W5Ordinary"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W5OrdinaryOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W5ChickensOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 137,
+        "ZombieSpawningRandomJitter": 229
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W5Chickens"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W5ChickensOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W5SledTeamOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W5SledTeam"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(sled@ZombieTypes)",
+            "Row": "?",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W5SledTeamOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W6TaoistOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 23
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W6Taoist"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(TaoistType@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W6TaoistOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W6OrdinaryOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 197
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W6Ordinary"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W6OrdinaryOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W6ArmorOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 73,
+        "ZombieSpawningRandomJitter": 113
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W6Armor"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W6ArmorOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W6IceCarOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W6IceCar"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(bobsled@ZombieTypes)",
+            "Row": "4",
+            "Level": 1,
+            "Column": "9"
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W6IceCarOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W6RopesOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W6Ropes"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_swashbuckler@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W6RopesOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "FairyTaleWindWaveActionProps",
+      "aliases": [
+        "W6FairyWind"
+      ],
+      "objdata": {
+        "Duration": 5.0,
+        "VelocityScale": 2.0
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W7OrdinaryOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 197
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W7Ordinary"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W7OrdinaryOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W7FarmersOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 83,
+        "ZombieSpawningRandomJitter": 233
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W7Farmers"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W7FarmersOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W7ChickensOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 137,
+        "ZombieSpawningRandomJitter": 229
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W7Chickens"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W7ChickensOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W7IceCarOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W7IceCar"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(bobsled@ZombieTypes)",
+            "Row": "1",
+            "Level": 1,
+            "Column": "9"
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W7IceCarOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W7RopesOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W7Ropes"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_swashbuckler@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W7RopesOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W8TaoistOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 23
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W8Taoist"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(TaoistType@CurrentLevel)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W8TaoistOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W8GiantsOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 131,
+        "ZombieSpawningRandomJitter": 171
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W8Giants"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W8GiantsOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W8OrdinaryOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 197
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W8Ordinary"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W8OrdinaryOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W8ChickensOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 137,
+        "ZombieSpawningRandomJitter": 229
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W8Chickens"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W8ChickensOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W8IceCarOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W8IceCar"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(bobsled@ZombieTypes)",
+            "Row": "5",
+            "Level": 1,
+            "Column": "9"
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W8IceCarOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W8SledTeamOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W8SledTeam"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(sled@ZombieTypes)",
+            "Row": "?",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W8SledTeamOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W8RopesOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W8Ropes"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_swashbuckler@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W8RopesOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "FairyTaleWindWaveActionProps",
+      "aliases": [
+        "W8FairyWind"
+      ],
+      "objdata": {
+        "Duration": 5.0,
+        "VelocityScale": 2.0
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W9FarmersOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 83,
+        "ZombieSpawningRandomJitter": 233
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W9Farmers"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W9FarmersOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W9ChickensOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 137,
+        "ZombieSpawningRandomJitter": 229
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W9Chickens"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W9ChickensOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W9ArmorOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 73,
+        "ZombieSpawningRandomJitter": 113
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W9Armor"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W9ArmorOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W9OrdinaryOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 197
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W9Ordinary"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W9OrdinaryOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W10TaoistOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 23
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W10Taoist"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(TaoistType@CurrentLevel)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W10TaoistOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W10OrdinaryOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 197
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W10Ordinary"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W10OrdinaryOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W10IceCarOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W10IceCar"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(bobsled@ZombieTypes)",
+            "Row": "3",
+            "Level": 1,
+            "Column": "9"
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W10IceCarOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W10RopesOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W10Ropes"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_swashbuckler@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W10RopesOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W10ArmorOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 73,
+        "ZombieSpawningRandomJitter": 113
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W10Armor"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 1,
+        "JitterOffsets": "RTID(W10ArmorOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W10ChickensOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 137,
+        "ZombieSpawningRandomJitter": 229
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W10Chickens"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W10ChickensOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W11OrdinaryOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 197
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W11Ordinary"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W11OrdinaryOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W11FarmersOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 83,
+        "ZombieSpawningRandomJitter": 233
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W11Farmers"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W11FarmersOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W11ArmorOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 73,
+        "ZombieSpawningRandomJitter": 113
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W11Armor"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W11ArmorOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W11ChickensOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 137,
+        "ZombieSpawningRandomJitter": 229
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W11Chickens"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W11ChickensOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W11RopesOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W11Ropes"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_swashbuckler@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W11RopesOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "FairyTaleFogWaveActionProps",
+      "aliases": [
+        "W11FairyFog"
+      ],
+      "objdata": {
+        "FogType": "fairy_tale_fog_lvl1",
+        "Range": {
+          "mX": 6,
+          "mY": 0,
+          "mWidth": 3,
+          "mHeight": 5
+        },
+        "Distance": 1,
+        "MovingTime": 3.0
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W12TaoistOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 23
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W12Taoist"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(TaoistType@CurrentLevel)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W12TaoistOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W12GiantsOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 131,
+        "ZombieSpawningRandomJitter": 171
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W12Giants"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_gargantuar@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W12GiantsOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W12OrdinaryOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 97,
+        "ZombieSpawningRandomJitter": 197
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W12Ordinary"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W12OrdinaryOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W12FarmersOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 83,
+        "ZombieSpawningRandomJitter": 233
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W12Farmers"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken_farmer@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W12FarmersOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W12ChickensOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 137,
+        "ZombieSpawningRandomJitter": 229
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W12Chickens"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(chicken@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W12ChickensOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W12SledTeamOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W12SledTeam"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(sled@ZombieTypes)",
+            "Row": "?",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W12SledTeamOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W12RopesOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 0,
+        "ZombieSpawningRandomJitter": 1
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W12Ropes"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_swashbuckler@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(christmas_swashbuckler@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W12RopesOffsets@CurrentLevel)"
+      }
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "aliases": [
+        "W12ArmorOffsets"
+      ],
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 73,
+        "ZombieSpawningRandomJitter": 113
+      }
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "aliases": [
+        "W12Armor"
+      ],
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(christmas_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(W12ArmorOffsets@CurrentLevel)"
+      }
+    }
+  ]
+}

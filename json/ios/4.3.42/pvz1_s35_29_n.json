@@ -1,0 +1,1491 @@
+{
+  "version": 1,
+  "#comment": "PVZ1 S35 N29",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Name": "[S35_N29_PTERO_NAME]",
+        "Description": "[S35_N29_PTERO_DESC]",
+        "FirstIntroNarrative": "",
+        "ReplayIntroNarrative": "",
+        "LevelNumber": 5,
+        "StartingSun": 400,
+        "ZombieMaxLevel": 1,
+        "IsArtifactDisabled": false,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+        "StageModule": "RTID(SnowDinoStage@CurrentLevel)",
+        "Modules": [
+          "RTID(WeekTheme@CurrentLevel)",
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ModernMowers@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(Challenges@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(TimeEnergy@CurrentLevel)",
+          "RTID(WaveModule@CurrentLevel)"
+        ],
+        "ShowZombies": [
+          "dino",
+          "dino_armor1",
+          "dino_armor2",
+          "dino_bully",
+          "dino_pushegg",
+          "dino_stealegg",
+          "dino_eggshell",
+          "dino_gargantuar",
+          "dino_imp"
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "WeekTheme"
+      ],
+      "objclass": "RiftThemeDemoModuleProperties",
+      "objdata": {
+        "DemoRiftThemeName": [
+          "energy_fly"
+        ]
+      }
+    },
+    {
+      "objclass": "StageModuleProperties",
+      "aliases": [
+        "SnowDinoStage"
+      ],
+      "objdata": {
+        "ResourceGroupNames": [
+          "Egypt_Gravestone",
+          "Game_Tombstones_Dynamic",
+          "Tombstone_Dark_Effects",
+          "DelayLoad_Background_Snow_Modern",
+          "AudioTutorial"
+        ],
+        "GroupsToUnloadForAds": [
+          "DelayLoad_Background_Snow_Modern"
+        ],
+        "StagePrefix": "dino",
+        "BackgroundResourceGroup": "DelayLoad_Background_Snow_Modern",
+        "BackgroundImagePrefix": "IMAGE_BACKGROUNDS_SNOW_MODERN",
+        "LevelPowerupSet": "LevelPowerupsDefault",
+        "BasicZombieTypeName": "christmas",
+        "FlagZombieTypeName": "christmas_flag",
+        "Armor1ZombieTypeName": "christmas_armor1",
+        "Armor2ZombieTypeName": "christmas_armor2",
+        "MusicSuffix": "Feastivus",
+        "AmbientAudioSuffix": "Amb_Tutorial_Garden_BG_LP",
+        "RailcartDefaultTypeName": "railcart_tutotial",
+        "GravestoneDefaultTypeName": "gravestone_tutorial",
+        "DisabledStreetCells": [
+          {
+            "mX": 0,
+            "mY": 0
+          },
+          {
+            "mX": 0,
+            "mY": 1
+          },
+          {
+            "mX": 0,
+            "mY": 2
+          },
+          {
+            "mX": 0,
+            "mY": 3
+          },
+          {
+            "mX": 0,
+            "mY": 4
+          },
+          {
+            "mX": 0,
+            "mY": 5
+          },
+          {
+            "mX": 0,
+            "mY": 6
+          },
+          {
+            "mX": 0,
+            "mY": 7
+          },
+          {
+            "mX": 0,
+            "mY": 8
+          },
+          {
+            "mX": 0,
+            "mY": 9
+          },
+          {
+            "mX": 1,
+            "mY": 0
+          },
+          {
+            "mX": 1,
+            "mY": 1
+          },
+          {
+            "mX": 1,
+            "mY": 2
+          },
+          {
+            "mX": 1,
+            "mY": 3
+          },
+          {
+            "mX": 1,
+            "mY": 4
+          },
+          {
+            "mX": 1,
+            "mY": 5
+          },
+          {
+            "mX": 1,
+            "mY": 6
+          },
+          {
+            "mX": 1,
+            "mY": 7
+          },
+          {
+            "mX": 1,
+            "mY": 8
+          },
+          {
+            "mX": 1,
+            "mY": 9
+          },
+          {
+            "mX": 2,
+            "mY": 0
+          },
+          {
+            "mX": 2,
+            "mY": 1
+          },
+          {
+            "mX": 2,
+            "mY": 2
+          },
+          {
+            "mX": 2,
+            "mY": 3
+          },
+          {
+            "mX": 2,
+            "mY": 4
+          },
+          {
+            "mX": 2,
+            "mY": 5
+          },
+          {
+            "mX": 2,
+            "mY": 6
+          },
+          {
+            "mX": 2,
+            "mY": 7
+          },
+          {
+            "mX": 2,
+            "mY": 8
+          },
+          {
+            "mX": 2,
+            "mY": 9
+          },
+          {
+            "mX": 3,
+            "mY": 9
+          },
+          {
+            "mX": 5,
+            "mY": 9
+          },
+          {
+            "mX": 7,
+            "mY": 9
+          },
+          {
+            "mX": 7,
+            "mY": 8
+          },
+          {
+            "mX": 7,
+            "mY": 7
+          },
+          {
+            "mX": 8,
+            "mY": 9
+          },
+          {
+            "mX": 8,
+            "mY": 8
+          },
+          {
+            "mX": 8,
+            "mY": 7
+          }
+        ]
+      }
+    },
+    {
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(Goal1@CurrentLevel)",
+            "RTID(Goal2@CurrentLevel)",
+            "RTID(Goal3@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      },
+      "aliases": [
+        "Challenges"
+      ]
+    },
+    {
+      "objclass": "PlantDefeatZombieChallengeProps",
+      "objdata": {
+        "PlantTypeName": "dragonroar",
+        "NumZombiesToKill": 3,
+        "Description": "[KILL_DESC]"
+      },
+      "aliases": [
+        "Goal1"
+      ]
+    },
+    {
+      "objclass": "StarChallengeSunProducedProps",
+      "objdata": {
+        "TargetSun": 1000
+      },
+      "aliases": [
+        "Goal2"
+      ]
+    },
+    {
+      "objclass": "MoldColonyChallengeProps",
+      "objdata": {
+        "Locations": "RTID(DinoMoldCells@CurrentLevel)"
+      },
+      "aliases": [
+        "Goal3"
+      ]
+    },
+    {
+      "objclass": "BoardGridMapProps",
+      "aliases": [
+        "DinoMoldCells"
+      ],
+      "objdata": {
+        "Values": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "AlwaysUseChooser": true,
+        "OverrideSeedSlotsCount": 7,
+        "GlobalLevel": 1,
+        "PresetPlantList": [
+          "perfumeshroom",
+          "dragonroar"
+        ]
+      },
+      "aliases": [
+        "SeedBank"
+      ]
+    },
+    {
+      "aliases": [
+        "TimeEnergy"
+      ],
+      "objclass": "TimeEnergyModuleProperties",
+      "objdata": {
+        "TimeEnergyValueMax": 480.0,
+        "TimeEnergyTriggers": []
+      }
+    },
+    {
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(Waves@CurrentLevel)",
+        "WaveManagerPropsVector": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Waves@CurrentLevel)"
+        ],
+        "ManualStartup": false,
+        "DynamicZombies": []
+      },
+      "aliases": [
+        "WaveModule"
+      ]
+    },
+    {
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "WaveCount": 12,
+        "Waves": [
+          [
+            "RTID(Wave1@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave2@CurrentLevel)",
+            "RTID(CarryHint@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave3@CurrentLevel)",
+            "RTID(Wave3PteroRow3@CurrentLevel)",
+            "RTID(AnkyloHint@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave4@CurrentLevel)",
+            "RTID(Wave4PteroRow2@CurrentLevel)",
+            "RTID(Wave4AnkyloRow4@CurrentLevel)",
+            "RTID(PushHint@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave5@CurrentLevel)",
+            "RTID(Wave5PteroRow5@CurrentLevel)",
+            "RTID(ThrowHint@CurrentLevel)",
+            "RTID(Wave5AnkyloRow3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave6@CurrentLevel)",
+            "RTID(Wave6PteroRow1@CurrentLevel)",
+            "RTID(Wave6AnkyloRow2@CurrentLevel)",
+            "RTID(Wave6PteroRow4@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave7@CurrentLevel)",
+            "RTID(Wave7PteroRow3@CurrentLevel)",
+            "RTID(Wave7AnkyloRow5@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave8@CurrentLevel)",
+            "RTID(Wave8PteroRow2@CurrentLevel)",
+            "RTID(Wave8AnkyloRow4@CurrentLevel)",
+            "RTID(DinoRunHint@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave9@CurrentLevel)",
+            "RTID(Wave9PteroRow1@CurrentLevel)",
+            "RTID(RexHint@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave10@CurrentLevel)",
+            "RTID(Wave10PteroRow4@CurrentLevel)",
+            "RTID(Wave10AnkyloRow2@CurrentLevel)",
+            "RTID(Wave10TyrannoRow3@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave11@CurrentLevel)",
+            "RTID(Wave11PteroRow1@CurrentLevel)",
+            "RTID(Wave11PteroRow5@CurrentLevel)",
+            "RTID(Wave11DinoRun@CurrentLevel)"
+          ],
+          [
+            "RTID(Wave12@CurrentLevel)",
+            "RTID(Wave12PteroRow2@CurrentLevel)",
+            "RTID(Wave12AnkyloRow4@CurrentLevel)"
+          ]
+        ],
+        "FlagWaveInterval": 6,
+        "SuppressFlagZombie": false,
+        "SuppressedDynamicZombieWaves": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "MinNextWaveHealthPercentage": 0.6,
+        "MaxNextWaveHealthPercentage": 0.6,
+        "ZombieCountdownFirstWaveSecs": 8,
+        "ZombieCountdownHugeWaveDelay": 3,
+        "DescriptionName": "[S35_N29_PTERO_MODE]",
+        "Description": "[S35_N29_PTERO_MODE_DESC]"
+      },
+      "aliases": [
+        "Waves"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 120,
+        "ZombieSpawningRandomJitter": 129
+      },
+      "aliases": [
+        "Wave1Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave1Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave1"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 135,
+        "ZombieSpawningRandomJitter": 147
+      },
+      "aliases": [
+        "Wave2Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave2Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave2"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N29_PTERO_CARRY_HINT]"
+      },
+      "aliases": [
+        "CarryHint"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 147,
+        "ZombieSpawningRandomJitter": 133
+      },
+      "aliases": [
+        "Wave3Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "4",
+            "Level": 1,
+            "AssignPlantFood": true
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave3Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave3"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 2,
+        "DinoWaveDuration": 2,
+        "ResourceGroupNames": [
+          "CreatureDinoYoungPterodactylGroup",
+          "ZombieDinoEggShellGroup",
+          "ZombieDinoShanghaiAudio"
+        ]
+      },
+      "aliases": [
+        "Wave3PteroRow3"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N29_PTERO_PUSH_HINT]"
+      },
+      "aliases": [
+        "PushHint"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 117,
+        "ZombieSpawningRandomJitter": 149
+      },
+      "aliases": [
+        "Wave4Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_pushptero@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave4Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave4"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 1,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave4PteroRow2"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ankylo",
+        "DinoRow": 3,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave4AnkyloRow4"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 131,
+        "ZombieSpawningRandomJitter": 157
+      },
+      "aliases": [
+        "Wave5Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave5Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave5"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 4,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave5PteroRow5"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N29_PTERO_THROW_HINT]"
+      },
+      "aliases": [
+        "ThrowHint"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ankylo",
+        "DinoRow": 2,
+        "DinoWaveDuration": 1
+      },
+      "aliases": [
+        "Wave5AnkyloRow3"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 92,
+        "ZombieSpawningRandomJitter": 153
+      },
+      "aliases": [
+        "Wave6Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_gargantuar@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1,
+            "AssignPlantFood": true
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave6Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave6"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 0,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave6PteroRow1"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ankylo",
+        "DinoRow": 1,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave6AnkyloRow2"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 3,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave6PteroRow4"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 128,
+        "ZombieSpawningRandomJitter": 154
+      },
+      "aliases": [
+        "Wave7Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_stealzomshell@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave7Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave7"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N29_PTERO_ANKYLO_HINT]"
+      },
+      "aliases": [
+        "AnkyloHint"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 2,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave7PteroRow3"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ankylo",
+        "DinoRow": 4,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave7AnkyloRow5"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 106,
+        "ZombieSpawningRandomJitter": 167
+      },
+      "aliases": [
+        "Wave8Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "3",
+            "Level": 1,
+            "AssignPlantFood": true
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave8Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave8"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 1,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave8PteroRow2"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ankylo",
+        "DinoRow": 3,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave8AnkyloRow4"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N29_PTERO_RUN_HINT]"
+      },
+      "aliases": [
+        "DinoRunHint"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 146,
+        "ZombieSpawningRandomJitter": 147
+      },
+      "aliases": [
+        "Wave9Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_pushptero@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave9Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave9"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 0,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave9PteroRow1"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+      "objdata": {
+        "Zombies": [],
+        "GridTypes": [],
+        "AdditionalPlantfood": 0,
+        "ZombieSpawnWaitTime": 0,
+        "SuppressActionIfNoGridItemsFound": false,
+        "WaveStartMessage": "[S35_N29_PTERO_REX_HINT]"
+      },
+      "aliases": [
+        "RexHint"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 91,
+        "ZombieSpawningRandomJitter": 144
+      },
+      "aliases": [
+        "Wave10Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor2@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_gargantuar@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave10Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave10"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 3,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave10PteroRow4"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ankylo",
+        "DinoRow": 1,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave10AnkyloRow2"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "tyranno",
+        "DinoRow": 2,
+        "DinoWaveDuration": 3
+      },
+      "aliases": [
+        "Wave10TyrannoRow3"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 101,
+        "ZombieSpawningRandomJitter": 163
+      },
+      "aliases": [
+        "Wave11Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_bully@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor2@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave11Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave11"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 0,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave11PteroRow1"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 4,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave11PteroRow5"
+      ]
+    },
+    {
+      "objclass": "DinoRunActionProps",
+      "objdata": {
+        "DinoRow": 2,
+        "TimeInterval": 0.75,
+        "WaveStartMessage": "",
+        "ResourceGroupNames": [
+          "CreatureDinoRunnerRaptorGroup",
+          "DinoSmokeGroup",
+          "ZombieDinoShanghaiAudio",
+          "CreatureDinoRunnerStegosaurusGroup",
+          "CreatureDinoRunnerAnkylosaurusGroup",
+          "CreatureDinoRunnerRexGroup",
+          "DinoShadowRexGroup",
+          "ZombieDinoZombossAudio"
+        ]
+      },
+      "aliases": [
+        "Wave11DinoRun"
+      ]
+    },
+    {
+      "objclass": "ZombieJitterOffsets",
+      "objdata": {
+        "ZombieSpawningOffsetIncrement": 68,
+        "ZombieSpawningRandomJitter": 139
+      },
+      "aliases": [
+        "Wave12Offsets"
+      ]
+    },
+    {
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "Zombies": [
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "1",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor2@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor2@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino_armor1@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "2",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "4",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "3",
+            "Level": 1
+          },
+          {
+            "Type": "RTID(dino@ZombieTypes)",
+            "Row": "5",
+            "Level": 1
+          }
+        ],
+        "AdditionalPlantfood": 0,
+        "JitterOffsets": "RTID(Wave12Offsets@CurrentLevel)"
+      },
+      "aliases": [
+        "Wave12"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ptero",
+        "DinoRow": 1,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave12PteroRow2"
+      ]
+    },
+    {
+      "objclass": "DinoWaveActionProps",
+      "objdata": {
+        "DinoType": "ankylo",
+        "DinoRow": 3,
+        "DinoWaveDuration": 2
+      },
+      "aliases": [
+        "Wave12AnkyloRow4"
+      ]
+    }
+  ]
+}

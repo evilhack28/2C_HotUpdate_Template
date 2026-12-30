@@ -1,0 +1,629 @@
+{
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "Description": "[PLAYERS_TRIP_TO_MEMORY]",
+                "LevelNumber": 7,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(DefaultSunDropper@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(ChallengeModule@CurrentLevel)",
+                    "RTID(SeedBank@CurrentLevel)",
+                    "RTID(ModernMowers@LevelModules)",
+                    "RTID(DoNotPlantBeforeLine@CurrentLevel)",
+                    "RTID(Railcarts@CurrentLevel)",
+                    "RTID(Beans@CurrentLevel)",
+                    "RTID(StartingPlants@CurrentLevel)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(WeekTheme@CurrentLevel)",
+                    "RTID(TimeEnergy@CurrentLevel)"
+                ],
+                "Name": "[S35_MEMORY_LEVEL_NAME_039]",
+                "DisablePeavine": true,
+                "StageModule": "RTID(SnowModernStage@LevelModules)",
+                "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)",
+                "StartingSun": 300
+            }
+        },
+        {
+            "aliases": [
+                "WeekTheme"
+            ],
+            "objclass": "RiftThemeDemoModuleProperties",
+            "objdata": {
+                "DemoRiftThemeName": [
+                    "balloon"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "StartingPlants"
+            ],
+            "objclass": "InitialPlantProperties",
+            "objdata": {
+                "InitialPlantPlacements": [
+                    {
+                        "TypeName": "seashooter",
+                        "GridX": 2,
+                        "GridY": 2,
+                        "Level": 1
+                    },
+                    {
+                        "TypeName": "sunflower",
+                        "GridX": 3,
+                        "GridY": 1,
+                        "Level": 1
+                    },
+                    {
+                        "TypeName": "sunflower",
+                        "GridX": 3,
+                        "GridY": 3,
+                        "Level": 1
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Railcarts"
+            ],
+            "objclass": "RailcartProperties",
+            "objdata": {
+                "RailcartType": "railcart_cowboy",
+                "Rails": [
+                    {
+                        "Column": 2,
+                        "RowStart": 0,
+                        "RowEnd": 4
+                    }
+                ],
+                "Railcarts": [
+                    {
+                        "Column": 2,
+                        "Row": 2
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Beans"
+            ],
+            "objclass": "LevelMutatorStartingPlantfoodProps",
+            "objdata": {
+                "StartingPlantfoodOverride": 0
+            }
+        },
+        {
+            "aliases": [
+                "DoNotPlantBeforeLine"
+            ],
+            "objclass": "MoldColonyChallengeProps",
+            "objdata": {
+                "Description": "",
+                "Locations": "RTID(Mold@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "Mold"
+            ],
+            "objclass": "BoardGridMapProps",
+            "objdata": {
+                "Values": [
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "SeedBank"
+            ],
+            "objclass": "SeedBankProperties",
+            "objdata": {
+                "PresetPlantList": [
+                    "sunflower",
+                    "peach",
+                    "wallnut",
+                    "roseswordman",
+                    "cherry_bomb"
+                ],
+                "SelectionMethod": "preset",
+                "GlobalLevel": 1
+            }
+        },
+        {
+            "aliases": [
+                "ChallengeModule"
+            ],
+            "objclass": "StarChallengeModuleProperties",
+            "objdata": {
+                "Challenges": [
+                    [
+                        "RTID(Goal1@CurrentLevel)",
+                        "RTID(Goal2@CurrentLevel)",
+                        "RTID(Goal3@CurrentLevel)"
+                    ]
+                ],
+                "ChallengesAlwaysAvailable": true
+            }
+        },
+        {
+            "aliases": [
+                "Goal1"
+            ],
+            "objclass": "StarChallengeZombieDistanceProps",
+            "objdata": {
+                "TargetDistance": 2.0
+            }
+        },
+        {
+            "aliases": [
+                "Goal2"
+            ],
+            "objclass": "PlantDefeatZombieChallengeProps",
+            "objdata": {
+                "PlantTypeName": "roseswordman",
+                "NumZombiesToKill": 12,
+                "Description": "[KILL_DESC]"
+            }
+        },
+        {
+            "aliases": [
+                "Goal3"
+            ],
+            "objclass": "ApplyZombieConditionsChallengeProps",
+            "objdata": {
+                "IncludeBurnedToAsh": true,
+                "NumZombieConditionsToApply": 5
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [],
+                "WaveManagerPropsVector": [
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerPropsWeek1"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "FlagWaveInterval": 5,
+                "WaveCount": 10,
+                "DescriptionName": "[PVZ1MODE_MOULD]",
+                "Description": "[PVZ1MODE_MOULD_NORMAL_DESC]",
+                "Waves": [
+                    [
+                        "RTID(SeaPeaOpening@CurrentLevel)",
+                        "RTID(Wave1@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave4@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave5@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave6@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave7@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave8@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave10@CurrentLevel)"
+                    ]
+                ],
+                "SuppressFlagZombie": false,
+                "MinNextWaveHealthPercentage": 0.4,
+                "MaxNextWaveHealthPercentage": 0.4,
+                "ZombieCountdownFirstWaveSecs": 10,
+                "ZombieCountdownFirstWaveConveyorSecs": 10
+            }
+        },
+        {
+            "aliases": [
+                "TimeEnergy"
+            ],
+            "objclass": "TimeEnergyModuleProperties",
+            "objdata": {
+                "TimeEnergyValueMax": 400.0,
+                "TimeEnergyTriggers": []
+            }
+        },
+        {
+            "aliases": [
+                "Wave1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "5",
+                        "Type": "RTID(kongfu_basic_armor1@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "4",
+                        "Type": "RTID(kongfu_basic_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(kongfu_basic@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Row": "2",
+                        "Type": "RTID(kongfu_basic@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(kongfu_basic@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(kongfu_basic@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(kongfu_selfexplode@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(kongfu_basic@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(kongfu_basic@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(kongfu_basic_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(kongfu_basic_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(kongfu_basic_armor1@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "2",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(kongfu_basic@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(kongfu_basic@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(kongfu_monk_blade@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Row": "5",
+                        "Type": "RTID(kongfu_selfexplode@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(kongfu_basic_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(kongfu_basic_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(kongfu_monk_blade@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(kongfu_monk_blade@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(kongfu_basic_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(kongfu_basic_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(kongfu_basic_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(kongfu_selfexplode@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(kongfu_basic_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "5",
+                        "Type": "RTID(kongfu_selfexplode@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(kongfu_basic_armor3@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(kongfu_basic_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(kongfu_basic_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(kongfu_monk_blade@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(kongfu_monk_blade@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(kongfu_drink@ZombieTypes)",
+                        "Level": 2
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "SeaPeaOpening"
+            ],
+            "objclass": "SpawnZombiesFromGridItemSpawnerProps",
+            "objdata": {
+                "Zombies": [],
+                "GridTypes": [],
+                "AdditionalPlantfood": 0,
+                "ZombieSpawnWaitTime": 0,
+                "SuppressActionIfNoGridItemsFound": false,
+                "WaveStartMessage": "[S35_N39_SEASHOOTER_HINT]"
+            }
+        }
+    ],
+    "version": 1
+}

@@ -1,0 +1,921 @@
+{
+    "objects": [
+        {
+            "objclass": "LevelDefinition",
+            "objdata": {
+                "Description": "[PLAYERS_TRIP_TO_MEMORY]",
+                "LevelNumber": 1,
+                "Loot": "RTID(DefaultLoot@LevelModules)",
+                "Modules": [
+                    "RTID(StandardIntro@LevelModules)",
+                    "RTID(DefaultSunDropper@LevelModules)",
+                    "RTID(ZombiesDeadWinCon@LevelModules)",
+                    "RTID(ChallengeModule@CurrentLevel)",
+                    "RTID(DoNotPlantBeforeLine@CurrentLevel)",
+                    "RTID(SeedBank@CurrentLevel)",
+                    "RTID(ModernMowers@LevelModules)",
+                    "RTID(NewWaves@CurrentLevel)",
+                    "RTID(DefaultZombieWinCondition@LevelModules)",
+                    "RTID(WeekTheme@CurrentLevel)",
+                    "RTID(TimeEnergy@CurrentLevel)"
+                ],
+                "Name": "[S35_MEMORY_LEVEL_NAME_040]",
+                "DisablePeavine": true,
+                "StageModule": "RTID(SnowModernStage@LevelModules)",
+                "VictoryModule": "RTID(PVZ1ModeOutro@LevelModules)"
+            }
+        },
+        {
+            "aliases": [
+                "WeekTheme"
+            ],
+            "objclass": "RiftThemeDemoModuleProperties",
+            "objdata": {
+                "DemoRiftThemeName": [
+                    "balloon"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "SeedBank"
+            ],
+            "objclass": "SeedBankProperties",
+            "objdata": {
+                "PresetPlantList": [
+                    "coldsnapdragon"
+                ],
+                "SelectionMethod": "chooser",
+                "GlobalLevel": 1
+            }
+        },
+        {
+            "aliases": [
+                "TimeEnergy"
+            ],
+            "objclass": "TimeEnergyModuleProperties",
+            "objdata": {
+                "TimeEnergyValueMax": 400.0,
+                "TimeEnergyTriggers": []
+            }
+        },
+        {
+            "aliases": [
+                "DoNotPlantBeforeLine"
+            ],
+            "objclass": "MoldColonyChallengeProps",
+            "objdata": {
+                "Description": "",
+                "Locations": "RTID(Mold@CurrentLevel)"
+            }
+        },
+        {
+            "aliases": [
+                "Mold"
+            ],
+            "objclass": "BoardGridMapProps",
+            "objdata": {
+                "Values": [
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "ChallengeModule"
+            ],
+            "objclass": "StarChallengeModuleProperties",
+            "objdata": {
+                "Challenges": [
+                    [
+                        "RTID(Goal1@CurrentLevel)",
+                        "RTID(Goal2@CurrentLevel)",
+                        "RTID(Goal3@CurrentLevel)"
+                    ]
+                ],
+                "ChallengesAlwaysAvailable": true
+            }
+        },
+        {
+            "aliases": [
+                "Goal3"
+            ],
+            "objclass": "StarChallengeSunProducedProps",
+            "objdata": {
+                "TargetSun": 3000
+            }
+        },
+        {
+            "aliases": [
+                "Goal1"
+            ],
+            "objclass": "StarChallengeSpendSunHoldoutProps",
+            "objdata": {
+                "HoldoutSeconds": 10
+            }
+        },
+        {
+            "aliases": [
+                "Goal2"
+            ],
+            "objclass": "PlantDefeatZombieChallengeProps",
+            "objdata": {
+                "PlantTypeName": "coldsnapdragon",
+                "NumZombiesToKill": 15,
+                "Description": "[KILL_DESC]"
+            }
+        },
+        {
+            "aliases": [
+                "NewWaves"
+            ],
+            "objclass": "WaveManagerModuleProperties",
+            "objdata": {
+                "DynamicZombies": [],
+                "WaveManagerPropsVector": [
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)",
+                    "RTID(WaveManagerPropsWeek1@CurrentLevel)"
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "WaveManagerPropsWeek1"
+            ],
+            "objclass": "WaveManagerProperties",
+            "objdata": {
+                "FlagWaveInterval": 4,
+                "MaxNextWaveHealthPercentage": 0.6,
+                "MinNextWaveHealthPercentage": 0.6,
+                "DescriptionName": "[PVZ1MODE_MOULD]",
+                "Description": "[PVZ1MODE_MOULD_NORMAL_DESC]",
+                "SuppressFlagZombie": false,
+                "WaveCount": 12,
+                "Waves": [
+                    [
+                        "RTID(Wave1@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave2@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave3@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave4@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave5@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave6@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave7@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave8@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave9@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave10@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave11@CurrentLevel)"
+                    ],
+                    [
+                        "RTID(Wave12@CurrentLevel)"
+                    ]
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave1"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "3",
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave2"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Row": "2",
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave3"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave4"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(children_toycar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(childrensday_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave5"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(children_ballon@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave6"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(children_lollipops@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(childrensday_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(children_lollipops@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(children_toycar@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave7"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Type": "RTID(childrensday_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave8"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "1",
+                        "Type": "RTID(children_toycar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "3",
+                        "Type": "RTID(trench_coat_imps@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_ballon@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_ballon@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave9"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 1,
+                "Zombies": [
+                    {
+                        "Row": "3",
+                        "Type": "RTID(bumpercar_elite_1@CurrentLevel)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_lollipops@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_lollipops@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave10"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "4",
+                        "Type": "RTID(children_toycar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(trench_coat_imps@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_ballon@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_ballon@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_ballon@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave11"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "3",
+                        "Type": "RTID(children_toycar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "2",
+                        "Type": "RTID(trench_coat_imps@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_lollipops@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_lollipops@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "Wave12"
+            ],
+            "objclass": "SpawnZombiesJitteredWaveActionProps",
+            "objdata": {
+                "AdditionalPlantfood": 0,
+                "Zombies": [
+                    {
+                        "Row": "2",
+                        "Type": "RTID(children_toycar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "5",
+                        "Type": "RTID(children_toycar@ZombieTypes)"
+                    },
+                    {
+                        "Row": "1",
+                        "Type": "RTID(trench_coat_imps@ZombieTypes)"
+                    },
+                    {
+                        "Row": "4",
+                        "Type": "RTID(trench_coat_imps@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_ballon@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_ballon@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(children_ballon@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor2@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday_armor1@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    },
+                    {
+                        "Type": "RTID(childrensday@ZombieTypes)"
+                    }
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "bumpercar_elite_1"
+            ],
+            "objclass": "ZombieType",
+            "objdata": {
+                "TypeName": "bumpercar_elite",
+                "ZombieClass": "ZombieBumperCarElite",
+                "Properties": "RTID(bumpercar_elite_props_1@CurrentLevel)",
+                "ResourceGroups": [
+                    "ZombieBumperCarGroup"
+                ],
+                "AudioGroups": [
+                    "ZombieFutureMechConeAudio",
+                    "ZombieFutureProtectorAudio"
+                ],
+                "AnimRigClass": "ZombieAnimRig_BumperCar",
+                "PopAnim": "POPANIM_ZOMBIE_ZOMBIE_BUMPERCAR_ELITE",
+                "HomeWorld": "childrensday",
+                "BoardAlmanac": true,
+                "Resistences": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            }
+        },
+        {
+            "aliases": [
+                "bumpercar_elite_props_1"
+            ],
+            "objclass": "ZombieBumperCarProps",
+            "objdata": {
+                "EnableShowHealthBarByDamage": true,
+                "EnableEliteImmunities": true,
+                "EnableNoInvincibleTakeDamage": true,
+                "NoInvincibleTakeDamagePlantsList": [
+                    "escaperoot"
+                ],
+                "CanBeLaunchedByPlants": false,
+                "CanBePlantTossedStrong": false,
+                "CanBePlantTossedweak": false,
+                "EliteScale": 1.2,
+                "EnableEliteScale": true,
+                "Speed": 0.16,
+                "Hitpoints": 20000.0,
+                "EatDPS": 100.0,
+                "ChargeLocation": 760,
+                "EnterSpeed": 0.3,
+                "BumperHitRect": {
+                    "mX": -10,
+                    "mY": -10,
+                    "mWidth": 20,
+                    "mHeight": 20
+                },
+                "InitialVelocity": {
+                    "x": 220.0,
+                    "y": 0,
+                    "z": 0
+                },
+                "InitialBumpVelocity": {
+                    "x": -220.0,
+                    "y": 0,
+                    "z": 0
+                },
+                "BumpAcceleration": {
+                    "x": -120.0,
+                    "y": 0,
+                    "z": 0
+                },
+                "DegreeRanges": [
+                    {
+                        "MinDegree": -240.0,
+                        "MaxDegree": -211.0
+                    },
+                    {
+                        "MinDegree": -210.0,
+                        "MaxDegree": -186.0
+                    },
+                    {
+                        "MinDegree": -185.0,
+                        "MaxDegree": -176.0
+                    },
+                    {
+                        "MinDegree": -175.0,
+                        "MaxDegree": -151.0
+                    },
+                    {
+                        "MinDegree": -150.0,
+                        "MaxDegree": -120.0
+                    }
+                ],
+                "ChargeInfos": [
+                    {
+                        "Damage": 999999.0,
+                        "InitialVelocity": {
+                            "x": 192.0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "Damage": 8000.0,
+                        "InitialVelocity": {
+                            "x": 192.0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "Damage": 4000.0,
+                        "InitialVelocity": {
+                            "x": 160.0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "Damage": 2000.0,
+                        "InitialVelocity": {
+                            "x": 128.0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "Damage": 100.0,
+                        "InitialVelocity": {
+                            "x": 96.0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    }
+                ],
+                "TriggerSkillInterval": 5.0,
+                "LaneChangeInterval": 2.0,
+                "JuggledInterval": 10.0,
+                "SpinSpeed": 1.0,
+                "SpinInterval": 0,
+                "SpinDuration": 8.0,
+                "NumDamageStates": 1,
+                "AffectedBySliders": true,
+                "CanSpawnPlantFood": true,
+                "ExplodesWhenMowed": true,
+                "IsValidPinchTarget": false,
+                "SizeType": "big",
+                "HeadDropFraction": -1,
+                "ArmDropFraction": -1,
+                "HitRect": {
+                    "mHeight": 95,
+                    "mWidth": 42,
+                    "mX": 0,
+                    "mY": 10
+                },
+                "AttackRect": {
+                    "mHeight": 95,
+                    "mWidth": 20,
+                    "mX": -10,
+                    "mY": 10
+                },
+                "HypnoshroomEffectOffset": {
+                    "x": -15,
+                    "y": 76
+                },
+                "Cost": 400,
+                "FirstWave": 4,
+                "WavePointCost": 1000,
+                "Weight": 4000,
+                "ArtCenter": {
+                    "x": 90,
+                    "y": 125
+                },
+                "ShadowOffset": {
+                    "x": 5.0,
+                    "y": 0.0,
+                    "z": 1.4
+                },
+                "GroundTrackName": "ground_swatch",
+                "ZombieStats": [
+                    {
+                        "Type": "toughness",
+                        "Value": "toughness6"
+                    },
+                    {
+                        "Type": "speed",
+                        "Value": "speed4"
+                    }
+                ],
+                "ZombieLevelStats": [
+                    {
+                        "AttackLevel": 1,
+                        "HitPointsLevel": 1
+                    },
+                    {
+                        "AttackLevel": 2,
+                        "HitPointsLevel": 2
+                    },
+                    {
+                        "AttackLevel": 3,
+                        "HitPointsLevel": 3
+                    },
+                    {
+                        "AttackLevel": 4.5,
+                        "HitPointsLevel": 4.5
+                    },
+                    {
+                        "AttackLevel": 5,
+                        "HitPointsLevel": 5
+                    }
+                ],
+                "SoundOnDeath": "Play_Zomb_Future_Cone_Mvmt_Death",
+                "SoundOnTakeDamage": "Play_Zomb_Future_Mech_Impact_Cone",
+                "SoundOnActivate": "Play_Zomb_Future_Cone_Mvmt_Activate",
+                "SoundOnDeactivate": "Play_Zomb_Future_Cone_Mvmt_Deactivate",
+                "LaunchVelocity": {
+                    "x": 500,
+                    "y": 0,
+                    "z": 0
+                },
+                "LaunchAcceleration": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "LaunchHeight": {
+                    "Min": 50,
+                    "Max": 50
+                },
+                "MaxProjectilesToJuggle": 1000,
+                "JuggleLaunchDelay": 0,
+                "MoveSpeedMultiplierWhileJuggling": 1.1,
+                "CatchArcDegrees": 120,
+                "JuggleableProjectiles": [
+                    "PeaDefault",
+                    "ThreepeaterPeaDefault",
+                    "ThreepeaterPeaSnow",
+                    "ThreepeaterPeaFire",
+                    "ThreepeaterPeaUltraFire",
+                    "PlantfoodPeaDefault",
+                    "FirePeaDefault",
+                    "UltraFirePeaDefault",
+                    "SnowPeaDefault",
+                    "GiantPeaDefault",
+                    "GiantFirePeaDefault",
+                    "GiantUltraFirePeaDefault",
+                    "CannonballDefault",
+                    "CabbageDefault",
+                    "MelonDefault",
+                    "WinterMelonDefault",
+                    "KernelDefault",
+                    "ButterDefault",
+                    "StarFruitShot",
+                    "BloomerangDefault",
+                    "BloomerangAvatar",
+                    "PlasmaBall",
+                    "PuffSporeDefault",
+                    "ThrownZombieParticle",
+                    "GuacodileDefault",
+                    "HomingThistleDefault",
+                    "HomingThistlePlantfood",
+                    "BowlingBulbDefault",
+                    "BowlingBulbDefault2",
+                    "BowlingBulbDefault3",
+                    "PameBulletNormal",
+                    "PameBulletPlantfood",
+                    "PameBulletAvatarPlantfood",
+                    "PeanutDefault",
+                    "IceLancePeaDefault",
+                    "PepperpultDefault",
+                    "PepperpultPlantfoodDefault",
+                    "XShotShot",
+                    "XShotGiantShot",
+                    "StingerDefault",
+                    "AkeeDefault",
+                    "MegaAkeeDefault",
+                    "NekotailStabDefault",
+                    "NekotailStabAdvance",
+                    "HugeNekotailStab",
+                    "wasabiwhipLevel5",
+                    "BearberryDefaultProjectile",
+                    "BearberryLevel2Projectile",
+                    "PoisonPeaDefault",
+                    "PoisonPeaLevel5Default",
+                    "HeadbutterlettuceButterDefault",
+                    "HeadbutterlettuceLevel2ButterDefault",
+                    "HeadbutterlettucePlantfoodButterDefault",
+                    "HeadbutterlettuceAvatarPlantfoodButterDefault",
+                    "MegaGatlingNormalDefault",
+                    "SnowPeaAvatarDefault",
+                    "UltraFirePeaAvatarDefault",
+                    "FirePeaAvatarDefault",
+                    "PeaAvatarDefault",
+                    "RepeaterDefault",
+                    "RepeaterFirePeaDefault",
+                    "UltraRepeaterFirePeaDefault",
+                    "AvatarUltraRepeaterFirePeaDefault",
+                    "RepeaterSnowPeaDefault"
+                ],
+                "UnthrowableProjectiles": [],
+                "AngleAgnosticProjectiles": [
+                    "HomingThistleDefault",
+                    "HomingThistlePlantfood"
+                ],
+                "Resilience": "RTID(ResilienceLightning1@ResilienceConfig)"
+            }
+        }
+    ],
+    "version": 1
+}
