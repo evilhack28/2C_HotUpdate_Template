@@ -1,7 +1,7 @@
 {
  "ad": {
-  "file": "text/ad/4.3.2/4.3.2_5_ad.txt",
-  "hash": "94285c4e7b4ec81807c50f5a87ca9d80",
+  "file": "text/ad/4.3.42/4.3.42_1_ad.txt",
+  "hash": "10b10b6a043cad7579c1a554230bb576",
   "history": [
    {
     "hash": "06e6e9f322b3fb8a26606929f2f6857c",
@@ -158,15 +158,21 @@
     "revision": 5,
     "updated": "2026-12-25T16:50:05Z",
     "version": "4.3.2"
+   },
+   {
+    "hash": "10b10b6a043cad7579c1a554230bb576",
+    "revision": 1,
+    "updated": "2026-12-31T03:38:21Z",
+    "version": "4.3.42"
    }
   ],
-  "revision": 5,
-  "updated": "2026-12-25T16:50:05Z",
-  "version": "4.3.2"
+  "revision": 1,
+  "updated": "2026-12-31T03:38:21Z",
+  "version": "4.3.42"
  },
  "ios": {
-  "file": "text/ios/4.3.3/4.3.3_3_ios.txt",
-  "hash": "94285c4e7b4ec81807c50f5a87ca9d80",
+  "file": "text/ios/4.3.42/4.3.42_1_ios.txt",
+  "hash": "10b10b6a043cad7579c1a554230bb576",
   "history": [
    {
     "hash": "06e6e9f322b3fb8a26606929f2f6857c",
@@ -317,10 +323,16 @@
     "revision": 3,
     "updated": "2026-12-25T16:50:12Z",
     "version": "4.3.3"
+   },
+   {
+    "hash": "10b10b6a043cad7579c1a554230bb576",
+    "revision": 1,
+    "updated": "2026-12-31T03:38:28Z",
+    "version": "4.3.42"
    }
   ],
-  "revision": 3,
-  "updated": "2026-12-25T16:50:12Z",
-  "version": "4.3.3"
+  "revision": 1,
+  "updated": "2026-12-31T03:38:28Z",
+  "version": "4.3.42"
  }
 }
